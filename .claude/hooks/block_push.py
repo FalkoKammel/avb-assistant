@@ -26,8 +26,12 @@ if re.search(r"\bmain\b", command):
     sys.exit(2)
 
 branch = subprocess.run(
-    ["git", "rev-parse", "--abbrev-ref", "HEAD"], capture_output=True, text=True
+    ["git", "rev-parse", "--abbrev-ref", "HEAD"],
+    capture_output=True,
+    text=True,
+    check=False,
 ).stdout.strip()
+
 if branch == "main":
     print("Blocked: you are on main. Create a feature branch first.", file=sys.stderr)
     sys.exit(2)
