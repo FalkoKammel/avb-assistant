@@ -47,3 +47,43 @@ Each entry: context, options, decision, consequences. Newest at the bottom. Entr
 **Decision:** Cosine distance (`<=>`), no index.
 
 **Consequences:** If the corpus grows to a size where exact search gets slow, add an HNSW index and check recall in the evals. The refusal threshold ("not covered in the documents") is a cosine distance; if the metric ever changes, the threshold has to be recalibrated.
+
+---
+
+## 004 – Language of corpus, code and docs
+
+**Context:** The corpus consists of AVB (Allgemeine Versicherungsbedingungen, general terms and conditions of German insurers), which are only available in German. Target users are insurance brokers and advisors in the DACH region. At the same time, the project is a portfolio piece that English-speaking clients should be able to evaluate.
+
+**Options:**
+1. Everything in German (docs, code, answers).
+2. Replace the corpus with English insurance documents (e.g. UK/US policy wordings).
+3. Keep the German corpus; code, docs and interfaces in English; accept questions in German or English (cross-lingual retrieval).
+
+**Decision:** Option 3. Option 2 would lose the domain fit (German insurance law, DACH clients). Option 1 would exclude English-speaking reviewers.
+
+**Consequences:**
+- Answers are in the language of the question. Quotes stay in the original German, because the quote check compares them verbatim with the chunk text. An unverified translation may be shown next to the quote.
+- The embedding model must map German chunks and English questions into the same vector space. This requires a multilingual model. Which one (Cohere Embed Multilingual vs. Titan Text Embeddings V2) is still open and will be decided in a separate entry, based on evals.
+- Evals contain each question in German and in English; the README reports hit@5 per language.
+- Lexical search (BM25, see 005) matches words, so English queries do not match German chunk text. How English queries are handled in lexical search is still open.
+
+---
+
+## 005 – Hybrid retrieval
+
+**Context:** Vector search finds chunks with similar meaning, even when the wording differs (synonyms, compound words like "Fahrraddiebstahl" vs. "Diebstahl eines Fahrrads"). It can miss chunks where an exact term matters, e.g. a clause number, a defined term or a specific amount. Lexical search has the opposite strengths and weaknesses. BM25 is the standard ranking function for lexical search.
+
+**Options:**
+1. Vector search only (baseline).
+2. Hybrid with Postgres full-text search (`tsvector`, `ts_rank_cd`, `german` dictionary): similar to BM25 but without IDF weighting; runs on RDS/Aurora.
+3. Hybrid with the Python library `rank_bm25` (Apache 2.0): real BM25, in memory, independent of the database.
+4. Hybrid with ParadeDB `pg_search` (Postgres extension): real BM25 in the database; probably AGPL-licensed and probably not available on RDS/Aurora (not verified).
+
+**Decision:** Option 3. Vector search and BM25 run separately; the results are merged with Reciprocal Rank Fusion (RRF).
+
+**Consequences:**
+- RRF combines ranks, not scores: each chunk gets `1 / (k + rank)` from each list it appears in, summed (k = 60 as a starting value). The RRF score only reflects order, not how well a chunk fits the question. The refusal threshold ("not covered in the documents") therefore stays on the cosine distance of the best vector hit.
+- The BM25 index lives in memory. It is built from all chunk texts at process start (CLI) or on every Lambda cold start.
+- German text needs tokenisation and stemming before BM25 (e.g. a Snowball stemmer), otherwise "Fahrrads" does not match "Fahrrad".
+- English queries do not match German text lexically (see 004); handling is still open.
+- Evals compare vector only, BM25 only and hybrid (hit@5).
