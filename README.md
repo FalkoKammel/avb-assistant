@@ -1,6 +1,6 @@
 ## Start the local DB
 
-Postgres 17 with pgvector runs locally via Docker Compose.
+Postgres 18 with pgvector runs locally via Docker Compose.
 
 ```bash
 cp .env.example .env        # adjust the values; .env is not committed
