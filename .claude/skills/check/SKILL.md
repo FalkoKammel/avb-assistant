@@ -1,5 +1,5 @@
 ---
-name: verify
+name: check
 description: Run lint, format check, type check and tests. Use before every commit and before saying a change is done.
 ---
 
