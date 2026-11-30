@@ -7,10 +7,12 @@ authors = [
     { name = "Falko Kammel", email = "falkokammel@googlemail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "pypdf>=7.2.0",
+]
 
 [project.scripts]
-avb = "avb:main"
+avb = "avb.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]
