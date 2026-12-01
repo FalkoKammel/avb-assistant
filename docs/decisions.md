@@ -87,3 +87,57 @@ Each entry: context, options, decision, consequences. Newest at the bottom. Entr
 - German text needs tokenisation and stemming before BM25 (e.g. a Snowball stemmer), otherwise "Fahrrads" does not match "Fahrrad".
 - English queries do not match German text lexically (see 004); handling is still open.
 - Evals compare vector only, BM25 only and hybrid (hit@5).
+
+---
+
+## 006 – Context for chunks
+
+**Context:** A chunk on its own often doesn't say which insurer or product it belongs to ("Fahrräder sind bis 500 Euro versichert"). Retrieval and answers need that context, and users want to filter by insurer.
+
+**Options:**
+1. Metadata only: insurer and product as columns next to the chunk (filterable, but not part of the embedded text).
+2. Cheap context: columns plus a short text prefix (insurer, product, clause) before embedding.
+3. Contextual retrieval: an LLM writes a context sentence for every chunk before embedding.
+
+**Decision:** Option 2. Insurer and product come from `sources.csv` (matched by file name) and are attached in `cli.py` during ingest; extraction does not need to know them. Option 3 only if the evals show that option 2 is not enough; then it becomes a measurable improvement in the README.
+
+**Consequences:** `extract.py` stays independent of the document's metadata. The prefix is part of the embedded and BM25-indexed text, but not part of the quote check (quotes must come from the original chunk text).
+
+---
+
+## 007 – Chunking strategy revised (revises 002)
+
+**Context:** 002 assumed § headings. The real AVBs use different numbering schemes (`§1`, `A1-6.2`, `A 1.2`, `A1 3.1`, `1.2.3`), contain tables of contents, page headers and footers, and are partly two-column. Chunking only at § does not work for them.
+
+**Options:**
+1. Keep 002 (§ only).
+2. Fixed size with overlap: works on any document, but ignores the structure and cuts clauses.
+3. Semantic chunking: more embedding calls, benefit for strongly structured documents unclear.
+4. Structure from detected headings, with the chunk level derived from the numbering.
+
+**Decision:** Option 4, with option 2 as fallback for text without detected headings.
+
+**Consequences:**
+- Cleanup (headers/footers, hyphenation, table of contents) is its own step (`cleanup.py`) between extraction and chunking.
+- The numbering must increase; gaps (e.g. §23 → §25) are reported as warnings.
+- A chunk gets the page it starts on.
+- Long sections are split at the maximum length and keep their heading as metadata.
+- Requires an extraction that detects headings and reading order (see 008).
+
+---
+
+## 008 – PDF extraction revised (revises 001)
+
+**Context:** pypdf returns plain text per page: no font information to recognise headings and no reading order for two-column pages. A spike compared two alternatives on three PDFs with different layouts.
+
+**Options:**
+1. pdfplumber with layout rules (bold/large lines as headings, header/footer zones, column detection).
+2. Docling (layout model that returns headings, reading order and cleaned text).
+
+**Decision:** Docling. In the spike, pdfplumber detected 592 "headings" on the Haftpflichtkasse Hausrat PDF, mostly body text (median chunk 112 characters), and mixed lines from both columns. Docling returned the headings in the correct order and found 39 of the 40 § headings (§24 missed). Licences are permissive (code MIT, layout model Apache 2.0), so unlike PyMuPDF it is fine for client work. Docling is slower (up to about 100 s per PDF), which is acceptable because ingest runs offline, never in the Lambda.
+
+**Consequences:**
+- Convert each PDF once and cache the result as JSON in `data/converted/`, so chunking can be iterated quickly.
+- Turn off OCR (the PDFs contain text); expected to reduce conversion time. About 43 s for the 53-page Hausrat PDF with OCR turned off (99 s with OCR), under 20 s for the other two
+- Docling pulls in several GB (PyTorch): separate dependency group, not part of the API image or the normal CI tests. `cleanup.py` and `chunk.py` work on simple data (a list of blocks with text, type and page), not on Docling objects; only `extract.py` knows Docling.
+- Docling does not solve everything: page headers leaked into the text, hyphenation was only partly repaired, and one § heading was missed. Cleanup and the numbering check stay necessary.

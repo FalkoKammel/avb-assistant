@@ -287,10 +287,15 @@ def sanity(results: list[Result]) -> None:
 
 def main() -> None:
     t = time.perf_counter()
-    from docling.document_converter import DocumentConverter
+    from docling.datamodel.base_models import InputFormat
+    from docling.datamodel.pipeline_options import PdfPipelineOptions
+    from docling.document_converter import DocumentConverter, PdfFormatOption
 
-    converter = DocumentConverter()
-    print(f"Docling converter init: {time.perf_counter() - t:.1f}s")
+    options = PdfPipelineOptions(do_ocr=False)
+    converter = DocumentConverter(
+        format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=options)}
+    )
+    print(f"Docling converter init (OCR off): {time.perf_counter() - t:.1f}s")
 
     results: list[Result] = []
     for name in PDFS:
