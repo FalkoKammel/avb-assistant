@@ -1,3 +1,5 @@
+# pyright: reportMissingImports=false
+# (spike libraries are not project dependencies)
 """Throwaway spike: compare two ways of detecting structure in AVB PDFs.
 
 A = pdfplumber + generic layout rules, B = Docling.
@@ -90,9 +92,7 @@ def page_lines(page) -> tuple[list[dict], bool]:
             left = [w for w in words if w["x1"] <= split_x]
             right = [w for w in words if w["x0"] >= split_x]
             two_col = len(left) > 0.25 * len(words) and len(right) > 0.25 * len(words)
-    regions = (
-        [(0, split_x), (split_x, page.width)] if two_col else [(0, page.width)]
-    )
+    regions = [(0, split_x), (split_x, page.width)] if two_col else [(0, page.width)]
     lines: list[dict] = []
     for x0, x1 in regions:
         crop = page.crop((x0, 0, x1, page.height))
@@ -102,7 +102,11 @@ def page_lines(page) -> tuple[list[dict], bool]:
             chars = [c for c in ln["chars"] if c["text"].strip()]
             if not chars:
                 continue
-            bold = sum(c["fontname"].lower().count("bold") > 0 or "bd" in c["fontname"].lower().split("-")[-1][:2] for c in chars) / len(chars)
+            bold = sum(
+                c["fontname"].lower().count("bold") > 0
+                or "bd" in c["fontname"].lower().split("-")[-1][:2]
+                for c in chars
+            ) / len(chars)
             size = statistics.median(c["size"] for c in chars)
             lines.append(
                 {
@@ -135,7 +139,9 @@ def approach_a(pdf_path: Path) -> Result:
             if ln["bottom"] < height * ZONE or ln["top"] > height * (1 - ZONE):
                 seen.add(norm(ln["text"]))
         zone_count.update(seen)
-    repeating = {k for k, v in zone_count.items() if v >= max(3, REPEAT_SHARE * len(pages))}
+    repeating = {
+        k for k, v in zone_count.items() if v >= max(3, REPEAT_SHARE * len(pages))
+    }
 
     removed = 0
     kept: list[list[dict]] = []
@@ -177,8 +183,12 @@ def approach_a(pdf_path: Path) -> Result:
             parts.append(text)
             pos += len(text) + 1
     text = "\n".join(parts)
-    res = Result("A pdfplumber", pdf_path.stem, time.perf_counter() - t0, headings, text, removed)
-    res.notes.append(f"body font {body}pt, {two_col_pages}/{len(pages)} pages two-column, {len(repeating)} repeating header/footer patterns")
+    res = Result(
+        "A pdfplumber", pdf_path.stem, time.perf_counter() - t0, headings, text, removed
+    )
+    res.notes.append(
+        f"body font {body}pt, {two_col_pages}/{len(pages)} pages two-column, {len(repeating)} repeating header/footer patterns"
+    )
     return res
 
 
@@ -209,8 +219,12 @@ def approach_b(pdf_path: Path, converter) -> Result:
         pos += len(text.strip()) + 1
     full = "\n".join(parts)
     removed = 0
-    res = Result("B docling", pdf_path.stem, time.perf_counter() - t0, headings, full, removed)
-    res.notes.append("header/footer: Docling drops them itself; count not exposed -> 0 (not comparable)")
+    res = Result(
+        "B docling", pdf_path.stem, time.perf_counter() - t0, headings, full, removed
+    )
+    res.notes.append(
+        "header/footer: Docling drops them itself; count not exposed -> 0 (not comparable)"
+    )
     return res
 
 
@@ -270,19 +284,33 @@ def sanity(results: list[Result]) -> None:
         if res.pdf != "hausrat_haftpflichtkasse":
             continue
 
-        def find(pat: str, page: int):
-            return [h for h in res.headings if re.search(pat, h.title + " " + h.numbering) and h.page == page]
+        def find(pat: str, page: int, res: Result = res):
+            return [
+                h
+                for h in res.headings
+                if re.search(pat, h.title + " " + h.numbering) and h.page == page
+            ]
 
-        def find_any(pat: str):
-            return [(h.page, h.numbering, h.title) for h in res.headings if re.search(pat, f"{h.numbering} {h.title}")][:5]
+        def find_any(pat: str, res: Result = res):
+            return [
+                (h.page, h.numbering, h.title)
+                for h in res.headings
+                if re.search(pat, f"{h.numbering} {h.title}")
+            ][:5]
 
         a = find(r"Versicherte Gefahren", 15)
         b = find(r"Anzuwendendes Recht", 26)
         wrong = [h for h in res.headings if "begrenzt." in h.title and h.page == 19]
         print(f"  [{res.approach}]")
-        print(f"    '§1 Versicherte Gefahren' on p.15: {'FOUND' if a else 'missing'}  (all hits: {find_any('Versicherte Gefahren')})")
-        print(f"    '§40 Anzuwendendes Recht' on p.26: {'FOUND' if b else 'missing'}  (all hits: {find_any('Anzuwendendes Recht')})")
-        print(f"    '§ 9 Nr. 2 b)) begrenzt.' p.19 wrongly a heading: {'YES (false positive)' if wrong else 'no'}")
+        print(
+            f"    '§1 Versicherte Gefahren' on p.15: {'FOUND' if a else 'missing'}  (all hits: {find_any('Versicherte Gefahren')})"
+        )
+        print(
+            f"    '§40 Anzuwendendes Recht' on p.26: {'FOUND' if b else 'missing'}  (all hits: {find_any('Anzuwendendes Recht')})"
+        )
+        print(
+            f"    '§ 9 Nr. 2 b)) begrenzt.' p.19 wrongly a heading: {'YES (false positive)' if wrong else 'no'}"
+        )
 
 
 def main() -> None:
@@ -312,7 +340,9 @@ def main() -> None:
     print("-" * len(hdr))
     for r in results:
         s = stats(r)
-        print(f"{r.pdf:26} {r.approach:13} {s['runtime']:7.1f} {s['headings']:6d} {s['under'] * 100:6.1f}% {s['min']:5d} {s['median']:5d} {s['max']:6d} {s['removed']:16d}")
+        print(
+            f"{r.pdf:26} {r.approach:13} {s['runtime']:7.1f} {s['headings']:6d} {s['under'] * 100:6.1f}% {s['min']:5d} {s['median']:5d} {s['max']:6d} {s['removed']:16d}"
+        )
 
     sanity(results)
 
