@@ -196,7 +196,7 @@ def approach_a(pdf_path: Path) -> Result:
 
 
 def approach_b(pdf_path: Path, converter) -> Result:
-    from docling_core.types.doc import SectionHeaderItem, TextItem  # noqa: F401
+    from docling_core.types.doc.items.text import SectionHeaderItem, TextItem  # noqa: F401
 
     t0 = time.perf_counter()
     doc = converter.convert(str(pdf_path)).document

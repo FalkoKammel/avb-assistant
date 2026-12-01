@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "docling-core>=2.109.0",
     "pypdf>=7.2.0",
 ]
 
@@ -23,6 +24,9 @@ dev = [
     "pyright>=1.1.414",
     "pytest>=9.2.0",
     "ruff>=0.17.6",
+]
+ingest = [
+    "docling>=2.155.0",
 ]
 [tool.pyright]
 typeCheckingMode = "standard"

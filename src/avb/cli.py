@@ -2,7 +2,7 @@ import argparse
 import sys
 from pathlib import Path
 
-from avb.extract import extract_pages
+from avb.extract import convert, to_blocks
 
 
 def ingest(data_dir: Path) -> None:
@@ -15,8 +15,10 @@ def ingest(data_dir: Path) -> None:
         print("ERROR: no pdf files found", file=sys.stderr)
         sys.exit(1)
     for pdf in pdfs:
-        pages = extract_pages(pdf)
-        print(f"{pdf.name}: {len(pages)} pages")
+        doc = convert(pdf, data_dir / "converted")
+        blocks = to_blocks(doc)
+        headings = sum(b.kind == "heading" for b in blocks)
+        print(f"{pdf.name}: {len(blocks)} blocks with {headings} headings")
 
 
 def main() -> None:
