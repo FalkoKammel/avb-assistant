@@ -11,9 +11,9 @@ class Block:
 
 
 def convert(pdf: Path, cache_dir: Path):
-    from docling.datamodel.base_models import InputFormat
-    from docling.datamodel.pipeline_options import PdfPipelineOptions
-    from docling.document_converter import DocumentConverter, PdfFormatOption
+    from docling.datamodel.base_models import InputFormat  # pyright: ignore[reportMissingImports]
+    from docling.datamodel.pipeline_options import PdfPipelineOptions  # pyright: ignore[reportMissingImports]
+    from docling.document_converter import DocumentConverter, PdfFormatOption  # pyright: ignore[reportMissingImports]
     from docling_core.types.doc.document import DoclingDocument
 
     cache_dir.mkdir(exist_ok=True)
