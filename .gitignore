@@ -11,3 +11,5 @@ wheels/
 /data/
 # Local environment
 .env
+# Spike output (contains copyrighted PDF text)
+/spikes/structure/output/
