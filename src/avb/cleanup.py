@@ -23,23 +23,40 @@ def is_merge_candidate(previous: Block, current: Block) -> bool:
     )
 
 
+def page_offsets(block: Block) -> set[int]:
+    return {int(number) - block.page for number in re.findall(r"\d+", block.text)}
+
+
 def remove_repeated(blocks: list[Block]) -> list[Block]:
-    result: list[Block] = []
-    pages_by_text: dict[str, set[int]] = {}
+    """Remove running page headers and footers.
+
+    Candidates are short text blocks with a number. Candidates that are equal
+    once digits are normalised form a group. A group is a header/footer if it
+    spans at least 3 pages and one number in every block runs with the page,
+    i.e. number minus page is the same for all blocks (HR 4 on page 3, HR 5 on
+    page 4, ...). Repeated content like "A1-2.3 findet keine Anwendung." has
+    numbers unrelated to the page and is kept.
+    """
+    groups: dict[str, list[Block]] = {}
     for block in blocks:
         if is_candidate(block):
             normalized = text_with_normalized_numbers(block.text)
-            pages = pages_by_text.setdefault(normalized, set())
-            pages.add(block.page)
+            groups.setdefault(normalized, []).append(block)
 
-    for block in blocks:
-        if not is_candidate(block):
-            result.append(block)
-        else:
-            normalized = text_with_normalized_numbers(block.text)
-            if not len(pages_by_text[normalized]) >= 3:
-                result.append(block)
-    return result
+    running: set[str] = set()
+    for normalized, group in groups.items():
+        pages = {block.page for block in group}
+        common = set.intersection(*(page_offsets(block) for block in group))
+        if len(pages) >= 3 and common:
+            running.add(normalized)
+
+    return [
+        block
+        for block in blocks
+        if not (
+            is_candidate(block) and text_with_normalized_numbers(block.text) in running
+        )
+    ]
 
 
 def merge_hyphenated(blocks: list[Block]) -> list[Block]:

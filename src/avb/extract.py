@@ -11,15 +11,16 @@ class Block:
 
 
 def convert(pdf: Path, cache_dir: Path):
-    from docling.datamodel.base_models import InputFormat  # pyright: ignore[reportMissingImports]
-    from docling.datamodel.pipeline_options import PdfPipelineOptions  # pyright: ignore[reportMissingImports]
-    from docling.document_converter import DocumentConverter, PdfFormatOption  # pyright: ignore[reportMissingImports]
     from docling_core.types.doc.document import DoclingDocument
 
     cache_dir.mkdir(exist_ok=True)
     target = cache_dir / f"{pdf.stem}.json"
     if target.exists():
         return DoclingDocument.load_from_json(target)
+
+    from docling.datamodel.base_models import InputFormat  # pyright: ignore[reportMissingImports]
+    from docling.datamodel.pipeline_options import PdfPipelineOptions  # pyright: ignore[reportMissingImports]
+    from docling.document_converter import DocumentConverter, PdfFormatOption  # pyright: ignore[reportMissingImports]
 
     options = PdfPipelineOptions(do_ocr=False)
     converter = DocumentConverter(

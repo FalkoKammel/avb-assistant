@@ -45,6 +45,24 @@ REPEATED_HEADING = [
     Block("§ 1 Versicherte Sachen", 4, "heading"),
 ]
 
+# real case: "HR n" sits on page n - 1 (constant offset 1), anywhere on the page -> removed
+HEADER_WITH_PAGE_OFFSET = [
+    Block("Versichert ist der Hausrat.", 3, "text"),
+    Block("HR 4", 3, "text"),
+    Block("Noch mehr Text.", 3, "text"),
+    Block("HR 5", 4, "text"),
+    Block("Die Entschädigung ist begrenzt.", 4, "text"),
+    Block("Der Vertrag endet.", 5, "text"),
+    Block("HR 6", 5, "text"),
+]
+
+# real case from phv_haftpflichtkasse: same pattern on 3 pages, numbers unrelated to the page -> kept
+REPEATED_EXCLUSIONS = [
+    Block("A1-6.22 findet keine Anwendung.", 29, "text"),
+    Block("A1-2.3 findet keine Anwendung.", 30, "text"),
+    Block("A1-2.3 findet keine Anwendung.", 32, "text"),
+]
+
 
 def test_removes_repeated_on_3_pages():
     assert remove_repeated(REPEATED_ON_3_PAGES) == [
@@ -67,6 +85,19 @@ def test_nothing_removed_without_number():
 
 def test_headings_not_removed():
     assert remove_repeated(REPEATED_HEADING) == REPEATED_HEADING
+
+
+def test_header_with_page_offset_removed():
+    assert remove_repeated(HEADER_WITH_PAGE_OFFSET) == [
+        Block("Versichert ist der Hausrat.", 3, "text"),
+        Block("Noch mehr Text.", 3, "text"),
+        Block("Die Entschädigung ist begrenzt.", 4, "text"),
+        Block("Der Vertrag endet.", 5, "text"),
+    ]
+
+
+def test_repeated_exclusions_kept():
+    assert remove_repeated(REPEATED_EXCLUSIONS) == REPEATED_EXCLUSIONS
 
 
 # --- merge_hyphenated ---
