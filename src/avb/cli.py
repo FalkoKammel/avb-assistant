@@ -2,6 +2,12 @@ import argparse
 import sys
 from pathlib import Path
 
+from avb.cleanup import (
+    merge_hyphenated,
+    remove_control_chars,
+    remove_repeated,
+    remove_table_of_contents,
+)
 from avb.extract import convert, to_blocks
 
 
@@ -17,8 +23,19 @@ def ingest(data_dir: Path) -> None:
     for pdf in pdfs:
         doc = convert(pdf, data_dir / "converted")
         blocks = to_blocks(doc)
-        headings = sum(b.kind == "heading" for b in blocks)
-        print(f"{pdf.name}: {len(blocks)} blocks with {headings} headings")
+        without_control_chars = remove_control_chars(blocks)
+        without_toc = remove_table_of_contents(without_control_chars)
+        without_repeats = remove_repeated(without_toc)
+        merged_blocks = merge_hyphenated(without_repeats)
+        headings = sum(b.kind == "heading" for b in merged_blocks)
+        print(
+            f"{pdf.name}: {len(blocks)} blocks → {len(merged_blocks)} "
+            f"(ctrl -{len(blocks) - len(without_control_chars)}, "
+            f"toc -{len(without_control_chars) - len(without_toc)}, "
+            f"repeat -{len(without_toc) - len(without_repeats)}, "
+            f"merged -{len(without_repeats) - len(merged_blocks)}), "
+            f"{headings} headings"
+        )
 
 
 def main() -> None:
