@@ -140,4 +140,4 @@ Each entry: context, options, decision, consequences. Newest at the bottom. Entr
 - Convert each PDF once and cache the result as JSON in `data/converted/`, so chunking can be iterated quickly.
 - Turn off OCR (the PDFs contain text); expected to reduce conversion time. About 43 s for the 53-page Hausrat PDF with OCR turned off (99 s with OCR), under 20 s for the other two
 - Docling pulls in several GB (PyTorch): separate dependency group, not part of the API image or the normal CI tests. `cleanup.py` and `chunk.py` work on simple data (a list of blocks with text, type and page), not on Docling objects; only `extract.py` knows Docling.
-- Docling does not solve everything: page headers leaked into the text, hyphenation was only partly repaired, and one § heading was missed. Cleanup and the numbering check stay necessary.
+- Docling does not solve everything: page headers leaked into the text and one § heading was missed. Cleanup and the numbering check stay necessary.
