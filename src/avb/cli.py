@@ -2,6 +2,7 @@ import argparse
 import sys
 from pathlib import Path
 
+from avb.chunk import check_numbering, chunk_blocks
 from avb.cleanup import (
     merge_hyphenated,
     remove_control_chars,
@@ -36,6 +37,13 @@ def ingest(data_dir: Path) -> None:
             f"merged -{len(without_repeats) - len(merged_blocks)}), "
             f"{headings} headings"
         )
+        warnings = check_numbering(merged_blocks)
+        chunks = chunk_blocks(merged_blocks)
+        print(f"{len(chunks)} Chunks created")
+        for warning in warnings:
+            print(f"  WARN {warning}", file=sys.stderr)
+        for chunk in chunks[:3]:
+            print(f"  p.{chunk.page} {chunk.clause}: {chunk.preview()}")
 
 
 def main() -> None:
