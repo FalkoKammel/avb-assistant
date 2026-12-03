@@ -1,5 +1,7 @@
+import re
 from dataclasses import dataclass
-from pathlib import Path
+
+from avb.extract import Block
 
 
 @dataclass
@@ -13,71 +15,56 @@ class Chunk:
         return text[:n] + "..." if len(text) > n else text
 
 
-def read_paragraphs(path: str | Path) -> list[str]:
-    with open(path, encoding="utf-8") as f:
-        text = f.read()
-
-    paragraphs = []
-    current = []
-
-    for line in text.splitlines():
-        if line.strip():
-            current.append(line.strip())
-        else:
-            if current:
-                paragraphs.append("\n".join(current))
-            current = []
-    if current:
-        paragraphs.append("\n".join(current))
-    return paragraphs
-
-
-def make_chunks(paragraphs: list[str]) -> list[Chunk]:
-    chunks = []
-    last_clause = None
-
-    for paragraph in paragraphs:
-        if paragraph.startswith("§"):
-            last_clause = paragraph.splitlines()[0]
-        chunks.append(Chunk(text=paragraph, clause=last_clause))
-
+def make_chunks(blocks: list[Block], clause: str | None, max_chars: int) -> list[Chunk]:
+    """Split one section into chunks at block boundaries, each at most max_chars
+    (a single longer block becomes its own chunk)."""
+    chunks: list[Chunk] = []
+    part: list[Block] = []
+    part_length = 0
+    for block in blocks:
+        if part and part_length + len(block.text) > max_chars:
+            chunks.append(Chunk("\n".join(b.text for b in part), part[0].page, clause))
+            part = []
+            part_length = 0
+        part.append(block)
+        part_length += len(block.text)
+    if part:
+        chunks.append(Chunk("\n".join(b.text for b in part), part[0].page, clause))
     return chunks
 
 
-def chunk_by_clause(paragraphs: list[str], max_chars: int = 1000) -> list[Chunk]:
-    chunks = []
-    current = []
-    last_clause = None
-    for paragraph in paragraphs:
-        if paragraph.startswith("§"):
-            if current:
-                chunks.append(Chunk(text="\n\n".join(current), clause=last_clause))
-            current = []
-            current.append(paragraph)
-            last_clause = paragraph.splitlines()[0]
-        elif len("\n\n".join(current + [paragraph])) > max_chars:
-            if current:
-                chunks.append(Chunk(text="\n\n".join(current), clause=last_clause))
-            current = []
-            current.append(paragraph)
+def chunk_blocks(blocks: list[Block], max_chars: int = 1500) -> list[Chunk]:
+    result: list[Chunk] = []
+    current_clause: str | None = None
+    current_blocks: list[Block] = []
+    for block in blocks:
+        if block.kind == "heading":
+            if current_blocks:
+                result.extend(make_chunks(current_blocks, current_clause, max_chars))
+                current_blocks = []
+                current_clause = None
+            if current_clause is None:
+                current_clause = block.text
+            else:
+                current_clause = current_clause + " > " + block.text
         else:
-            current.append(paragraph)
-    if current:
-        chunks.append(Chunk(text="\n\n".join(current), clause=last_clause))
-    return chunks
+            current_blocks.append(block)
+    if current_blocks:
+        result.extend(make_chunks(current_blocks, current_clause, max_chars))
+    return result
 
 
-if __name__ == "__main__":
-    try:
-        paragraphs = read_paragraphs("avb_beispiel.txt")
-        chunks = make_chunks(paragraphs)
-        for paragraph in paragraphs:
-            print(paragraph)
-
-        if not chunks:
-            print("Keine Absätze gefunden")
-        else:
-            for index, chunk in enumerate(chunks, start=1):
-                print(f"{index}: [{chunk.clause or '-'}] {chunk.preview()}")
-    except FileNotFoundError as e:
-        print(f"Datei nicht gefunden: {e.filename}")
+def check_numbering(blocks: list[Block]) -> list[str]:
+    last_number = 0
+    warnings: list[str] = []
+    for block in blocks:
+        if block.kind != "heading":
+            continue
+        match = re.match(r"§\s?(\d+)", block.text)
+        if match is None:
+            continue
+        number = int(match.group(1))
+        if last_number and number > last_number + 1:
+            warnings.append(f"§{last_number} → §{number} (p. {block.page})")
+        last_number = number
+    return warnings
