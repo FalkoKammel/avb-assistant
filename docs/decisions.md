@@ -141,3 +141,19 @@ Each entry: context, options, decision, consequences. Newest at the bottom. Entr
 - Turn off OCR (the PDFs contain text); expected to reduce conversion time. About 43 s for the 53-page Hausrat PDF with OCR turned off (99 s with OCR), under 20 s for the other two
 - Docling pulls in several GB (PyTorch): separate dependency group, not part of the API image or the normal CI tests. `cleanup.py` and `chunk.py` work on simple data (a list of blocks with text, type and page), not on Docling objects; only `extract.py` knows Docling.
 - Docling does not solve everything: page headers leaked into the text and one § heading was missed. Cleanup and the numbering check stay necessary.
+
+---
+
+## 009 – Fallback for text without headings (revises 007)
+
+**Context:** 007 names fixed size with overlap as the fallback for text without detected headings. The chunker splits only at block boundaries.
+
+**Options:**
+1. Split at block boundaries without overlap: same logic as for long sections, blocks stay whole.
+2. Fixed size with overlap: keeps text around a split together, but cuts clauses and stores text twice.
+
+**Decision:** Option 1. The fallback splits at block boundaries without overlap. Overlap is added only if the evals show that answers are lost at chunk boundaries. The rest of 007 still applies.
+
+**Consequences:**
+- Text without headings gets no clause; chunks are filled with whole blocks up to the maximum length, and a longer single block becomes its own chunk.
+- An answer that spans two chunks may only be partly retrieved. The evals have to check for this.
