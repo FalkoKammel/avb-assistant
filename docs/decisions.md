@@ -157,3 +157,26 @@ Each entry: context, options, decision, consequences. Newest at the bottom. Entr
 **Consequences:**
 - Text without headings gets no clause; chunks are filled with whole blocks up to the maximum length, and a longer single block becomes its own chunk.
 - An answer that spans two chunks may only be partly retrieved. The evals have to check for this.
+
+---
+
+## 010 – Embedding model (resolves the open point in 004)
+
+**Context:** The corpus is German; questions come in German or English (see 004). The embedding model must map German chunks and English questions into the same vector space. Models may only run in the EU: an EU inference profile or in-region in eu-central-1, never a global profile.
+
+**Options:**
+1. Cohere Embed v4: multilingual, up to 128k tokens per text, output dimension configurable (256–1536), EU inference profile available.
+2. Cohere Embed Multilingual v3: built for cross-lingual search, but only 512 tokens per text (long chunks plus prefix would be truncated) and no geo (EU) inference profile on Bedrock.
+3. Amazon Titan Text Embeddings V2: in-region in eu-central-1, up to 8,192 tokens, cheaper; AWS documents that it is optimized for English and that cross-language queries return sub-optimal results.
+
+**Decision:** Option 1. Option 2 fails the per-text token limit and the EU constraint. Option 3 is weak exactly where this project needs it: English questions against German chunks.
+
+**Consequences:**
+- Model ID `eu.cohere.embed-v4:0` in eu-central-1; the `global.` profile is not allowed.
+- 1024 dimensions (default); smaller values can be tested in the evals.
+- `input_type` is `search_document` for chunks and `search_query` for questions.
+- Changing the model or the dimension means re-embedding all chunks and recalibrating the refusal threshold (see 003).
+
+**Sanity check:** 1 question, 2 chunks (Haftpflichtkasse Hausrat), cosine distance to the correct vs. the wrong chunk: EN 0.457 vs. 0.694, DE 0.393 vs. 0.696. Cross-lingual retrieval works; English questions are about 0.06 further from the correct chunk, so the refusal threshold must be calibrated on both languages.
+
+**Status:** Provisional. The DE/EN evals compare option 1 with option 3 to confirm the choice with data.
