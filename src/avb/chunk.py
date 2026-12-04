@@ -2,6 +2,7 @@ import re
 from dataclasses import dataclass
 
 from avb.extract import Block
+from avb.sources import Source
 
 
 @dataclass
@@ -68,3 +69,10 @@ def check_numbering(blocks: list[Block]) -> list[str]:
             warnings.append(f"§{last_number} → §{number} (p. {block.page})")
         last_number = number
     return warnings
+
+
+def context_text(chunk: Chunk, source: Source) -> str:
+    parts = [source.insurer, source.product]
+    if chunk.clause:
+        parts.append(chunk.clause)
+    return " | ".join(parts) + "\n\n" + chunk.text
