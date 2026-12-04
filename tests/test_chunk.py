@@ -1,5 +1,6 @@
-from avb.chunk import Chunk, check_numbering, chunk_blocks, make_chunks
+from avb.chunk import Chunk, check_numbering, chunk_blocks, context_text, make_chunks
 from avb.extract import Block
+from avb.sources import Source
 
 # --- chunk_blocks ---
 
@@ -191,3 +192,35 @@ def test_no_warnings_on_different_headings_in_between():
 
 def test_empty_block_list_returns_empty_warnings_list():
     assert check_numbering([]) == []
+
+
+# ---context_text---
+
+CHUNK = Chunk(
+    text="Fahrräder sind bis 500 Euro versichert.",
+    page=3,
+    clause="§ 3 Einbruchdiebstahl",
+)
+CHUNK_WITHOUT_CLAUSE = Chunk(
+    text="Fahrräder sind bis 500 Euro versichert.", page=3, clause=None
+)
+SOURCE = Source("VHV", "hausrat", "2024")
+
+
+def test_context_text_with_clause():
+    assert (
+        context_text(CHUNK, SOURCE)
+        == "VHV | hausrat | § 3 Einbruchdiebstahl\n\nFahrräder sind bis 500 Euro versichert."
+    )
+
+
+def test_context_text_without_clause():
+    assert (
+        context_text(CHUNK_WITHOUT_CLAUSE, SOURCE)
+        == "VHV | hausrat\n\nFahrräder sind bis 500 Euro versichert."
+    )
+
+
+def test_chunk_unchanged():
+    context_text(CHUNK, SOURCE)
+    assert CHUNK.text == "Fahrräder sind bis 500 Euro versichert."
