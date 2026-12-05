@@ -180,3 +180,23 @@ Each entry: context, options, decision, consequences. Newest at the bottom. Entr
 **Sanity check:** 1 question, 2 chunks (Haftpflichtkasse Hausrat), cosine distance to the correct vs. the wrong chunk: EN 0.457 vs. 0.694, DE 0.393 vs. 0.696. Cross-lingual retrieval works; English questions are about 0.06 further from the correct chunk, so the refusal threshold must be calibrated on both languages.
 
 **Status:** Provisional. The DE/EN evals compare option 1 with option 3 to confirm the choice with data.
+
+---
+
+## 011 – Re-ingest replaces per file
+
+**Context:** `avb ingest` will run many times: after improvements to cleanup and chunking, after a change of the embedding model (see 010), and when an insurer publishes a new AVB version. Running it twice must not duplicate chunks.
+
+**Options:**
+1. Skip files that already have rows: fast, but old chunks stay in the database after any change to the pipeline.
+2. Rebuild the whole table on every run: simple, but one broken PDF takes all others down with it.
+3. Replace per file: delete all rows of a file and insert the new chunks, in one transaction.
+
+**Decision:** Option 3. The file name (`pdf.name`, as in `sources.csv`) identifies a document.
+
+**Consequences:**
+- Every run brings each file to the state of the current code. Running it twice gives the same row counts (verified: 440, 455, 255, 877, 318, 243 chunks after both runs).
+- If inserting fails, the transaction is rolled back and the old rows of that file stay; other files are not affected.
+- Every PDF is checked against `sources.csv` before anything is written, so a missing entry stops the run before the first insert.
+- Each run re-embeds all chunks (a few cents for the current corpus). Skipping unchanged chunks (e.g. by a content hash) is only worth it if the corpus grows a lot.
+- A renamed PDF counts as a new document; rows under the old name have to be deleted by hand.
