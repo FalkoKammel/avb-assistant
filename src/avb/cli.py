@@ -1,19 +1,27 @@
 import argparse
+import os
 import sys
 from pathlib import Path
 
-from avb.chunk import check_numbering, chunk_blocks
+from avb.chunk import check_numbering, chunk_blocks, context_text
 from avb.cleanup import (
     merge_hyphenated,
     remove_control_chars,
     remove_repeated,
     remove_table_of_contents,
 )
+from avb.embed import embed_texts
 from avb.extract import convert, to_blocks
-from avb.sources import load_sources, source_for
+from avb.sources import Source, load_sources, source_for
+from avb.store import connect, create_schema, replace_file
 
 
 def ingest(data_dir: Path, sources_csv: Path) -> None:
+    dsn = os.environ.get("DATABASE_URL")
+    if dsn is None:
+        print("ERROR: DATABASE_URL not set (use --env-file .env)")
+        sys.exit(1)
+
     if not data_dir.is_dir():
         print("ERROR: directory does not exist", file=sys.stderr)
         sys.exit(1)
@@ -23,31 +31,48 @@ def ingest(data_dir: Path, sources_csv: Path) -> None:
         print("ERROR: no pdf files found", file=sys.stderr)
         sys.exit(1)
     sources = load_sources(sources_csv)
+    sources_by_pdf: dict[str, Source] = {}
     for pdf in pdfs:
         source = source_for(pdf=pdf, sources=sources)
-        doc = convert(pdf, data_dir / "converted")
-        blocks = to_blocks(doc)
-        without_control_chars = remove_control_chars(blocks)
-        without_toc = remove_table_of_contents(without_control_chars)
-        without_repeats = remove_repeated(without_toc)
-        merged_blocks = merge_hyphenated(without_repeats)
-        headings = sum(b.kind == "heading" for b in merged_blocks)
-        print(
-            f"insurer: {source.insurer} with {source.product} "
-            f"{pdf.name}: {len(blocks)} blocks → {len(merged_blocks)} "
-            f"(ctrl -{len(blocks) - len(without_control_chars)}, "
-            f"toc -{len(without_control_chars) - len(without_toc)}, "
-            f"repeat -{len(without_toc) - len(without_repeats)}, "
-            f"merged -{len(without_repeats) - len(merged_blocks)}), "
-            f"{headings} headings"
-        )
-        warnings = check_numbering(merged_blocks)
-        chunks = chunk_blocks(merged_blocks)
-        print(f"{len(chunks)} Chunks created")
-        for warning in warnings:
-            print(f"  WARN {warning}", file=sys.stderr)
-        for chunk in chunks[:3]:
-            print(f"  p.{chunk.page} {chunk.clause}: {chunk.preview()}")
+        sources_by_pdf[pdf.name] = source
+
+    with connect(dsn) as connection:
+        create_schema(connection)
+        for pdf in pdfs:
+            doc = convert(pdf, data_dir / "converted")
+            blocks = to_blocks(doc)
+            without_control_chars = remove_control_chars(blocks)
+            without_toc = remove_table_of_contents(without_control_chars)
+            without_repeats = remove_repeated(without_toc)
+            merged_blocks = merge_hyphenated(without_repeats)
+            headings = sum(b.kind == "heading" for b in merged_blocks)
+            source = sources_by_pdf[pdf.name]
+            print(
+                f"insurer: {source.insurer} with {source.product} "
+                f"{pdf.name}: {len(blocks)} blocks → {len(merged_blocks)} "
+                f"(ctrl -{len(blocks) - len(without_control_chars)}, "
+                f"toc -{len(without_control_chars) - len(without_toc)}, "
+                f"repeat -{len(without_toc) - len(without_repeats)}, "
+                f"merged -{len(without_repeats) - len(merged_blocks)}), "
+                f"{headings} headings"
+            )
+            warnings = check_numbering(merged_blocks)
+            chunks = chunk_blocks(merged_blocks)
+            print(f"{len(chunks)} Chunks created")
+            for warning in warnings:
+                print(f"  WARN {warning}", file=sys.stderr)
+            for chunk in chunks[:3]:
+                print(f"  p.{chunk.page} {chunk.clause}: {chunk.preview()}")
+            vectors = embed_texts(
+                [context_text(chunk, source) for chunk in chunks], "search_document"
+            )
+            replace_file(
+                conn=connection,
+                source=source,
+                file=pdf.name,
+                chunks=chunks,
+                vectors=vectors,
+            )
 
 
 def main() -> None:
