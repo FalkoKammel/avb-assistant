@@ -12,15 +12,21 @@ from avb.cleanup import (
 )
 from avb.embed import embed_texts
 from avb.extract import convert, to_blocks
+from avb.retrieve import search
 from avb.sources import Source, load_sources, source_for
 from avb.store import connect, create_schema, replace_file
 
 
-def ingest(data_dir: Path, sources_csv: Path) -> None:
+def get_dsn() -> str:
     dsn = os.environ.get("DATABASE_URL")
     if dsn is None:
-        print("ERROR: DATABASE_URL not set (use --env-file .env)")
+        print("ERROR: DATABASE_URL not set (use --env-file .env)", file=sys.stderr)
         sys.exit(1)
+    return dsn
+
+
+def ingest(data_dir: Path, sources_csv: Path) -> None:
+    dsn = get_dsn()
 
     if not data_dir.is_dir():
         print("ERROR: directory does not exist", file=sys.stderr)
@@ -75,20 +81,48 @@ def ingest(data_dir: Path, sources_csv: Path) -> None:
             )
 
 
+def ask(question: str, k: int, insurer: str | None, product: str | None) -> None:
+    dsn = get_dsn()
+
+    embedded_question = embed_texts([question], "search_query")[0]
+    with connect(dsn) as connection:
+        hits = search(
+            conn=connection,
+            query_vector=embedded_question,
+            k=k,
+            insurer=insurer,
+            product=product,
+        )
+        for hit in hits:
+            print(
+                f"{hit.distance:.3f} {hit.insurer} {hit.product} p.{hit.page} "
+                f"{hit.clause or '-'} | {hit.preview()}"
+            )
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(
         prog="avb",
-        description="Inserts PDF files as chunks into embedded vectors into postgres",
+        description="Ingest AVB PDFs into Postgres and search them.",
     )
     commands = parser.add_subparsers(dest="command")
+
     ingest_parser = commands.add_parser("ingest", help="Ingest AVB PDFs")
     ingest_parser.add_argument("directory", type=Path)
     ingest_parser.add_argument(
         "--source", default="sources.csv", type=Path, help="Path to sources.csv"
     )
 
+    ask_parser = commands.add_parser("ask", help="Search the chunks for a question")
+    ask_parser.add_argument("question")
+    ask_parser.add_argument("--insurer", help="Only chunks of this insurer")
+    ask_parser.add_argument("--product", help="Only chunks of this product")
+    ask_parser.add_argument("--k", default=5, type=int, help="Number of hits")
+
     args = parser.parse_args()
     if args.command == "ingest":
         ingest(args.directory, args.source)
+    elif args.command == "ask":
+        ask(args.question, args.k, args.insurer, args.product)
     else:
         parser.print_help()
