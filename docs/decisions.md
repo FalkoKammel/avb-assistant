@@ -200,3 +200,29 @@ Each entry: context, options, decision, consequences. Newest at the bottom. Entr
 - Every PDF is checked against `sources.csv` before anything is written, so a missing entry stops the run before the first insert.
 - Each run re-embeds all chunks (a few cents for the current corpus). Skipping unchanged chunks (e.g. by a content hash) is only worth it if the corpus grows a lot.
 - A renamed PDF counts as a new document; rows under the old name have to be deleted by hand.
+
+---
+
+## 012 – BM25 tokenization and candidates
+
+**Context:** 005 chose `rank_bm25` and RRF. BM25 compares tokens, so German inflection, compounds and clause numbers need a decision. Clause numbers (e.g. `A1-6.9.2`) are the main reason for lexical search: users who ask for one expect that exact clause.
+
+**Options:**
+1. Lowercase and split into words only: "Fahrräder" does not match "Fahrrad".
+2. Plus Snowball German stemming.
+3. Plus compound splitting ("Fahrraddiebstahl" → "Fahrrad" + "Diebstahl"): more complex, benefit unclear before evals.
+4. Store tokens in the database instead of tokenizing at start.
+
+**Decision:** Option 2, tokens computed at start (not option 4).
+- Lowercase, words (`\w+`) stemmed with Snowball German (`snowballstemmer`, which uses the C library `PyStemmer` when installed).
+- Clause numbers (`a1-6.9.2`) and dotted numbers (`6.9.2`, `1.000`) are added as whole tokens, unstemmed, next to their parts. A whole number is rare, so an exact match gets a high score.
+- The indexed text is `context_text` (prefix + chunk), the same text that is embedded (006).
+- The index is built in memory from the database at start; tokens are not stored. Tokenizing about 2,600 chunks takes 0.05 s with PyStemmer (4.9 s in pure Python), building the index 0.03 s. Stored tokens would go stale whenever the tokenizer changes.
+- Hybrid search takes 50 candidates from each list before RRF. BM25 only returns chunks with a score above 0.
+- Every hit gets the cosine distance to the question (`fetch_hits`), also hits found only by BM25, so the refusal threshold (005) works in every mode.
+
+**Consequences:**
+- "Fahrrad", "Fahrrads" and "Fahrräder" match; "versichert" and "Versicherung" do not; compounds stay whole, so BM25 misses "Fahrraddiebstahl" ↔ "Diebstahl von Fahrrädern".
+- English questions get no BM25 hits; hybrid search then equals vector search.
+- Numbers written with spaces ("A 4.2.1", "A1 3.1") only match by their dotted part.
+- A first manual check with three questions showed a weakness of plain RRF: in both cases where only one list had the right chunk (vector for the compound question, BM25 for `A1-6.9.2`), hybrid search lost it. RRF rewards chunks that appear in both lists; rank 1 in one list (1/61) loses to middle ranks in both (e.g. 1/64 + 1/80). Weighted RRF, the number of candidates, compound splitting and routing clause-number questions to BM25 are compared in the evals; no tuning on three questions.
