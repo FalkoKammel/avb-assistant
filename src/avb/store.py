@@ -58,3 +58,13 @@ def replace_file(
                     Vector(vector),
                 ],
             )
+
+
+def load_chunks(conn: psycopg.Connection) -> list[tuple[int, Chunk, Source]]:
+    rows = conn.execute(
+        "SELECT id, insurer, product, version, page, clause, text FROM chunks ORDER BY id"
+    ).fetchall()
+    return [
+        (chunk_id, Chunk(text, page, clause), Source(insurer, product, version))
+        for chunk_id, insurer, product, version, page, clause, text in rows
+    ]
