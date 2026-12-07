@@ -2,7 +2,9 @@ import argparse
 import os
 import sys
 from pathlib import Path
+from typing import Literal
 
+from avb.bm25 import build_index, search_bm25
 from avb.chunk import check_numbering, chunk_blocks, context_text
 from avb.cleanup import (
     merge_hyphenated,
@@ -12,9 +14,9 @@ from avb.cleanup import (
 )
 from avb.embed import embed_texts
 from avb.extract import convert, to_blocks
-from avb.retrieve import search
+from avb.retrieve import Hit, fetch_hits, hybrid_search, search
 from avb.sources import Source, load_sources, source_for
-from avb.store import connect, create_schema, replace_file
+from avb.store import connect, create_schema, load_chunks, replace_file
 
 
 def get_dsn() -> str:
@@ -81,18 +83,52 @@ def ingest(data_dir: Path, sources_csv: Path) -> None:
             )
 
 
-def ask(question: str, k: int, insurer: str | None, product: str | None) -> None:
+def ask(
+    question: str,
+    k: int,
+    insurer: str | None,
+    product: str | None,
+    mode: Literal["vector", "bm25", "hybrid"],
+) -> None:
     dsn = get_dsn()
 
     embedded_question = embed_texts([question], "search_query")[0]
+    hits: list[Hit] = []
     with connect(dsn) as connection:
-        hits = search(
-            conn=connection,
-            query_vector=embedded_question,
-            k=k,
-            insurer=insurer,
-            product=product,
-        )
+        if mode == "vector":
+            hits = search(
+                conn=connection,
+                query_vector=embedded_question,
+                k=k,
+                insurer=insurer,
+                product=product,
+            )
+        else:
+            index = build_index(load_chunks(connection))
+            if mode == "bm25":
+                chunk_ids = search_bm25(
+                    index=index,
+                    question=question,
+                    k=k,
+                    insurer=insurer,
+                    product=product,
+                )
+                hits = fetch_hits(
+                    conn=connection,
+                    chunk_ids=chunk_ids,
+                    query_vector=embedded_question,
+                )
+            else:
+                hits = hybrid_search(
+                    conn=connection,
+                    index=index,
+                    question=question,
+                    query_vector=embedded_question,
+                    k=k,
+                    insurer=insurer,
+                    product=product,
+                )
+
         for hit in hits:
             print(
                 f"{hit.distance:.3f} {hit.insurer} {hit.product} p.{hit.page} "
@@ -117,12 +153,18 @@ def main() -> None:
     ask_parser.add_argument("question")
     ask_parser.add_argument("--insurer", help="Only chunks of this insurer")
     ask_parser.add_argument("--product", help="Only chunks of this product")
+    ask_parser.add_argument(
+        "--mode",
+        default="hybrid",
+        choices=["vector", "bm25", "hybrid"],
+        help="vector, bm25 or hybrid search",
+    )
     ask_parser.add_argument("--k", default=5, type=int, help="Number of hits")
 
     args = parser.parse_args()
     if args.command == "ingest":
         ingest(args.directory, args.source)
     elif args.command == "ask":
-        ask(args.question, args.k, args.insurer, args.product)
+        ask(args.question, args.k, args.insurer, args.product, args.mode)
     else:
         parser.print_help()

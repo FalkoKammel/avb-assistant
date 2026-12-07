@@ -4,7 +4,7 @@ import psycopg
 import pytest
 
 from avb.chunk import Chunk
-from avb.retrieve import search
+from avb.retrieve import rrf, search
 from avb.sources import Source
 from avb.store import connect, create_schema, replace_file
 
@@ -49,3 +49,18 @@ def test_insurer_filter_excludes_other_rows(conn):
     hits = search(conn=conn, query_vector=A, insurer="TEST_RETRIEVE", k=1000)
     assert all(hit.insurer == "TEST_RETRIEVE" for hit in hits)
     assert len(hits) == 2
+
+
+# ---rrf---
+
+
+def test_ranks_two_lists_correctly():
+    assert rrf([[1, 2, 3], [3, 1, 4]]) == [1, 3, 2, 4]
+
+
+def test_id_in_only_one_list_exists():
+    assert rrf([[7]]) == [7]
+
+
+def test_empty_list_returns_empty_list():
+    assert rrf([]) == []

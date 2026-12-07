@@ -4,9 +4,14 @@ from typing import LiteralString
 import psycopg
 from pgvector import Vector
 
+from avb.bm25 import Bm25Index, search_bm25
+
+CANDIDATES = 50
+
 
 @dataclass
 class Hit:
+    id: int
     distance: float
     insurer: str
     product: str
@@ -44,7 +49,7 @@ def search(
     # `where` only contains fixed SQL from this function; values go through params
     rows = conn.execute(
         f"""
-        SELECT embedding <=> %s AS distance, insurer, product, file, page, clause, text
+        SELECT id, embedding <=> %s AS distance, insurer, product, file, page, clause, text
         FROM chunks
         {where}
         ORDER BY distance
@@ -57,3 +62,45 @@ def search(
     for row in rows:
         hits.append(Hit(*row))
     return hits
+
+
+def fetch_hits(
+    conn: psycopg.Connection, chunk_ids: list[int], query_vector: list[float]
+) -> list[Hit]:
+    rows = conn.execute(
+        """
+        SELECT id, embedding <=> %s AS distance, insurer, product, file, page, clause, text
+        FROM chunks
+        WHERE id = ANY(%s)
+        """,
+        [Vector(query_vector), chunk_ids],
+    ).fetchall()
+    hits: dict[int, Hit] = {}
+    for row in rows:
+        hits[row[0]] = Hit(*row)
+    return [hits[chunk_id] for chunk_id in chunk_ids]
+
+
+def hybrid_search(
+    conn: psycopg.Connection,
+    index: Bm25Index,
+    question: str,
+    query_vector: list[float],
+    k: int = 5,
+    insurer: str | None = None,
+    product: str | None = None,
+) -> list[Hit]:
+    vector_ids = [
+        hit.id for hit in search(conn, query_vector, CANDIDATES, insurer, product)
+    ]
+    bm25_ids = search_bm25(index, question, CANDIDATES, insurer, product)
+    fused_ids = rrf([vector_ids, bm25_ids])[:k]
+    return fetch_hits(conn, fused_ids, query_vector)
+
+
+def rrf(rankings: list[list[int]], k: int = 60) -> list[int]:
+    scores: dict[int, float] = {}
+    for ranking in rankings:
+        for rank, chunk_id in enumerate(ranking, start=1):
+            scores[chunk_id] = scores.get(chunk_id, 0) + 1 / (k + rank)
+    return sorted(scores, key=lambda chunk_id: scores[chunk_id], reverse=True)
