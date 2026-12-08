@@ -4,12 +4,14 @@ import sys
 from pathlib import Path
 from typing import Literal
 
+from avb.answer import MAX_DISTANCE, generate_answer
 from avb.bm25 import build_index, search_bm25
 from avb.chunk import check_numbering, chunk_blocks, context_text
 from avb.cleanup import (
     merge_hyphenated,
     remove_control_chars,
     remove_repeated,
+    remove_soft_hyphens,
     remove_table_of_contents,
 )
 from avb.embed import embed_texts
@@ -49,7 +51,8 @@ def ingest(data_dir: Path, sources_csv: Path) -> None:
         for pdf in pdfs:
             doc = convert(pdf, data_dir / "converted")
             blocks = to_blocks(doc)
-            without_control_chars = remove_control_chars(blocks)
+            without_soft_hyphens = remove_soft_hyphens(blocks)
+            without_control_chars = remove_control_chars(without_soft_hyphens)
             without_toc = remove_table_of_contents(without_control_chars)
             without_repeats = remove_repeated(without_toc)
             merged_blocks = merge_hyphenated(without_repeats)
@@ -89,6 +92,7 @@ def ask(
     insurer: str | None,
     product: str | None,
     mode: Literal["vector", "bm25", "hybrid"],
+    retrieve_only: bool,
 ) -> None:
     dsn = get_dsn()
 
@@ -129,10 +133,30 @@ def ask(
                     product=product,
                 )
 
-        for hit in hits:
+    for hit in hits:
+        print(
+            f"{hit.distance:.3f} {hit.insurer} {hit.product} p.{hit.page} "
+            f"{hit.clause or '-'} | {hit.preview()}"
+        )
+
+    if retrieve_only:
+        return
+
+    if not hits or min(hit.distance for hit in hits) > MAX_DISTANCE:
+        print("\nNot in the documents.")
+        return
+
+    answer = generate_answer(question, hits)
+    print(f"\n{answer.text}\n")
+    for citation in answer.citations:
+        mark = "✓" if citation.verified else "✗"
+        if citation.hit is None:
+            print(f'{mark} [{citation.source}] unknown source | "{citation.quote}"')
+        else:
+            hit = citation.hit
             print(
-                f"{hit.distance:.3f} {hit.insurer} {hit.product} p.{hit.page} "
-                f"{hit.clause or '-'} | {hit.preview()}"
+                f"{mark} [{citation.source}] {hit.insurer} | {hit.product} | "
+                f'p.{hit.page} | "{citation.quote}"'
             )
 
 
@@ -149,7 +173,7 @@ def main() -> None:
         "--source", default="sources.csv", type=Path, help="Path to sources.csv"
     )
 
-    ask_parser = commands.add_parser("ask", help="Search the chunks for a question")
+    ask_parser = commands.add_parser("ask", help="Answer a question from the AVB")
     ask_parser.add_argument("question")
     ask_parser.add_argument("--insurer", help="Only chunks of this insurer")
     ask_parser.add_argument("--product", help="Only chunks of this product")
@@ -160,11 +184,23 @@ def main() -> None:
         help="vector, bm25 or hybrid search",
     )
     ask_parser.add_argument("--k", default=5, type=int, help="Number of hits")
+    ask_parser.add_argument(
+        "--retrieve-only",
+        action="store_true",
+        help="Only print the hits, do not call the model",
+    )
 
     args = parser.parse_args()
     if args.command == "ingest":
         ingest(args.directory, args.source)
     elif args.command == "ask":
-        ask(args.question, args.k, args.insurer, args.product, args.mode)
+        ask(
+            args.question,
+            args.k,
+            args.insurer,
+            args.product,
+            args.mode,
+            args.retrieve_only,
+        )
     else:
         parser.print_help()
