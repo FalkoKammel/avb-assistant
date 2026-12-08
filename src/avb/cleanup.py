@@ -77,6 +77,7 @@ def merge_hyphenated(blocks: list[Block]) -> list[Block]:
 
 
 CONTROL_CHARS = re.compile(r"[\x00-\x08\x0b-\x1f]")
+SOFT_HYPHEN = re.compile(r"\xad\s*")
 TOC_TITLES = {"inhaltsverzeichnis", "inhalt"}
 
 
@@ -88,6 +89,13 @@ def remove_control_chars(blocks: list[Block]) -> list[Block]:
         if text:
             result.append(Block(text, block.page, block.kind))
     return result
+
+
+def remove_soft_hyphens(blocks: list[Block]) -> list[Block]:
+    return [
+        Block(text=SOFT_HYPHEN.sub("", block.text), page=block.page, kind=block.kind)
+        for block in blocks
+    ]
 
 
 def is_toc_heading(block: Block) -> bool:

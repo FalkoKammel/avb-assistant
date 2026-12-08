@@ -27,6 +27,7 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "boto3-stubs[bedrock-runtime]>=1.44.20",
     "pyright>=1.1.414",
     "pytest>=9.2.0",
     "ruff>=0.17.6",
