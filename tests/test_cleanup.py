@@ -1,5 +1,6 @@
 from avb.cleanup import (
     merge_hyphenated,
+    remove_soft_hyphens,
     remove_control_chars,
     remove_repeated,
     remove_table_of_contents,
@@ -245,3 +246,23 @@ def test_without_toc_unchanged():
         Block("Inhalt und Umfang des Versicherungsschutzes", 2, "text"),
     ]
     assert remove_table_of_contents(blocks) == blocks
+
+
+def test_removes_soft_hyphen_and_following_space():
+    blocks = [Block("ausdrücklich verein\xad bart", 80, "text")]
+    assert remove_soft_hyphens(blocks)[0].text == "ausdrücklich vereinbart"
+
+
+def test_removes_soft_hyphen_without_space():
+    blocks = [Block("verein\xadbart", 80, "text")]
+    assert remove_soft_hyphens(blocks)[0].text == "vereinbart"
+
+
+def test_removes_soft_hyphen_before_line_break():
+    blocks = [Block("verein\xad\nbart", 80, "text")]
+    assert remove_soft_hyphens(blocks)[0].text == "vereinbart"
+
+
+def test_keeps_normal_hyphen_and_page_and_kind():
+    blocks = [Block("Hausrat-Versicherung", 3, "heading")]
+    assert remove_soft_hyphens(blocks) == [Block("Hausrat-Versicherung", 3, "heading")]
