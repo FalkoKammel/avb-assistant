@@ -1,8 +1,8 @@
 from avb.cleanup import (
     merge_hyphenated,
-    remove_soft_hyphens,
     remove_control_chars,
     remove_repeated,
+    remove_soft_hyphens,
     remove_table_of_contents,
 )
 from avb.extract import Block
