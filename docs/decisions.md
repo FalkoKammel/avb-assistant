@@ -123,6 +123,7 @@ Each entry: context, options, decision, consequences. Newest at the bottom. Entr
 - A chunk gets the page it starts on.
 - Long sections are split at the maximum length and keep their heading as metadata.
 - Requires an extraction that detects headings and reading order (see 008).
+- Addendum (08.12.): Soft hyphens (U+00AD) and the whitespace after them are removed in cleanup (`remove_soft_hyphens`). Before this they appeared in 379 of 2,588 chunks (48 % of the VHV Hausrat chunks): words split at a line break ("verein\xad bart") broke quote verification and BM25 matching.
 
 ---
 
@@ -226,3 +227,27 @@ Each entry: context, options, decision, consequences. Newest at the bottom. Entr
 - English questions get no BM25 hits; hybrid search then equals vector search.
 - Numbers written with spaces ("A 4.2.1", "A1 3.1") only match by their dotted part.
 - A first manual check with three questions showed a weakness of plain RRF: in both cases where only one list had the right chunk (vector for the compound question, BM25 for `A1-6.9.2`), hybrid search lost it. RRF rewards chunks that appear in both lists; rank 1 in one list (1/61) loses to middle ranks in both (e.g. 1/64 + 1/80). Weighted RRF, the number of candidates, compound splitting and routing clause-number questions to BM25 are compared in the evals; no tuning on three questions.
+
+---
+
+## 013 – Answer generation and quote verification
+
+**Context:** `avb ask` must answer from the retrieved chunks with quotes that can be checked against the original text (004, 006), and refuse when the documents do not cover the question (005). Models may only run in the EU.
+
+**Options:**
+1. Free-text answer, quotes extracted afterwards: easy to prompt, hard to parse reliably.
+2. JSON requested in the prompt: often works, but nothing enforces the format.
+3. Tool use with a forced tool (`toolChoice`) and a JSON schema (answer, not_in_documents, citations with source number and quote) via the Bedrock Converse API.
+
+**Decision:** Option 3 with `eu.anthropic.claude-sonnet-4-6`, temperature 0.
+- Model: Sonnet 4.6 is the newest Sonnet this account can use in eu-central-1 (checked 08.12.: Sonnet 5, Sonnet 5.5, Haiku 5.5 and Sonnet 4.5 not available). Haiku 4.5 is compared in the evals.
+- Sources are numbered `[1]`…`[k]` in the prompt; a citation refers to a source number. Numbers outside 1…k count as unverified (no `hits[-1]` for source 0).
+- Quote verification: a quote is verified if, after collapsing whitespace and trimming, it is a substring of the original chunk text (without prefix). Empty quotes are never verified.
+- Refusal: if the smallest distance among the hits is above `MAX_DISTANCE` (0.65, provisional), the model is not called. The threshold is calibrated in the evals; `--retrieve-only` prints hits without refusal for that purpose.
+
+**Consequences:**
+- First run (3 questions): refusal worked ("wie alt bist du?", best hit 0.744); quotes in German also for English questions.
+- Quotes with "[...]" are not verified; the model sometimes uses them despite the prompt. Whether to allow split quotes (all parts in the same chunk, in order) is decided by the citation accuracy in the evals.
+- Only the `citations` field is verified. Quotes the model writes into the answer text are not checked; open for W2 (forbid quotes in the answer text or check them too).
+- Answers are only as good as the retrieved chunks: with hybrid search the German bicycle question lost the Haftpflichtkasse clause C1, and the answer wrongly said Haftpflichtkasse does not cover bicycle theft (see 012).
+- Results vary slightly between runs even at temperature 0; accuracy is measured over the full eval set, not single runs.
