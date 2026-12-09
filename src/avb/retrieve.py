@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-from typing import LiteralString
+from typing import Literal, LiteralString
 
 import psycopg
 from pgvector import Vector
@@ -7,6 +7,8 @@ from pgvector import Vector
 from avb.bm25 import Bm25Index, search_bm25
 
 CANDIDATES = 50
+
+Mode = Literal["vector", "bm25", "hybrid"]
 
 
 @dataclass
@@ -104,3 +106,23 @@ def rrf(rankings: list[list[int]], k: int = 60) -> list[int]:
         for rank, chunk_id in enumerate(ranking, start=1):
             scores[chunk_id] = scores.get(chunk_id, 0) + 1 / (k + rank)
     return sorted(scores, key=lambda chunk_id: scores[chunk_id], reverse=True)
+
+
+def retrieve(
+    conn: psycopg.Connection,
+    index: Bm25Index | None,
+    question: str,
+    query_vector: list[float],
+    mode: Mode,
+    k: int = 5,
+    insurer: str | None = None,
+    product: str | None = None,
+) -> list[Hit]:
+    if mode == "vector":
+        return search(conn, query_vector, k, insurer, product)
+    if index is None:
+        raise ValueError(f"mode {mode!r} needs a BM25 index")
+    if mode == "bm25":
+        chunk_ids = search_bm25(index, question, k, insurer, product)
+        return fetch_hits(conn, chunk_ids, query_vector)
+    return hybrid_search(conn, index, question, query_vector, k, insurer, product)

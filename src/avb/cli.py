@@ -2,10 +2,9 @@ import argparse
 import os
 import sys
 from pathlib import Path
-from typing import Literal
 
 from avb.answer import MAX_DISTANCE, generate_answer
-from avb.bm25 import build_index, search_bm25
+from avb.bm25 import Bm25Index, build_index
 from avb.chunk import check_numbering, chunk_blocks, context_text
 from avb.cleanup import (
     merge_hyphenated,
@@ -16,7 +15,7 @@ from avb.cleanup import (
 )
 from avb.embed import embed_texts
 from avb.extract import convert, to_blocks
-from avb.retrieve import Hit, fetch_hits, hybrid_search, search
+from avb.retrieve import Mode, retrieve
 from avb.sources import Source, load_sources, source_for
 from avb.store import connect, create_schema, load_chunks, replace_file
 
@@ -91,47 +90,26 @@ def ask(
     k: int,
     insurer: str | None,
     product: str | None,
-    mode: Literal["vector", "bm25", "hybrid"],
+    mode: Mode,
     retrieve_only: bool,
 ) -> None:
     dsn = get_dsn()
+    query_vector = embed_texts([question], "search_query")[0]
 
-    embedded_question = embed_texts([question], "search_query")[0]
-    hits: list[Hit] = []
     with connect(dsn) as connection:
-        if mode == "vector":
-            hits = search(
-                conn=connection,
-                query_vector=embedded_question,
-                k=k,
-                insurer=insurer,
-                product=product,
-            )
-        else:
+        index: Bm25Index | None = None
+        if mode != "vector":
             index = build_index(load_chunks(connection))
-            if mode == "bm25":
-                chunk_ids = search_bm25(
-                    index=index,
-                    question=question,
-                    k=k,
-                    insurer=insurer,
-                    product=product,
-                )
-                hits = fetch_hits(
-                    conn=connection,
-                    chunk_ids=chunk_ids,
-                    query_vector=embedded_question,
-                )
-            else:
-                hits = hybrid_search(
-                    conn=connection,
-                    index=index,
-                    question=question,
-                    query_vector=embedded_question,
-                    k=k,
-                    insurer=insurer,
-                    product=product,
-                )
+        hits = retrieve(
+            conn=connection,
+            index=index,
+            question=question,
+            query_vector=query_vector,
+            mode=mode,
+            k=k,
+            insurer=insurer,
+            product=product,
+        )
 
     for hit in hits:
         print(
