@@ -1,0 +1,7486 @@
+[
+  {
+    "id": "q01",
+    "type": "cross",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.420187846455784,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        38
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 3
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "q01",
+    "type": "cross",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.4234479665756061,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_vhv.pdf",
+        4
+      ],
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_vhv.pdf",
+        59
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        30
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 3
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "q01",
+    "type": "cross",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.4234479665756061,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_vhv.pdf",
+        59
+      ],
+      [
+        "hausrat_vhv.pdf",
+        81
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        31
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 3
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "q01",
+    "type": "cross",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.4621509038119883,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        5
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 3
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "q01",
+    "type": "cross",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": null,
+    "found": [],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 3
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "q01",
+    "type": "cross",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.4621509038119883,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        5
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 3
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "cross",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.5565318200905216,
+    "found": [
+      [
+        "phv_vhv.pdf",
+        30
+      ],
+      [
+        "phv_vpv.pdf",
+        14
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        93
+      ],
+      [
+        "hausrat_vpv.pdf",
+        36
+      ],
+      [
+        "hausrat_vpv.pdf",
+        38
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "cross",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.6998284131441905,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        148
+      ],
+      [
+        "hausrat_vhv.pdf",
+        29
+      ],
+      [
+        "hausrat_vhv.pdf",
+        69
+      ],
+      [
+        "phv_vhv.pdf",
+        49
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        145
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "cross",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.5565318200905216,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        125
+      ],
+      [
+        "phv_vhv.pdf",
+        30
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        148
+      ],
+      [
+        "phv_vpv.pdf",
+        14
+      ],
+      [
+        "hausrat_vhv.pdf",
+        29
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "cross",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.5582158336896699,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        14
+      ],
+      [
+        "phv_vhv.pdf",
+        30
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        32
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        93
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        77
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "cross",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.7165642723349575,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        74
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "hausrat_vhv.pdf",
+        30
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "cross",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.5582158336896699,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        14
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_vhv.pdf",
+        30
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        32
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "cross",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.522987839819447,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        45
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        53
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        39
+      ],
+      [
+        "phv_vhv.pdf",
+        67
+      ],
+      [
+        "phv_vhv.pdf",
+        31
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 31
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "cross",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.6361816308606636,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        46
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        157
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        82
+      ],
+      [
+        "hausrat_vpv.pdf",
+        35
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        134
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 31
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "cross",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.522987839819447,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        14
+      ],
+      [
+        "phv_vhv.pdf",
+        31
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "phv_vpv.pdf",
+        12
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        45
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 31
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "cross",
+    "lang": "en",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.5439268052577972,
+    "found": [
+      [
+        "phv_vhv.pdf",
+        67
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        107
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        53
+      ],
+      [
+        "hausrat_vpv.pdf",
+        38
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        35
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 31
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "cross",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.5823647851456636,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        74
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        3
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 31
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "cross",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.5439268052577972,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        3
+      ],
+      [
+        "phv_vhv.pdf",
+        67
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        107
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 31
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "type": "cross",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.4857219747139191,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        26
+      ],
+      [
+        "hausrat_vpv.pdf",
+        20
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        28
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        17
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 4
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 17
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 28
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 4
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 11
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 26
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 63
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "type": "cross",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.48589956760406494,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "hausrat_vpv.pdf",
+        20
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        12
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        10
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        12
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 4
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 17
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 28
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 4
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 11
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 26
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 63
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "type": "cross",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.4857219747139191,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "hausrat_vpv.pdf",
+        20
+      ],
+      [
+        "hausrat_vhv.pdf",
+        26
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        28
+      ],
+      [
+        "hausrat_vhv.pdf",
+        83
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 4
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 17
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 28
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 4
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 11
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 26
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 63
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "type": "cross",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.4667714794601736,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        20
+      ],
+      [
+        "hausrat_vhv.pdf",
+        26
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        28
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        17
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 4
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 17
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 28
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 4
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 11
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 26
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 63
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "type": "cross",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.48877355255607624,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        83
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        28
+      ],
+      [
+        "hausrat_vhv.pdf",
+        26
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        42
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 4
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 17
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 28
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 4
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 11
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 26
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 63
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "type": "cross",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.4667714794601736,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "hausrat_vhv.pdf",
+        26
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        28
+      ],
+      [
+        "hausrat_vpv.pdf",
+        20
+      ],
+      [
+        "hausrat_vhv.pdf",
+        83
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 4
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 17
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 28
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 4
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 11
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 26
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 63
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "cross",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.46710286544306034,
+    "found": [
+      [
+        "phv_vhv.pdf",
+        30
+      ],
+      [
+        "phv_vhv.pdf",
+        30
+      ],
+      [
+        "phv_vpv.pdf",
+        14
+      ],
+      [
+        "phv_vpv.pdf",
+        13
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        34
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 13
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "cross",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.7207431626762839,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        46
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        157
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        4
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        6
+      ],
+      [
+        "phv_vhv.pdf",
+        4
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 13
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "cross",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.4811983836768611,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        34
+      ],
+      [
+        "hausrat_vpv.pdf",
+        35
+      ],
+      [
+        "phv_vpv.pdf",
+        13
+      ],
+      [
+        "phv_vhv.pdf",
+        66
+      ],
+      [
+        "hausrat_vpv.pdf",
+        11
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 13
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "cross",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.5227308415552704,
+    "found": [
+      [
+        "phv_vhv.pdf",
+        30
+      ],
+      [
+        "phv_vhv.pdf",
+        30
+      ],
+      [
+        "phv_vpv.pdf",
+        14
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        34
+      ],
+      [
+        "phv_vpv.pdf",
+        13
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 13
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "cross",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.7684801747942022,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        74
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 13
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "cross",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.5227308415552704,
+    "found": [
+      [
+        "phv_vhv.pdf",
+        30
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_vhv.pdf",
+        30
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "phv_vpv.pdf",
+        14
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 13
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "fact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.4485664696355769,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        33
+      ],
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_vpv.pdf",
+        32
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "hausrat_vpv.pdf",
+        11
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "fact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.6438582964112405,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        46
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        157
+      ],
+      [
+        "phv_vpv.pdf",
+        15
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        8
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        5
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "fact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.4485664696355769,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        33
+      ],
+      [
+        "hausrat_vhv.pdf",
+        81
+      ],
+      [
+        "hausrat_vpv.pdf",
+        18
+      ],
+      [
+        "hausrat_vpv.pdf",
+        18
+      ],
+      [
+        "hausrat_vpv.pdf",
+        13
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "fact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.4941123134955986,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_vpv.pdf",
+        33
+      ],
+      [
+        "hausrat_vpv.pdf",
+        33
+      ],
+      [
+        "hausrat_vpv.pdf",
+        32
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "fact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.4941123134955986,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        5
+      ],
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        38
+      ],
+      [
+        "hausrat_vpv.pdf",
+        11
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "fact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.4941123134955986,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_vpv.pdf",
+        33
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "hausrat_vpv.pdf",
+        11
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "fact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.4729388323949366,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        36
+      ],
+      [
+        "hausrat_vpv.pdf",
+        35
+      ],
+      [
+        "hausrat_vpv.pdf",
+        36
+      ],
+      [
+        "phv_vpv.pdf",
+        39
+      ],
+      [
+        "phv_vpv.pdf",
+        42
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 35
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "fact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.4980148820294332,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        30
+      ],
+      [
+        "hausrat_vpv.pdf",
+        35
+      ],
+      [
+        "hausrat_vpv.pdf",
+        32
+      ],
+      [
+        "phv_vpv.pdf",
+        39
+      ],
+      [
+        "phv_vpv.pdf",
+        29
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 35
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "fact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.4980148820294332,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        35
+      ],
+      [
+        "hausrat_vpv.pdf",
+        32
+      ],
+      [
+        "phv_vpv.pdf",
+        39
+      ],
+      [
+        "phv_vpv.pdf",
+        30
+      ],
+      [
+        "hausrat_vpv.pdf",
+        29
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 35
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "fact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.5122787516366301,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        36
+      ],
+      [
+        "hausrat_vpv.pdf",
+        35
+      ],
+      [
+        "hausrat_vpv.pdf",
+        36
+      ],
+      [
+        "phv_vpv.pdf",
+        39
+      ],
+      [
+        "hausrat_vpv.pdf",
+        5
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 35
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "fact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.5122787516366301,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        36
+      ],
+      [
+        "phv_vpv.pdf",
+        2
+      ],
+      [
+        "hausrat_vhv.pdf",
+        25
+      ],
+      [
+        "hausrat_vhv.pdf",
+        24
+      ],
+      [
+        "hausrat_vhv.pdf",
+        26
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 35
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "fact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.5122787516366301,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        36
+      ],
+      [
+        "hausrat_vpv.pdf",
+        35
+      ],
+      [
+        "phv_vpv.pdf",
+        2
+      ],
+      [
+        "hausrat_vpv.pdf",
+        36
+      ],
+      [
+        "hausrat_vhv.pdf",
+        25
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 35
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "type": "fact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.2763631775162697,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        32
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        16
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        41
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        29
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        108
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "type": "fact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.5795255899429291,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        34
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        24
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        83
+      ],
+      [
+        "phv_vhv.pdf",
+        20
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        36
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "type": "fact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.2763631775162697,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        32
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        32
+      ],
+      [
+        "hausrat_vhv.pdf",
+        61
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        32
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        34
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "type": "fact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.3782426118850708,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        32
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        16
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        29
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        41
+      ],
+      [
+        "hausrat_vpv.pdf",
+        16
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "type": "fact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.665534039405939,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "hausrat_vhv.pdf",
+        81
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        137
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        137
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        137
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "type": "fact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.3782426118850708,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        28
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        32
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        16
+      ],
+      [
+        "hausrat_vhv.pdf",
+        81
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "fact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.4476125671748089,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        27
+      ],
+      [
+        "hausrat_vpv.pdf",
+        21
+      ],
+      [
+        "hausrat_vpv.pdf",
+        21
+      ],
+      [
+        "hausrat_vpv.pdf",
+        36
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        28
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "fact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.628985267013749,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        29
+      ],
+      [
+        "hausrat_vpv.pdf",
+        46
+      ],
+      [
+        "phv_vpv.pdf",
+        41
+      ],
+      [
+        "hausrat_vpv.pdf",
+        35
+      ],
+      [
+        "phv_vpv.pdf",
+        29
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "fact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.4476125671748089,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        35
+      ],
+      [
+        "hausrat_vhv.pdf",
+        27
+      ],
+      [
+        "phv_vpv.pdf",
+        29
+      ],
+      [
+        "hausrat_vpv.pdf",
+        21
+      ],
+      [
+        "hausrat_vpv.pdf",
+        46
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "fact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.45022857189178467,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        21
+      ],
+      [
+        "hausrat_vhv.pdf",
+        27
+      ],
+      [
+        "hausrat_vpv.pdf",
+        21
+      ],
+      [
+        "hausrat_vpv.pdf",
+        21
+      ],
+      [
+        "hausrat_vpv.pdf",
+        20
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "fact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.6605172753334045,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        36
+      ],
+      [
+        "hausrat_vpv.pdf",
+        38
+      ],
+      [
+        "hausrat_vpv.pdf",
+        29
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_vpv.pdf",
+        29
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "fact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.45022857189178467,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        36
+      ],
+      [
+        "hausrat_vpv.pdf",
+        35
+      ],
+      [
+        "hausrat_vpv.pdf",
+        21
+      ],
+      [
+        "phv_vpv.pdf",
+        36
+      ],
+      [
+        "hausrat_vhv.pdf",
+        27
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "fact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.4420572519302368,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        25
+      ],
+      [
+        "hausrat_vhv.pdf",
+        25
+      ],
+      [
+        "hausrat_vhv.pdf",
+        28
+      ],
+      [
+        "hausrat_vhv.pdf",
+        62
+      ],
+      [
+        "hausrat_vhv.pdf",
+        85
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 25
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 62
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "fact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.4733425974845886,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        29
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "hausrat_vpv.pdf",
+        13
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        41
+      ],
+      [
+        "hausrat_vpv.pdf",
+        18
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 25
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 62
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "fact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.4420572519302368,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "hausrat_vhv.pdf",
+        25
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        41
+      ],
+      [
+        "hausrat_vhv.pdf",
+        67
+      ],
+      [
+        "hausrat_vpv.pdf",
+        18
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 25
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 62
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "fact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.46231654061773564,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        25
+      ],
+      [
+        "hausrat_vhv.pdf",
+        25
+      ],
+      [
+        "hausrat_vhv.pdf",
+        64
+      ],
+      [
+        "hausrat_vhv.pdf",
+        28
+      ],
+      [
+        "hausrat_vhv.pdf",
+        85
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 25
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 62
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "fact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.6716044447304141,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        82
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        55
+      ],
+      [
+        "phv_vpv.pdf",
+        20
+      ],
+      [
+        "phv_vhv.pdf",
+        60
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        32
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 25
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 62
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "fact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.46231654061773564,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        67
+      ],
+      [
+        "hausrat_vhv.pdf",
+        25
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        82
+      ],
+      [
+        "hausrat_vhv.pdf",
+        25
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        55
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 25
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 62
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "fact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.4715628308989296,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        19
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        32
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        29
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        38
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        85
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 19
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "fact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.613025062499936,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        28
+      ],
+      [
+        "hausrat_vpv.pdf",
+        20
+      ],
+      [
+        "hausrat_vhv.pdf",
+        26
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        35
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        69
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 19
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "fact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.47889554500579834,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        38
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        32
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        19
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        27
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        19
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 19
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "fact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.43454175407192164,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        19
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        26
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        29
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        85
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        108
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 19
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "fact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.5996300935524751,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        14
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        158
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        47
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        59
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        87
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 19
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "fact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.43454175407192164,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        19
+      ],
+      [
+        "hausrat_vhv.pdf",
+        14
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        26
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        158
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        29
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 19
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "fact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.46483105840312733,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "phv_vhv.pdf",
+        64
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        92
+      ],
+      [
+        "hausrat_vpv.pdf",
+        21
+      ],
+      [
+        "hausrat_vpv.pdf",
+        48
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "fact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.653429588471079,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        46
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        157
+      ],
+      [
+        "hausrat_vpv.pdf",
+        22
+      ],
+      [
+        "phv_vpv.pdf",
+        41
+      ],
+      [
+        "hausrat_vpv.pdf",
+        43
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "fact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.46483105840312733,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        13
+      ],
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        46
+      ],
+      [
+        "phv_vhv.pdf",
+        64
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        157
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "fact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.47907257080078125,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        21
+      ],
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "phv_vhv.pdf",
+        64
+      ],
+      [
+        "hausrat_vpv.pdf",
+        13
+      ],
+      [
+        "hausrat_vhv.pdf",
+        63
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "fact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.7513060121949899,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        74
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        13
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "fact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.47907257080078125,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        21
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_vhv.pdf",
+        64
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "fact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.5101693576675261,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        30
+      ],
+      [
+        "phv_vpv.pdf",
+        27
+      ],
+      [
+        "phv_vpv.pdf",
+        30
+      ],
+      [
+        "phv_vpv.pdf",
+        27
+      ],
+      [
+        "phv_vpv.pdf",
+        27
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "fact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.5913958549499483,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        131
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        42
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        5
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        9
+      ],
+      [
+        "hausrat_vhv.pdf",
+        12
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "fact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.5425328961053963,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        131
+      ],
+      [
+        "phv_vpv.pdf",
+        27
+      ],
+      [
+        "hausrat_vpv.pdf",
+        29
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        42
+      ],
+      [
+        "phv_vpv.pdf",
+        41
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "fact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.5319719593541639,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        30
+      ],
+      [
+        "phv_vpv.pdf",
+        27
+      ],
+      [
+        "phv_vpv.pdf",
+        30
+      ],
+      [
+        "phv_vpv.pdf",
+        27
+      ],
+      [
+        "phv_vpv.pdf",
+        27
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "fact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.6652959188642544,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        132
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        42
+      ],
+      [
+        "hausrat_vhv.pdf",
+        85
+      ],
+      [
+        "phv_vpv.pdf",
+        20
+      ],
+      [
+        "hausrat_vhv.pdf",
+        85
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "fact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.6003978072885612,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        132
+      ],
+      [
+        "phv_vpv.pdf",
+        32
+      ],
+      [
+        "phv_vpv.pdf",
+        27
+      ],
+      [
+        "hausrat_vpv.pdf",
+        29
+      ],
+      [
+        "hausrat_vpv.pdf",
+        29
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "fact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.37179990150929676,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        20
+      ],
+      [
+        "hausrat_vpv.pdf",
+        15
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        16
+      ],
+      [
+        "hausrat_vhv.pdf",
+        21
+      ],
+      [
+        "hausrat_vhv.pdf",
+        22
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "fact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.37179990150929676,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        20
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        16
+      ],
+      [
+        "hausrat_vpv.pdf",
+        15
+      ],
+      [
+        "hausrat_vhv.pdf",
+        14
+      ],
+      [
+        "phv_vpv.pdf",
+        35
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "fact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.37179990150929676,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        20
+      ],
+      [
+        "hausrat_vpv.pdf",
+        15
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        16
+      ],
+      [
+        "hausrat_vhv.pdf",
+        22
+      ],
+      [
+        "hausrat_vhv.pdf",
+        22
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "fact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.4148455014916945,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        20
+      ],
+      [
+        "hausrat_vpv.pdf",
+        15
+      ],
+      [
+        "hausrat_vhv.pdf",
+        22
+      ],
+      [
+        "hausrat_vhv.pdf",
+        21
+      ],
+      [
+        "hausrat_vhv.pdf",
+        58
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "fact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.7171799709093583,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        108
+      ],
+      [
+        "phv_vpv.pdf",
+        33
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        85
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        90
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        26
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "fact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.5263333022594452,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        21
+      ],
+      [
+        "hausrat_vhv.pdf",
+        47
+      ],
+      [
+        "hausrat_vhv.pdf",
+        21
+      ],
+      [
+        "hausrat_vhv.pdf",
+        71
+      ],
+      [
+        "hausrat_vhv.pdf",
+        12
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "fact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.5310818869520351,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        14
+      ],
+      [
+        "phv_vpv.pdf",
+        36
+      ],
+      [
+        "phv_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_vpv.pdf",
+        39
+      ],
+      [
+        "phv_vpv.pdf",
+        27
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "fact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.6592010259628296,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        127
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        4
+      ],
+      [
+        "hausrat_vhv.pdf",
+        5
+      ],
+      [
+        "hausrat_vhv.pdf",
+        72
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        23
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "fact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.5310818869520351,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        38
+      ],
+      [
+        "phv_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_vpv.pdf",
+        37
+      ],
+      [
+        "phv_vpv.pdf",
+        14
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        127
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "fact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.5634742379188507,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        14
+      ],
+      [
+        "phv_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_vpv.pdf",
+        38
+      ],
+      [
+        "phv_vpv.pdf",
+        27
+      ],
+      [
+        "phv_vpv.pdf",
+        36
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "fact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.7112655725697992,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        74
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "fact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.5634742379188507,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        31
+      ],
+      [
+        "phv_vpv.pdf",
+        10
+      ],
+      [
+        "hausrat_vpv.pdf",
+        38
+      ],
+      [
+        "phv_vpv.pdf",
+        14
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        48
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "exact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.5444945285762424,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ],
+      [
+        "phv_vhv.pdf",
+        18
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        19
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        16
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 22
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "exact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.6658406058454869,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ],
+      [
+        "phv_vhv.pdf",
+        22
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        53
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        80
+      ],
+      [
+        "hausrat_vpv.pdf",
+        17
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 22
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "exact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.5444945285762424,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ],
+      [
+        "hausrat_vpv.pdf",
+        17
+      ],
+      [
+        "hausrat_vpv.pdf",
+        15
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        34
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 22
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "exact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.5843549467671044,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        19
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ],
+      [
+        "phv_vhv.pdf",
+        18
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ],
+      [
+        "hausrat_vpv.pdf",
+        15
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 22
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "exact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.6818743727356921,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ],
+      [
+        "phv_vhv.pdf",
+        22
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        53
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        80
+      ],
+      [
+        "hausrat_vpv.pdf",
+        17
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 22
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "exact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.5843549467671044,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ],
+      [
+        "hausrat_vpv.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        19
+      ],
+      [
+        "hausrat_vpv.pdf",
+        15
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 22
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "exact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.6496499002397179,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        83
+      ],
+      [
+        "phv_vpv.pdf",
+        20
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        69
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        35
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        99
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 83
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "exact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.6496499002397179,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        5
+      ],
+      [
+        "phv_vpv.pdf",
+        5
+      ],
+      [
+        "hausrat_vhv.pdf",
+        83
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        21
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        22
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 83
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "exact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.6496499002397179,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        83
+      ],
+      [
+        "hausrat_vpv.pdf",
+        5
+      ],
+      [
+        "phv_vpv.pdf",
+        5
+      ],
+      [
+        "phv_vpv.pdf",
+        22
+      ],
+      [
+        "phv_vpv.pdf",
+        20
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 83
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "exact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.687911547671372,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        83
+      ],
+      [
+        "phv_vpv.pdf",
+        20
+      ],
+      [
+        "phv_vpv.pdf",
+        21
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        36
+      ],
+      [
+        "phv_vpv.pdf",
+        22
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 83
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "exact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.687911547671372,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        83
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        53
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        162
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        11
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        7
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 83
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "exact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.687911547671372,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        83
+      ],
+      [
+        "phv_vpv.pdf",
+        20
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        53
+      ],
+      [
+        "phv_vpv.pdf",
+        21
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        162
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 83
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "exact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.5875563621520996,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        58
+      ],
+      [
+        "hausrat_vhv.pdf",
+        58
+      ],
+      [
+        "hausrat_vhv.pdf",
+        64
+      ],
+      [
+        "hausrat_vhv.pdf",
+        63
+      ],
+      [
+        "hausrat_vhv.pdf",
+        63
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "exact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.60619056224823,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        63
+      ],
+      [
+        "hausrat_vhv.pdf",
+        58
+      ],
+      [
+        "hausrat_vhv.pdf",
+        56
+      ],
+      [
+        "phv_vhv.pdf",
+        54
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        29
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "exact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.6053149700164795,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        63
+      ],
+      [
+        "hausrat_vhv.pdf",
+        64
+      ],
+      [
+        "hausrat_vhv.pdf",
+        58
+      ],
+      [
+        "phv_vhv.pdf",
+        18
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        29
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "exact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.6017559170722961,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        58
+      ],
+      [
+        "hausrat_vhv.pdf",
+        79
+      ],
+      [
+        "hausrat_vhv.pdf",
+        63
+      ],
+      [
+        "hausrat_vhv.pdf",
+        58
+      ],
+      [
+        "hausrat_vhv.pdf",
+        63
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "exact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.6269107460975647,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        63
+      ],
+      [
+        "hausrat_vhv.pdf",
+        58
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        29
+      ],
+      [
+        "hausrat_vhv.pdf",
+        64
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        92
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "exact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.6017559170722961,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        63
+      ],
+      [
+        "hausrat_vhv.pdf",
+        64
+      ],
+      [
+        "hausrat_vhv.pdf",
+        58
+      ],
+      [
+        "hausrat_vhv.pdf",
+        58
+      ],
+      [
+        "hausrat_vhv.pdf",
+        63
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "exact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.4956738653377294,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        68
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        31
+      ],
+      [
+        "hausrat_vhv.pdf",
+        68
+      ],
+      [
+        "hausrat_vhv.pdf",
+        59
+      ],
+      [
+        "hausrat_vhv.pdf",
+        17
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 31
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 59
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 68
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "exact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.4956738653377294,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        68
+      ],
+      [
+        "hausrat_vhv.pdf",
+        14
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        31
+      ],
+      [
+        "hausrat_vhv.pdf",
+        68
+      ],
+      [
+        "hausrat_vhv.pdf",
+        81
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 31
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 59
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 68
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "exact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.4956738653377294,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        68
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        31
+      ],
+      [
+        "hausrat_vhv.pdf",
+        68
+      ],
+      [
+        "hausrat_vhv.pdf",
+        59
+      ],
+      [
+        "hausrat_vhv.pdf",
+        59
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 31
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 59
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 68
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "exact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.4902403354644739,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        68
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        31
+      ],
+      [
+        "hausrat_vhv.pdf",
+        68
+      ],
+      [
+        "hausrat_vhv.pdf",
+        59
+      ],
+      [
+        "hausrat_vhv.pdf",
+        17
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 31
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 59
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 68
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "exact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.4902403354644739,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        31
+      ],
+      [
+        "hausrat_vhv.pdf",
+        68
+      ],
+      [
+        "hausrat_vhv.pdf",
+        58
+      ],
+      [
+        "hausrat_vhv.pdf",
+        68
+      ],
+      [
+        "hausrat_vhv.pdf",
+        59
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 31
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 59
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 68
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "exact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.4902403354644739,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        68
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        31
+      ],
+      [
+        "hausrat_vhv.pdf",
+        68
+      ],
+      [
+        "hausrat_vhv.pdf",
+        59
+      ],
+      [
+        "hausrat_vhv.pdf",
+        59
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 31
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 59
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 68
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "exact",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.5664128919593748,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        81
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        54
+      ],
+      [
+        "phv_vhv.pdf",
+        24
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        37
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 54
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 81
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "exact",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.5664128919593748,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        81
+      ],
+      [
+        "phv_vhv.pdf",
+        24
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        93
+      ],
+      [
+        "phv_vpv.pdf",
+        37
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 54
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 81
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "exact",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.5664128919593748,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        81
+      ],
+      [
+        "phv_vhv.pdf",
+        24
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        54
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        93
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 54
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 81
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "exact",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.5994380771778861,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        81
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        54
+      ],
+      [
+        "phv_vhv.pdf",
+        24
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        37
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 54
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 81
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "exact",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.5994380771778861,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        81
+      ],
+      [
+        "phv_vhv.pdf",
+        24
+      ],
+      [
+        "phv_vhv.pdf",
+        10
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 54
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 81
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "exact",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.5994380771778861,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        81
+      ],
+      [
+        "phv_vhv.pdf",
+        24
+      ],
+      [
+        "phv_vhv.pdf",
+        10
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        54
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 54
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 81
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "q21",
+    "type": "named",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.47354623517668804,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_vhv.pdf",
+        81
+      ],
+      [
+        "hausrat_vhv.pdf",
+        81
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      }
+    ]
+  },
+  {
+    "id": "q21",
+    "type": "named",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.6058229334143292,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        46
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        157
+      ],
+      [
+        "hausrat_vhv.pdf",
+        8
+      ],
+      [
+        "phv_vhv.pdf",
+        7
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      }
+    ]
+  },
+  {
+    "id": "q21",
+    "type": "named",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.47354623517668804,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        38
+      ],
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      }
+    ]
+  },
+  {
+    "id": "q21",
+    "type": "named",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.5077602863311732,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_vhv.pdf",
+        50
+      ],
+      [
+        "hausrat_vhv.pdf",
+        81
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      }
+    ]
+  },
+  {
+    "id": "q21",
+    "type": "named",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": true,
+    "best_distance": 0.5079852929132828,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        5
+      ],
+      [
+        "hausrat_vhv.pdf",
+        14
+      ],
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_vhv.pdf",
+        39
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      }
+    ]
+  },
+  {
+    "id": "q21",
+    "type": "named",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.5077602863311732,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        80
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        33
+      ],
+      [
+        "hausrat_vpv.pdf",
+        11
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        5
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      }
+    ]
+  },
+  {
+    "id": "q22",
+    "type": "named",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.4509796558642759,
+    "found": [
+      [
+        "phv_vhv.pdf",
+        68
+      ],
+      [
+        "phv_vpv.pdf",
+        15
+      ],
+      [
+        "phv_vpv.pdf",
+        15
+      ],
+      [
+        "phv_vhv.pdf",
+        3
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "q22",
+    "type": "named",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.5245743081227349,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        157
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        53
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        80
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        46
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "q22",
+    "type": "named",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.4940066337585449,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        53
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ],
+      [
+        "phv_vpv.pdf",
+        15
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        80
+      ],
+      [
+        "phv_vhv.pdf",
+        22
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "q22",
+    "type": "named",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.4538229703903198,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        15
+      ],
+      [
+        "phv_vhv.pdf",
+        68
+      ],
+      [
+        "phv_vpv.pdf",
+        15
+      ],
+      [
+        "phv_vpv.pdf",
+        21
+      ],
+      [
+        "phv_vhv.pdf",
+        3
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "q22",
+    "type": "named",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.6354300379753113,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        74
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "q22",
+    "type": "named",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.4538229703903198,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        11
+      ],
+      [
+        "phv_vpv.pdf",
+        15
+      ],
+      [
+        "phv_vpv.pdf",
+        20
+      ],
+      [
+        "phv_vpv.pdf",
+        15
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "type": "named",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.446302311232615,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        23
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        83
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        55
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        23
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        83
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 23
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 55
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 83
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "type": "named",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.6038286742125103,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        46
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        157
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        127
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        54
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        21
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 23
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 55
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 83
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "type": "named",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.446302311232615,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        23
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        83
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        55
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        23
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        80
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 23
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 55
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 83
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "type": "named",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.46629453107183805,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        23
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        83
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        55
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        82
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        35
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 23
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 55
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 83
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "type": "named",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.5349315980117553,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        82
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        74
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 23
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 55
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 83
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "type": "named",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.46629453107183805,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        82
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        14
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        23
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        83
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 23
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 55
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 83
+      }
+    ]
+  },
+  {
+    "id": "q24",
+    "type": "named",
+    "lang": "de",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.531937438124785,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        49
+      ],
+      [
+        "hausrat_vhv.pdf",
+        79
+      ],
+      [
+        "hausrat_vhv.pdf",
+        32
+      ],
+      [
+        "phv_vhv.pdf",
+        45
+      ],
+      [
+        "hausrat_vpv.pdf",
+        37
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 54
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "id": "q24",
+    "type": "named",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.5930907660505859,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        28
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        134
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        43
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        46
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        157
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 54
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "id": "q24",
+    "type": "named",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.5562998157083651,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        35
+      ],
+      [
+        "phv_vhv.pdf",
+        45
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        43
+      ],
+      [
+        "hausrat_vhv.pdf",
+        15
+      ],
+      [
+        "hausrat_vpv.pdf",
+        39
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 54
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "id": "q24",
+    "type": "named",
+    "lang": "en",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.5317970235226764,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        49
+      ],
+      [
+        "hausrat_vpv.pdf",
+        10
+      ],
+      [
+        "hausrat_vhv.pdf",
+        30
+      ],
+      [
+        "hausrat_vhv.pdf",
+        63
+      ],
+      [
+        "hausrat_vhv.pdf",
+        46
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 54
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "id": "q24",
+    "type": "named",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.7028723866603488,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        74
+      ],
+      [
+        "hausrat_vhv.pdf",
+        85
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 54
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "id": "q24",
+    "type": "named",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.5317970235226764,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        30
+      ],
+      [
+        "hausrat_vhv.pdf",
+        32
+      ],
+      [
+        "hausrat_vpv.pdf",
+        49
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "hausrat_vpv.pdf",
+        10
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 54
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "id": "q25",
+    "type": "named",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.43214142322540283,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        15
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "phv_vpv.pdf",
+        15
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        80
+      ],
+      [
+        "phv_vpv.pdf",
+        20
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "q25",
+    "type": "named",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.49386483430862427,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        46
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        157
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "phv_vpv.pdf",
+        10
+      ],
+      [
+        "hausrat_vpv.pdf",
+        46
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "q25",
+    "type": "named",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.49386483430862427,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        80
+      ],
+      [
+        "phv_vhv.pdf",
+        22
+      ],
+      [
+        "phv_vhv.pdf",
+        3
+      ],
+      [
+        "phv_vpv.pdf",
+        14
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "q25",
+    "type": "named",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.41741877794265747,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        15
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "phv_vpv.pdf",
+        15
+      ],
+      [
+        "phv_vpv.pdf",
+        20
+      ],
+      [
+        "phv_vpv.pdf",
+        14
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "q25",
+    "type": "named",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.6895807272445716,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        74
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        158
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "q25",
+    "type": "named",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.41741877794265747,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "phv_vpv.pdf",
+        17
+      ],
+      [
+        "phv_vpv.pdf",
+        15
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ]
+    ],
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "q26",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.7450265440328985,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "hausrat_vhv.pdf",
+        84
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        92
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        11
+      ],
+      [
+        "phv_vhv.pdf",
+        75
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q26",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.7450265440328985,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        28
+      ],
+      [
+        "hausrat_vhv.pdf",
+        84
+      ],
+      [
+        "hausrat_vhv.pdf",
+        83
+      ],
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "hausrat_vhv.pdf",
+        52
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q26",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.7450265440328985,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        84
+      ],
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        92
+      ],
+      [
+        "phv_vhv.pdf",
+        75
+      ],
+      [
+        "hausrat_vpv.pdf",
+        28
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q26",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.7627367362097817,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "hausrat_vhv.pdf",
+        9
+      ],
+      [
+        "phv_vhv.pdf",
+        8
+      ],
+      [
+        "phv_vhv.pdf",
+        75
+      ],
+      [
+        "hausrat_vhv.pdf",
+        84
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q26",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": null,
+    "found": [],
+    "expected": []
+  },
+  {
+    "id": "q26",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.7627367362097817,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        19
+      ],
+      [
+        "hausrat_vhv.pdf",
+        9
+      ],
+      [
+        "phv_vhv.pdf",
+        8
+      ],
+      [
+        "phv_vhv.pdf",
+        75
+      ],
+      [
+        "hausrat_vhv.pdf",
+        84
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q27",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.8227879318251679,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        23
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        31
+      ],
+      [
+        "hausrat_vpv.pdf",
+        33
+      ],
+      [
+        "hausrat_vhv.pdf",
+        85
+      ],
+      [
+        "hausrat_vpv.pdf",
+        18
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q27",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.9294829452654183,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        6
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        8
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        10
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        4
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        4
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q27",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.8227879318251679,
+    "found": [
+      [
+        "hausrat_vpv.pdf",
+        23
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        6
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        31
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        8
+      ],
+      [
+        "hausrat_vpv.pdf",
+        33
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q27",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.8099698126316071,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        85
+      ],
+      [
+        "hausrat_vpv.pdf",
+        49
+      ],
+      [
+        "hausrat_vpv.pdf",
+        11
+      ],
+      [
+        "hausrat_vpv.pdf",
+        5
+      ],
+      [
+        "hausrat_vpv.pdf",
+        33
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q27",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.8099698126316071,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        85
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        74
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q27",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.8099698126316071,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        85
+      ],
+      [
+        "hausrat_vpv.pdf",
+        49
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "hausrat_vpv.pdf",
+        11
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q28",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.6558429682020794,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        155
+      ],
+      [
+        "phv_vhv.pdf",
+        74
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        45
+      ],
+      [
+        "hausrat_vhv.pdf",
+        84
+      ],
+      [
+        "hausrat_vpv.pdf",
+        12
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q28",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.7783984673977776,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        6
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        8
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        10
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        137
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        36
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q28",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.6558429682020794,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        8
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        155
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        6
+      ],
+      [
+        "phv_vhv.pdf",
+        74
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        8
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q28",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.6814530586763292,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        82
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        155
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        11
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        45
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        92
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q28",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.8269922486843981,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        74
+      ],
+      [
+        "hausrat_vhv.pdf",
+        85
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q28",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.6814530586763292,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        82
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        155
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        11
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q29",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.5160680720846688,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        11
+      ],
+      [
+        "hausrat_vhv.pdf",
+        71
+      ],
+      [
+        "hausrat_vhv.pdf",
+        84
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        35
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        18
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q29",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.5922173857688904,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        41
+      ],
+      [
+        "hausrat_vpv.pdf",
+        29
+      ],
+      [
+        "hausrat_vpv.pdf",
+        31
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        130
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        45
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q29",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.5289718806743622,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        41
+      ],
+      [
+        "hausrat_vhv.pdf",
+        84
+      ],
+      [
+        "hausrat_vpv.pdf",
+        24
+      ],
+      [
+        "hausrat_vpv.pdf",
+        24
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        42
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q29",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.604120307915186,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        71
+      ],
+      [
+        "hausrat_vhv.pdf",
+        11
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        35
+      ],
+      [
+        "hausrat_vhv.pdf",
+        6
+      ],
+      [
+        "hausrat_vhv.pdf",
+        85
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q29",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.7021169840027652,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        12
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        29
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        38
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        47
+      ],
+      [
+        "hausrat_vhv.pdf",
+        12
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q29",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.604120307915186,
+    "found": [
+      [
+        "hausrat_vhv.pdf",
+        53
+      ],
+      [
+        "hausrat_vhv.pdf",
+        85
+      ],
+      [
+        "hausrat_vhv.pdf",
+        71
+      ],
+      [
+        "hausrat_vhv.pdf",
+        12
+      ],
+      [
+        "hausrat_vhv.pdf",
+        11
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q30",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.6608456165858531,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        93
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        104
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        50
+      ],
+      [
+        "hausrat_vpv.pdf",
+        19
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        76
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q30",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.7946872500982038,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        6
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        8
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        10
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        8
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        5
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q30",
+    "type": "refusal",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.6644206543094078,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        104
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        50
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        76
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        19
+      ],
+      [
+        "phv_vpv.pdf",
+        11
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q30",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "vector",
+    "hit": false,
+    "best_distance": 0.6773708674157699,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        73
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        47
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        16
+      ],
+      [
+        "hausrat_vpv.pdf",
+        19
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        68
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q30",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.7728614509105667,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        102
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        17
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        74
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        52
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q30",
+    "type": "refusal",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.6773708674157699,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        29
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        88
+      ],
+      [
+        "phv_vpv.pdf",
+        18
+      ],
+      [
+        "phv_vhv.pdf",
+        75
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        73
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "id": "q31",
+    "type": "cross",
+    "lang": "de",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.5750176057229992,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        29
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        80
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        53
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ],
+      [
+        "hausrat_vpv.pdf",
+        36
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      }
+    ]
+  },
+  {
+    "id": "q31",
+    "type": "cross",
+    "lang": "de",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.5814734697341889,
+    "found": [
+      [
+        "phv_vhv.pdf",
+        3
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        53
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        80
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        3
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      }
+    ]
+  },
+  {
+    "id": "q31",
+    "type": "cross",
+    "lang": "de",
+    "mode": "hybrid",
+    "hit": false,
+    "best_distance": 0.5814734697341889,
+    "found": [
+      [
+        "phv_haftpflichtkasse.pdf",
+        53
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        80
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ],
+      [
+        "phv_vhv.pdf",
+        3
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        53
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      }
+    ]
+  },
+  {
+    "id": "q31",
+    "type": "cross",
+    "lang": "en",
+    "mode": "vector",
+    "hit": true,
+    "best_distance": 0.5777708245652415,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        29
+      ],
+      [
+        "hausrat_vpv.pdf",
+        36
+      ],
+      [
+        "phv_vpv.pdf",
+        15
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        22
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        80
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      }
+    ]
+  },
+  {
+    "id": "q31",
+    "type": "cross",
+    "lang": "en",
+    "mode": "bm25",
+    "hit": false,
+    "best_distance": 0.8035324748119742,
+    "found": [
+      [
+        "phv_vpv.pdf",
+        11
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_haftpflichtkasse.pdf",
+        158
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        47
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        49
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      }
+    ]
+  },
+  {
+    "id": "q31",
+    "type": "cross",
+    "lang": "en",
+    "mode": "hybrid",
+    "hit": true,
+    "best_distance": 0.5777708245652415,
+    "found": [
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        29
+      ],
+      [
+        "phv_vpv.pdf",
+        11
+      ],
+      [
+        "hausrat_vpv.pdf",
+        36
+      ],
+      [
+        "hausrat_haftpflichtkasse.pdf",
+        48
+      ],
+      [
+        "phv_vpv.pdf",
+        15
+      ]
+    ],
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      }
+    ]
+  }
+]
