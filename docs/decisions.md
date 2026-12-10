@@ -251,3 +251,55 @@ Each entry: context, options, decision, consequences. Newest at the bottom. Entr
 - Only the `citations` field is verified. Quotes the model writes into the answer text are not checked; open for W2 (forbid quotes in the answer text or check them too).
 - Answers are only as good as the retrieved chunks: with hybrid search the German bicycle question lost the Haftpflichtkasse clause C1, and the answer wrongly said Haftpflichtkasse does not cover bicycle theft (see 012).
 - Results vary slightly between runs even at temperature 0; accuracy is measured over the full eval set, not single runs.
+
+---
+
+## 014 Refusal threshold: MAX_DISTANCE = 0.70, the model decides borderline cases
+
+**Date:** 2026-12-10
+**Status:** accepted (provisional until the eval set has harder refusal questions)
+
+**Context.** The app refuses without calling the model when the best hit's
+cosine distance is above `MAX_DISTANCE`. The model can also refuse via
+`not_in_documents`. We needed to decide how much of the refusal work the
+threshold should do.
+
+**Evidence** (hybrid mode, 26 answerable + 5 refusal questions, DE and EN,
+results `2026-12-10_0739.json` and `answers_2026-12-10_1554.json`):
+
+| threshold | DE correct / wrong refusals | EN correct / wrong refusals |
+|---|---|---|
+| 0.62–0.64 | 4/5 · 1/26 | 4/5 · 1/26 |
+| 0.66 | 3/5 · 0/26 | 4/5 · 1/26 |
+| 0.70 | 2/5 · 0/26 | 2/5 · 0/26 |
+
+- The answerable question lost at 0.62–0.66 is q17, an exact clause-number
+  question (best distance 0.650 DE / 0.688 EN). Clause numbers carry little
+  meaning for the embedding, so exact questions get high vector distances
+  even when BM25 finds the right chunk. A lower threshold penalizes this
+  whole question type, not one outlier.
+- With the threshold ignored, the model refused 5/5 refusal questions in both
+  languages, including q29 (distance 0.529), which no usable threshold catches.
+- The model answered q17 EN correctly with a verified quote, although the
+  0.65 threshold would have refused it.
+
+**Decision.** `MAX_DISTANCE = 0.70`. The threshold only catches clearly
+off-topic questions and saves the model call. The model decides borderline
+cases via `not_in_documents`.
+
+**Consequences.**
+- No answerable question in the eval set is refused by the threshold.
+- More questions reach the model, at slightly higher cost per off-topic question.
+- Correct refusals now depend on the model. The answer eval
+  (`evals/run_answer_evals.py`) has to show this on every prompt or model change.
+
+**Open.**
+- All 5 refusal questions are clearly out of domain. Add 2–3 in-domain
+  questions the documents don't cover (e.g. loss of a watch at VHV) and
+  re-check.
+- Refusal ignores BM25: an exact clause-number hit could bypass the threshold.
+- Flag and text can disagree (q25 DE: `not_in_documents` true, text says "Ja";
+  q24 EN: answered with another insurer). Prose is not checked.
+  - Unverified quotes are detected but still shown: q09 DE/EN invented an
+  "Exklusiv-Tarif … 10 Prozent" sentence that exists nowhere in hausrat_vpv.pdf;
+  the answer text repeats it. Handling (warn / drop / retry) is a separate decision.

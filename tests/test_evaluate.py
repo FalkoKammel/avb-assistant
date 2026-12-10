@@ -4,6 +4,7 @@ from avb.evaluate import (
     Expected,
     Question,
     QuestionType,
+    answer_metrics,
     expected_without_chunk,
     is_hit,
     load_questions,
@@ -152,3 +153,56 @@ def test_distance_at_threshold_is_not_refused() -> None:
 def test_mixed_results() -> None:
     assert refusal_counts(RESULTS, 0.60) == (1, 1)
     assert refusal_counts(RESULTS, 0.70) == (0, 0)
+
+
+# ---answer_metrics---
+
+ANSWER_EXPECTED = [{"file": "a.pdf", "page": 1}]
+
+ANSWER_RESULTS: list[dict[str, Any]] = [
+    {
+        "type": "fact",
+        "not_in_documents": False,
+        "expected": ANSWER_EXPECTED,
+        "citations": [
+            {"file": "a.pdf", "page": 1, "verified": True},
+            {"file": "a.pdf", "page": 9, "verified": False},
+        ],
+    },
+    {
+        "type": "fact",
+        "not_in_documents": False,
+        "expected": ANSWER_EXPECTED,
+        "citations": [{"file": "b.pdf", "page": 2, "verified": True}],
+    },
+    {
+        "type": "fact",
+        "not_in_documents": True,
+        "expected": ANSWER_EXPECTED,
+        "citations": [],
+    },
+    {"type": "refusal", "not_in_documents": True, "expected": [], "citations": []},
+]
+
+
+def test_answer_metrics_mixed() -> None:
+    assert answer_metrics(ANSWER_RESULTS) == {
+        "quote_accuracy": (2, 3),
+        "expected_source_cited": (1, 3),
+        "false_not_found": (1, 3),
+        "correct_refusal": (1, 1),
+    }
+
+
+def test_answer_metrics_skips_errors() -> None:
+    results = [*ANSWER_RESULTS, {"type": "fact", "error": "timeout"}]
+    assert answer_metrics(results) == answer_metrics(ANSWER_RESULTS)
+
+
+def test_answer_metrics_empty() -> None:
+    assert answer_metrics([]) == {
+        "quote_accuracy": (0, 0),
+        "expected_source_cited": (0, 0),
+        "false_not_found": (0, 0),
+        "correct_refusal": (0, 0),
+    }

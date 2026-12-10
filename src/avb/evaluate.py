@@ -72,3 +72,43 @@ def refusal_counts(results: list[dict[str, Any]], threshold: float) -> tuple[int
         else:
             wrong += 1
     return correct, wrong
+
+
+def answer_metrics(results: list[dict[str, Any]]) -> dict[str, tuple[int, int]]:
+    """Count answer-quality metrics as (count, total) pairs."""
+
+    verified_quotes = 0
+    all_quotes = 0
+    expected_cited = 0
+    false_not_found = 0
+    correct_refusals = 0
+    n_answerable = 0
+    n_refusal = 0
+
+    for result in results:
+        if "error" in result:
+            continue
+        if result["type"] == "refusal":
+            n_refusal += 1
+            if result["not_in_documents"]:
+                correct_refusals += 1
+            continue
+
+        n_answerable += 1
+        if result["not_in_documents"]:
+            false_not_found += 1
+
+        citations = result["citations"]
+        all_quotes += len(citations)
+        verified_quotes += sum(1 for c in citations if c["verified"])
+
+        expected = {(e["file"], e["page"]) for e in result["expected"]}
+        if any((c["file"], c["page"]) in expected for c in citations):
+            expected_cited += 1
+
+    return {
+        "quote_accuracy": (verified_quotes, all_quotes),
+        "expected_source_cited": (expected_cited, n_answerable),
+        "false_not_found": (false_not_found, n_answerable),
+        "correct_refusal": (correct_refusals, n_refusal),
+    }
