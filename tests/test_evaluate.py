@@ -7,9 +7,9 @@ from avb.evaluate import (
     expected_without_chunk,
     is_hit,
     load_questions,
+    refusal_counts,
 )
 from avb.retrieve import Hit
-from avb.evaluate import refusal_counts
 
 
 def hit(file: str, page: int) -> Hit:

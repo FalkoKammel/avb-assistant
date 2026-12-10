@@ -9,7 +9,7 @@ THRESHOLDS = [round(0.50 + 0.02 * i, 2) for i in range(16)]  # 0.50 .. 0.80
 
 
 def calibrate_threshold() -> None:
-    latest = sorted(RESULTS_DIR.glob("*.json"))[-1]
+    latest = max(RESULTS_DIR.glob("*.json"))
     with latest.open(encoding="utf-8") as f:
         results = json.load(f)
     print(f"Results: {latest.name}, mode {MODE}")
