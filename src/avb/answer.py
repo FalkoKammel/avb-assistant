@@ -12,7 +12,7 @@ if TYPE_CHECKING:
 
 ANSWER_MODEL_ID = "eu.anthropic.claude-sonnet-4-6"
 REGION = "eu-central-1"
-MAX_DISTANCE = 0.65
+MAX_DISTANCE = 0.70
 
 ANSWER_TOOL: "ToolTypeDef" = {
     "toolSpec": {
