@@ -68,3 +68,8 @@ def load_chunks(conn: psycopg.Connection) -> list[tuple[int, Chunk, Source]]:
         (chunk_id, Chunk(text, page, clause), Source(insurer, product, version))
         for chunk_id, insurer, product, version, page, clause, text in rows
     ]
+
+
+def chunk_start_pages(conn: psycopg.Connection) -> set[tuple[str, int]]:
+    rows = conn.execute("SELECT DISTINCT file, page FROM chunks")
+    return set(rows)
