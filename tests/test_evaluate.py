@@ -1,3 +1,5 @@
+from typing import Any
+
 from avb.evaluate import (
     Expected,
     Question,
@@ -5,6 +7,7 @@ from avb.evaluate import (
     expected_without_chunk,
     is_hit,
     load_questions,
+    refusal_counts,
 )
 from avb.retrieve import Hit
 
@@ -116,3 +119,36 @@ def test_load_questions_turns_expected_into_objects(tmp_path):
     assert [q.id for q in questions] == ["q01", "q26"]
     assert questions[0].expected == [Expected("hausrat_vhv.pdf", 52)]
     assert questions[1].expected == []
+
+
+RESULTS: list[dict[str, Any]] = [
+    {"type": "refusal", "best_distance": 0.70},
+    {"type": "refusal", "best_distance": 0.55},
+    {"type": "fact", "best_distance": 0.68},
+    {"type": "fact", "best_distance": 0.40},
+]
+
+
+def test_refusal_above_threshold_is_correct() -> None:
+    results = [{"type": "refusal", "best_distance": 0.70}]
+    assert refusal_counts(results, 0.60) == (1, 0)
+
+
+def test_refusal_below_threshold_is_not_counted() -> None:
+    results = [{"type": "refusal", "best_distance": 0.55}]
+    assert refusal_counts(results, 0.60) == (0, 0)
+
+
+def test_answerable_above_threshold_is_wrong() -> None:
+    results = [{"type": "fact", "best_distance": 0.68}]
+    assert refusal_counts(results, 0.60) == (0, 1)
+
+
+def test_distance_at_threshold_is_not_refused() -> None:
+    results = [{"type": "refusal", "best_distance": 0.70}]
+    assert refusal_counts(results, 0.70) == (0, 0)
+
+
+def test_mixed_results() -> None:
+    assert refusal_counts(RESULTS, 0.60) == (1, 1)
+    assert refusal_counts(RESULTS, 0.70) == (0, 0)

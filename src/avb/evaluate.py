@@ -1,7 +1,7 @@
 import json
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Literal
+from typing import Any, Literal
 
 from avb.retrieve import Hit
 
@@ -58,3 +58,17 @@ def expected_without_chunk(
             if (expected.file, expected.page) not in start_pages:
                 entries.append((question.id, expected))
     return entries
+
+
+def refusal_counts(results: list[dict[str, Any]], threshold: float) -> tuple[int, int]:
+    correct = 0
+    wrong = 0
+    for result in results:
+        refused = result["best_distance"] > threshold
+        if not refused:
+            continue
+        if result["type"] == "refusal":
+            correct += 1
+        else:
+            wrong += 1
+    return correct, wrong
