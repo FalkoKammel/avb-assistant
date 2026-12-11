@@ -3,7 +3,6 @@ import os
 import sys
 from pathlib import Path
 
-from avb.answer import MAX_DISTANCE, generate_answer
 from avb.bm25 import Bm25Index, build_index
 from avb.chunk import check_numbering, chunk_blocks, context_text
 from avb.cleanup import (
@@ -15,7 +14,8 @@ from avb.cleanup import (
 )
 from avb.embed import embed_texts
 from avb.extract import convert, to_blocks
-from avb.retrieve import Mode, retrieve
+from avb.retrieve import Hit, Mode
+from avb.service import answer_question, search
 from avb.sources import Source, load_sources, source_for
 from avb.store import connect, create_schema, load_chunks, replace_file
 
@@ -26,6 +26,14 @@ def get_dsn() -> str:
         print("ERROR: DATABASE_URL not set (use --env-file .env)", file=sys.stderr)
         sys.exit(1)
     return dsn
+
+
+def print_hits(hits: list[Hit]) -> None:
+    for hit in hits:
+        print(
+            f"{hit.distance:.3f} {hit.insurer} {hit.product} p.{hit.page} "
+            f"{hit.clause or '-'} | {hit.preview()}"
+        )
 
 
 def ingest(data_dir: Path, sources_csv: Path) -> None:
@@ -94,39 +102,38 @@ def ask(
     retrieve_only: bool,
 ) -> None:
     dsn = get_dsn()
-    query_vector = embed_texts([question], "search_query")[0]
 
     with connect(dsn) as connection:
         index: Bm25Index | None = None
         if mode != "vector":
             index = build_index(load_chunks(connection))
-        hits = retrieve(
-            conn=connection,
-            index=index,
-            question=question,
-            query_vector=query_vector,
+
+        if retrieve_only:
+            hits = search(
+                connection,
+                index,
+                question,
+                mode=mode,
+                k=k,
+                insurer=insurer,
+                product=product,
+            )
+            print_hits(hits)
+            return
+
+        result = answer_question(
+            connection,
+            index,
+            question,
             mode=mode,
             k=k,
             insurer=insurer,
             product=product,
         )
 
-    for hit in hits:
-        print(
-            f"{hit.distance:.3f} {hit.insurer} {hit.product} p.{hit.page} "
-            f"{hit.clause or '-'} | {hit.preview()}"
-        )
-
-    if retrieve_only:
-        return
-
-    if not hits or min(hit.distance for hit in hits) > MAX_DISTANCE:
-        print("\nNot in the documents.")
-        return
-
-    answer = generate_answer(question, hits)
-    print(f"\n{answer.text}\n")
-    for citation in answer.citations:
+    print_hits(result.hits)
+    print(f"\n{result.answer.text}\n")
+    for citation in result.answer.citations:
         mark = "✓" if citation.verified else "✗"
         if citation.hit is None:
             print(f'{mark} [{citation.source}] unknown source | "{citation.quote}"')

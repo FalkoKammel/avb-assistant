@@ -3,12 +3,13 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-from avb.answer import MAX_DISTANCE, generate_answer, verify_quote
+from avb.answer import generate_answer, verify_quote
 from avb.bm25 import build_index
 from avb.cli import get_dsn
 from avb.embed import embed_texts
 from avb.evaluate import answer_metrics, load_questions
 from avb.retrieve import retrieve
+from avb.service import MAX_DISTANCE
 from avb.store import connect, load_chunks
 
 EVALS_DIR = Path(__file__).parent
