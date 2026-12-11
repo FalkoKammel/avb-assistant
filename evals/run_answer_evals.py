@@ -5,7 +5,7 @@ from typing import Any
 
 from avb.answer import generate_answer, verify_quote
 from avb.bm25 import build_index
-from avb.cli import get_dsn
+from avb.config import get_dsn
 from avb.embed import embed_texts
 from avb.evaluate import answer_metrics, load_questions
 from avb.retrieve import retrieve

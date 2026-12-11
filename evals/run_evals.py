@@ -10,7 +10,7 @@ from datetime import datetime
 from pathlib import Path
 
 from avb.bm25 import build_index
-from avb.cli import get_dsn
+from avb.config import get_dsn
 from avb.embed import embed_texts
 from avb.evaluate import expected_without_chunk, is_hit, load_questions
 from avb.retrieve import Mode, retrieve

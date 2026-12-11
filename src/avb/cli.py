@@ -1,5 +1,4 @@
 import argparse
-import os
 import sys
 from pathlib import Path
 
@@ -12,20 +11,13 @@ from avb.cleanup import (
     remove_soft_hyphens,
     remove_table_of_contents,
 )
+from avb.config import get_dsn
 from avb.embed import embed_texts
 from avb.extract import convert, to_blocks
 from avb.retrieve import Hit, Mode
 from avb.service import answer_question, search
 from avb.sources import Source, load_sources, source_for
 from avb.store import connect, create_schema, load_chunks, replace_file
-
-
-def get_dsn() -> str:
-    dsn = os.environ.get("DATABASE_URL")
-    if dsn is None:
-        print("ERROR: DATABASE_URL not set (use --env-file .env)", file=sys.stderr)
-        sys.exit(1)
-    return dsn
 
 
 def print_hits(hits: list[Hit]) -> None:
