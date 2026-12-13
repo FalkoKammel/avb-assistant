@@ -1,0 +1,2493 @@
+[
+  {
+    "id": "q01",
+    "type": "cross",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 31
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 48
+      }
+    ],
+    "best_distance": 0.4241292657543979,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Ob Fahrraddiebstahl versichert ist, hängt vom jeweiligen Versicherer und Produkt ab:\n\n**DEVK – Hausratversicherung**\nBei der DEVK besteht grundsätzlich Versicherungsschutz für Fahrraddiebstahl, auch für geleaste oder fremdfinanzierte Fahrräder:\n„Sofern keine andere Versicherung für den Fahrraddiebstahl eintrittspflichtig ist, besteht Versicherungsschutz auch für solche Fahrräder, die Sie geleast oder anderweitig fremdfinanziert haben.\" [1]\n\n**VHV – Hausratversicherung**\nBei der VHV ist Fahrraddiebstahl **nicht automatisch** mitversichert, sondern nur als **Zusatzbaustein** (gegen zusätzlichen Beitrag):\n„Diese Zusatzbedingungen mit ergänzendem Versicherungsschutz gelten für Ihren Vertrag - nur sofern ausdrücklich vereinbart - zusätzlich zu den Allgemeinen Hausrat-Versicherungsbedingungen (VHB 2025).\" [2]\n\nAußerdem ist Fahrraddiebstahl ausdrücklich vom allgemeinen Schutz bei Straftaten ausgenommen:\n„Nicht versichert sind [...] Schäden durch Fahrraddiebstahl.\" [4]\n\nWenn der Zusatzbaustein bei der VHV vereinbart wurde, gilt Folgendes:\n- „Für Schäden durch Diebstahl von Fahrrädern und damit verbundenen Teilen (mit Ausnahme von Akkumulatoren von Elektrofahrrädern) besteht Versicherungsschutz.\" [2]\n- Die Höchstentschädigung beträgt: „Die Höchstentschädigung beträgt je Fahrrad 15.000 Euro.\" [3]\n- Es handelt sich um eine Subsidiärdeckung: „Entschädigung wird nur geleistet, soweit Entschädigung nicht aus einem anderem Versicherungsvertrag beansprucht werden kann (Subsidiärdeckung).\" [3]\n- Es müssen bestimmte Obliegenheiten eingehalten werden, z. B.: „Der Versicherungsnehmer muss das Fahrrad durch ein verkehrsübliches Schloss gegen Diebstahl sichern, wenn er es nicht zur Fortbewegung einsetzt.\" [2]",
+    "citations": [
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 49,
+        "quote": "Sofern keine andere Versicherung für den Fahrraddiebstahl eintrittspflichtig ist, besteht Versicherungsschutz auch für solche Fahrräder, die Sie geleast oder anderweitig fremdfinanziert haben.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "Diese Zusatzbedingungen mit ergänzendem Versicherungsschutz gelten für Ihren Vertrag - nur sofern ausdrücklich vereinbart - zusätzlich zu den Allgemeinen Hausrat-Versicherungsbedingungen (VHB 2025).",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 59,
+        "quote": "Nicht versichert sind\nSchäden durch Online-Kriminalität (Beispiele: Betrug beim Online-Banking oder Onlinehandel, Kredit- und Bankkartenbetrug oder durch Viren oder Schadsoftware);\nSachen, die gegen einen zusätzlichen Beitrag mitversichert werden können;\nSchäden durch Fahrraddiebstahl.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "Für Schäden durch Diebstahl von Fahrrädern und damit verbundenen Teilen (mit Ausnahme von Akkumulatoren von Elektrofahrrädern) besteht Versicherungsschutz.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "Die Höchstentschädigung beträgt je Fahrrad 15.000 Euro.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "Entschädigung wird nur geleistet, soweit Entschädigung nicht aus einem anderem Versicherungsvertrag beansprucht werden kann (Subsidiärdeckung).",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "Der Versicherungsnehmer muss das Fahrrad durch ein verkehrsübliches Schloss gegen Diebstahl sichern, wenn er es nicht zur Fortbewegung einsetzt.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q01",
+    "type": "cross",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 31
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 48
+      }
+    ],
+    "best_distance": 0.46021877110656395,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Yes, bicycle theft is covered by several insurers, though the exact conditions vary:\n\n**DEVK (Hausrat – Fahrraddiebstahlversicherung, optional coverage):**\nBicycle theft is covered as an optional add-on, provided the bicycle was locked at the time of theft:\n> \"Für die in Ihrem Eigentum stehenden Fahrräder einschließlich deren Anhänger, erstreckt sich der Versicherungsschutz auch auf Schäden durch Diebstahl, wenn Ihr Fahrrad oder Ihr Anhänger nachweislich zur Zeit des Diebstahls abgeschlossen war.\"\n(Source [2])\n\nThe bicycle must be secured with an independent lock:\n> \"Als abgeschlossen gelten Fahrräder oder Anhänger, wenn sie durch ein eigenständiges Schloss gesichert wurden. Schlösser, die dauerhaft mit dem Fahrrad oder Anhänger verbunden sind (z. B. sogenannte Rahmenschlösser), sind keine eigenständigen Schlösser.\"\n(Source [2])\n\nPedelecs are also covered under certain conditions:\n> \"Versichert sind auch elektrisch unterstützte Fahrräder (Pedelec), sofern dafür keine Versicherungspflicht besteht und deren Motorleistung 250 Watt sowie deren bauartbedingte Höchstgeschwindigkeit 25 km/h nicht übersteigt.\"\n(Source [2])\n\nAdditionally, theft of individual parts (Teilediebstahl) is covered for firmly attached parts:\n> \"Versicherungsschutz besteht für fest mit dem Fahrrad verbundene Teile, wenn sie allein gestohlen wurden, ohne dass das komplette Fahrrad entwendet wurde.\"\n(Source [1])\n\n---\n\n**Haftpflichtkasse (Hausrat – additional clause):**\nBicycle theft is covered as an additional clause, including for Pedelecs and E-Bikes:\n> \"Für Fahrräder und Fahrradanhänger erstreckt sich der Versicherungsschutz auch auf Schäden durch Diebstahl. Fahrrädern gleichgestellt sind Pedelecs sowie E-Bikes, sofern keine Versicherungspflicht besteht.\"\n(Source [3])\n\nThe policyholder must secure the bicycle with a standard lock when not in use:\n> \"Der Versicherungsnehmer hat das Fahrrad durch ein verkehrsübliches Schloss gegen Diebstahl zu sichern, wenn er es nicht zur Fortbewegung einsetzt.\"\n(Source [3])\n\nThe compensation is capped at €10,000 per insured event:\n> \"Die Entschädigung ist je Versicherungsfall auf 10.000 EUR begrenzt.\"\n(Source [3])\n\n---\n\n**VPV (Hausrat – Fahrradversicherung):**\nTheft is also covered, provided the bicycle was secured with a standard lock at the time:\n> \"Versichert ist die Beschädigung, Zerstörung oder der Verlust des Fahrrads durch: A4 5.1 Diebstahl, wenn das Fahrrad zur Zeit des Diebstahls in verkehrsüblicher Weise durch ein Schloss gesichert war.\"\n(Source [4])",
+    "citations": [
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 48,
+        "quote": "Für die in Ihrem Eigentum stehenden Fahrräder einschließlich deren Anhänger, erstreckt sich der Versicherungsschutz auch auf Schäden durch Diebstahl, wenn Ihr Fahrrad oder Ihr Anhänger nachweislich zur Zeit des Diebstahls abgeschlossen war.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 48,
+        "quote": "Als abgeschlossen gelten Fahrräder oder Anhänger, wenn sie durch ein eigenständiges Schloss gesichert wurden. Schlösser, die dauerhaft mit dem Fahrrad oder Anhänger verbunden sind (z. B. sogenannte Rahmenschlösser), sind keine eigenständigen Schlösser.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 48,
+        "quote": "Versichert sind auch elektrisch unterstützte Fahrräder (Pedelec), sofern dafür keine Versicherungspflicht besteht und deren Motorleistung 250 Watt sowie deren bauartbedingte Höchstgeschwindigkeit 25 km/h nicht übersteigt.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 49,
+        "quote": "Versicherungsschutz besteht für fest mit dem Fahrrad verbundene Teile, wenn sie allein gestohlen wurden, ohne dass das komplette Fahrrad entwendet wurde.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33,
+        "quote": "Für Fahrräder und Fahrradanhänger erstreckt sich der Versicherungsschutz auch auf Schäden durch Diebstahl. Fahrrädern gleichgestellt sind Pedelecs sowie E-Bikes, sofern keine Versicherungspflicht besteht.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33,
+        "quote": "Der Versicherungsnehmer hat das Fahrrad durch ein verkehrsübliches Schloss gegen Diebstahl zu sichern, wenn er es nicht zur Fortbewegung einsetzt.",
+        "verified": false
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33,
+        "quote": "Die Entschädigung ist je Versicherungsfall auf 10.000 EUR begrenzt.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 31,
+        "quote": "Versichert ist die Beschädigung, Zerstörung oder der Verlust des Fahrrads durch: A4 5.1 Diebstahl, wenn das Fahrrad zur Zeit des Diebstahls in verkehrsüblicher Weise durch ein Schloss gesichert war.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "cross",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 28
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 36
+      }
+    ],
+    "best_distance": 0.5565318200905216,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Ja, bei bestimmten Versicherern ist das möglich – auch wenn Ihr fünfjähriges Kind aufgrund seines Alters noch nicht haftet. Hier sind die relevanten Regelungen:\n\n**VHV (Privathaftpflicht):**\nAuf Ihren Wunsch werden Schäden auch ohne Haftung ersetzt. Der Versicherer behält sich jedoch vor, Rückgriffsansprüche gegen aufsichtspflichtige Dritte geltend zu machen.\n\n> „Auf Wunsch des Versicherungsnehmers werden Schäden auch dann ersetzt, wenn keine Haftung besteht, weil der Versicherungsnehmer oder eine versicherte Person nach §§ 827 bis 829 des Bürgerlichen Gesetzbuches (BGB) nicht verantwortlich war (z. B. wegen Minderjährigkeit). Der Versicherer behält sich Rückgriffsansprüche (Regresse) wegen seiner Aufwendungen gegen schadenersatzpflichtige Dritte (z. B. Aufsichtspflichtige), soweit sie nicht Versicherte dieses Vertrages sind, vor.\" [2]\n\n**VPV (Privathaftpflicht):**\nAuch hier wird auf Wunsch geleistet, allerdings mit einer Höchstgrenze und bestimmten Ausschlüssen. Wichtig: Es darf keine Verletzung der Aufsichtspflicht vorliegen.\n\n> „Auf Ihren Wunsch ersetzen wir Schäden auch dann, wenn keine Haftung besteht, weil Sie oder eine versicherte Person wegen einer unwillkürlichen, nicht vom freien Willen erfolgten Handlung, einer Geistes- oder Bewusstseinsstörungen (z. B. infolge Demenz) gemäß § 827 BGB oder als Kind gemäß § 828 BGB nicht verantwortlich sind und keine Verletzung der Aufsichtspflicht vorliegt.\" [4]\n\n> „Wir leisten Schadensersatz bis zu einer Höhe von 20.000 €. Wenn Sie den Exklusiv-Tarif vereinbart haben, leisten wir bis zu einer Höhe von 30.000 €. Die Höchstersatzleistung für alle Schadenfälle eines Versicherungsjahres ist auf das Doppelte der Höchstersatzleistung beschränkt.\" [4]\n\n**Fazit:** Beide Versicherer (VHV und VPV) können den Schaden auf Wunsch übernehmen, obwohl Ihr Kind noch nicht deliktfähig ist. Bei der VPV gilt dies jedoch nur, wenn keine Aufsichtspflichtverletzung vorliegt, und es gelten Höchstgrenzen. Bitte beachten Sie, dass die genauen Bedingungen von Ihrem jeweiligen Versicherungsvertrag abhängen.",
+    "citations": [
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30,
+        "quote": "Auf Wunsch des Versicherungsnehmers werden Schäden auch dann ersetzt, wenn keine Haftung besteht, weil der Versicherungsnehmer oder eine versicherte Person nach §§ 827 bis 829 des Bürgerlichen Gesetzbuches (BGB) nicht verantwortlich war (z. B. wegen Minderjährigkeit). Der Versicherer behält sich Rückgriffsansprüche (Regresse) wegen seiner Aufwendungen gegen schadenersatzpflichtige Dritte (z. B. Aufsichtspflichtige), soweit sie nicht Versicherte dieses Vertrages sind, vor.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14,
+        "quote": "Auf Ihren Wunsch ersetzen wir Schäden auch dann, wenn keine Haftung besteht, weil Sie oder eine versicherte Person wegen einer unwillkürlichen, nicht vom freien Willen erfolgten Handlung, einer Geistes- oder Bewusstseinsstörungen (z. B. infolge Demenz) gemäß § 827 BGB oder als Kind gemäß § 828 BGB nicht verantwortlich sind und keine Verletzung der Aufsichtspflicht vorliegt.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14,
+        "quote": "Wir leisten Schadensersatz bis zu einer Höhe von 20.000 €. Wenn Sie den Exklusiv-Tarif vereinbart haben, leisten wir bis zu einer Höhe von 30.000 €. Die Höchstersatzleistung für alle Schadenfälle eines Versicherungsjahres ist auf das Doppelte der Höchstersatzleistung beschränkt.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "cross",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 28
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 36
+      }
+    ],
+    "best_distance": 0.5582158336896699,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Yes, several insurers cover exactly this situation — damage caused by a young child who is not legally liable (deliktunfähig). Here is what the relevant AVB say:\n\n**VPV – Privathaftpflicht**\nVPV pays on request even when there is no legal liability, including for children who are not responsible under § 828 BGB:\n> „Auf Ihren Wunsch ersetzen wir Schäden auch dann, wenn keine Haftung besteht, weil Sie oder eine versicherte Person wegen einer unwillkürlichen, nicht vom freien Willen erfolgten Handlung, einer Geistes- oder Bewusstseinsstörungen (z. B. infolge Demenz) gemäß § 827 BGB oder als Kind gemäß § 828 BGB nicht verantwortlich sind und keine Verletzung der Aufsichtspflicht vorliegt.\"\nThe limit is €20,000 per claim (or €30,000 in the Exklusiv tariff), capped at double that amount per insurance year. [1]\n\n**VHV – Privathaftpflicht**\nVHV also covers damage on request even without liability, explicitly mentioning minority as an example:\n> „Auf Wunsch des Versicherungsnehmers werden Schäden auch dann ersetzt, wenn keine Haftung besteht, weil der Versicherungsnehmer oder eine versicherte Person nach §§ 827 bis 829 des Bürgerlichen Gesetzbuches (BGB) nicht verantwortlich war (z. B. wegen Minderjährigkeit).\" [3]\n\n**DEVK – Privathaftpflicht**\nDEVK explicitly addresses children under seven years of age (which applies to your five-year-old) and will not invoke their lack of legal responsibility if you wish:\n> „Wir werden uns nicht auf eine fehlende Verantwortlichkeit von mitversicherten Kindern, Enkelkindern und mitversicherten geistig behinderten Menschen berufen, soweit Sie dies wünschen und ein anderer Versicherer (z. B. Sozialversicherungsträger; Kaskoversicherer) nicht leistungspflichtig ist.\"\n> „Kinder oder Enkelkinder, die das siebente Lebensjahr noch nicht vollendet haben, sind deliktsunfähig.\"\nThe limit is €50,000 per claim, capped at €100,000 per insurance year. [5]\n\n**In summary:** Under all three of these insurers' conditions, the damage your five-year-old caused at the neighbour's would be covered — even though a child that young has no legal liability — provided you request this and no other insurer (e.g. a social insurance carrier) is already obliged to pay.",
+    "citations": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14,
+        "quote": "Auf Ihren Wunsch ersetzen wir Schäden auch dann, wenn keine Haftung besteht, weil Sie oder eine versicherte Person wegen einer unwillkürlichen, nicht vom freien Willen erfolgten Handlung, einer Geistes- oder Bewusstseinsstörungen (z. B. infolge Demenz) gemäß § 827 BGB oder als Kind gemäß § 828 BGB nicht verantwortlich sind und keine Verletzung der Aufsichtspflicht vorliegt.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14,
+        "quote": "Wir leisten Schadensersatz bis zu einer Höhe von 20.000 €. Wenn Sie den Exklusiv-Tarif vereinbart haben, leisten wir bis zu einer Höhe von 30.000 €. Die Höchstersatzleistung für alle Schadenfälle eines Versicherungsjahres ist auf das Doppelte der Höchstersatzleistung beschränkt.",
+        "verified": true
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30,
+        "quote": "Auf Wunsch des Versicherungsnehmers werden Schäden auch dann ersetzt, wenn keine Haftung besteht, weil der Versicherungsnehmer oder eine versicherte Person nach §§ 827 bis 829 des Bürgerlichen Gesetzbuches (BGB) nicht verantwortlich war (z. B. wegen Minderjährigkeit).",
+        "verified": true
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 28,
+        "quote": "Wir werden uns nicht auf eine fehlende Verantwortlichkeit von mitversicherten Kindern, Enkelkindern und mitversicherten geistig behinderten Menschen berufen, soweit Sie dies wünschen und ein anderer Versicherer (z. B. Sozialversicherungsträger; Kaskoversicherer) nicht leistungspflichtig ist.",
+        "verified": true
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 28,
+        "quote": "Kinder oder Enkelkinder, die das siebente Lebensjahr noch nicht vollendet haben, sind deliktsunfähig.",
+        "verified": true
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 28,
+        "quote": "Unsere Höchstersatzleistung je Versicherungsfall beträgt 50.000 Euro, begrenzt auf 100.000 Euro für alle Versicherungsfälle eines Versicherungsjahres.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "cross",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 31
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 23
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 29
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 32
+      }
+    ],
+    "best_distance": 0.522987839819447,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Das hängt davon ab, bei welchem Versicherer Sie Ihre Haftpflichtversicherung haben. Aus den vorliegenden Quellen lassen sich folgende Aussagen machen:\n\n**VPV (Privathaftpflicht) – Gefälligkeitsschäden:**\nJa, die VPV würde in diesem Fall leisten. Das Fallenlassen des Fernsehers beim unentgeltlichen Helfen beim Umzug ist ein klassischer Gefälligkeitsschaden. Die VPV leistet:\n\n> „Verursachen Sie oder eine mitversicherte Person einen Sachschaden bei unentgeltlicher Hilfeleistung für Dritte, leisten wir im Umfang dieses Vertrags für die über Ihre gesetzliche Haftpflicht hinausgehende Inanspruchnahme.\"\n\nDabei gilt:\n\n> „Eine Entschädigung erfolgt, sofern anderweitig kein Versicherungsschutz für den entstandenen Schaden besteht. Ein Mitverschulden des Geschädigten wird bei der Leistung berücksichtigt.\"\n\nDie Entschädigung ist begrenzt auf:\n\n> „Wir leisten auf Ihren Wunsch und in Ihrem Interesse Schadensersatz bis zu einer Höhe von 15.000 € je Schadenereignis. Wenn Sie den Exklusiv-Tarif vereinbart haben, leisten wir bis zu einer Höhe von 30.000 € je Schadenereignis.\"\n\n(Quelle [1])\n\n**Haftpflichtkasse (Privathaftpflicht) – geliehene/verwahrte Sachen:**\nBei der Haftpflichtkasse könnte der Schaden über die Klausel zu fremden beweglichen Sachen gedeckt sein:\n\n> „Versichert ist, abweichend von A4-7.5, die gesetzliche Haftpflicht aus der Beschädigung, der Vernichtung oder dem Verlust von fremden beweglichen Sachen, auch wenn diese zu privaten Zwecken gemietet, gepachtet, geliehen wurden oder Gegenstand eines besonderen Verwahrungsvertrages sind. Versicherungsschutz besteht im Rahmen der Versicherungssumme bis 500.000 EUR je Schadenereignis.\"\n\n(Quelle [4])\n\n**Wichtiger Hinweis:** Ob tatsächlich Versicherungsschutz besteht, hängt von Ihrem konkreten Vertrag und Tarif ab. Im Zweifel sollten Sie direkt bei Ihrem Versicherer nachfragen.",
+    "citations": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14,
+        "quote": "Verursachen Sie oder eine mitversicherte Person einen Sachschaden bei unentgeltlicher Hilfeleistung für Dritte, leisten wir im Umfang dieses Vertrags für die über Ihre gesetzliche Haftpflicht hinausgehende Inanspruchnahme.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14,
+        "quote": "Eine Entschädigung erfolgt, sofern anderweitig kein Versicherungsschutz für den entstandenen Schaden besteht. Ein Mitverschulden des Geschädigten wird bei der Leistung berücksichtigt.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14,
+        "quote": "Wir leisten auf Ihren Wunsch und in Ihrem Interesse Schadensersatz bis zu einer Höhe von 15.000 € je Schadenereignis. Wenn Sie den Exklusiv-Tarif vereinbart haben, leisten wir bis zu einer Höhe von 30.000 € je Schadenereignis.",
+        "verified": true
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 53,
+        "quote": "Versichert ist, abweichend von A4-7.5, die gesetzliche Haftpflicht aus der Beschädigung, der Vernichtung oder dem Verlust von fremden beweglichen Sachen, auch wenn diese zu privaten Zwecken gemietet, gepachtet, geliehen wurden oder Gegenstand eines besonderen Verwahrungsvertrages sind. Versicherungsschutz besteht im Rahmen der Versicherungssumme bis 500.000 EUR je Schadenereignis.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "cross",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 56
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 31
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 23
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 29
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 32
+      }
+    ],
+    "best_distance": 0.5439268052577972,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "This is a classic case of a **Tätigkeitsschaden** (damage caused during an activity). Whether your liability insurance covers this depends on the insurer and product:\n\n---\n\n**General coverage principle (Haftpflichtkasse & VHV – Privathaftpflicht):**\n\nBoth insurers cover liability claims for personal injury, property damage, and resulting financial losses caused during the policy period:\n\n> \"Versicherungsschutz besteht für den Fall, dass der Versicherungsnehmer wegen eines während der Wirksamkeit der Versicherung eingetretenen Schadenereignisses (Versicherungsfall), das einen Personen-, Sach- oder sich daraus ergebenden Vermögensschaden zur Folge hatte, aufgrund gesetzlicher Haftpflichtbestimmungen privatrechtlichen Inhalts von einem Dritten auf Schadensersatz in Anspruch genommen wird.\" [3][5]\n\n---\n\n**The Tätigkeitsschaden problem:**\n\nDropping a TV while helping someone move is specifically defined as a **Tätigkeitsschaden** — damage to someone else's property caused by handling it (e.g., carrying/transporting it). Both Haftpflichtkasse and VHV define this as follows:\n\n> \"Tätigkeitsschäden sind Schäden an fremden Sachen und alle sich daraus ergebenden Vermögensschäden durch eine dienstliche Tätigkeit, die dadurch entstanden sind, dass der Versicherungsnehmer an diesen Sachen tätig geworden ist (Bearbeitung, Reparatur, Beförderung, Prüfung oder dergleichen)\" [4][2]\n\n⚠️ **Important caveat:** Both definitions refer to **\"dienstliche Tätigkeit\"** (work-related/professional activity). Since you helped your friend move **for free and privately**, it is debatable whether this qualifies as a \"dienstliche Tätigkeit.\" If it does not, the Tätigkeitsschaden clause may not apply at all — meaning the damage could potentially be covered under the general liability clause instead.\n\n---\n\n**VHV – coverage limit for Tätigkeitsschäden:**\n\nIf VHV does classify it as a Tätigkeitsschaden, coverage is limited:\n\n> \"Die Höchstersatzleistung je Versicherungsfall beträgt 5.000 EUR.\" [2]\n\n---\n\n**Haftpflichtkasse – no explicit coverage confirmation for Tätigkeitsschäden:**\n\nThe Haftpflichtkasse AVB defines what a Tätigkeitsschaden is [4], but the available sources do not explicitly state whether such damages are **included or excluded** from coverage. You would need to check the full policy wording for a definitive answer.\n\n---\n\n**Summary:** The dropped TV is likely treated as a Tätigkeitsschaden. At VHV, such damages are covered up to €5,000. For Haftpflichtkasse, the sources available do not conclusively confirm coverage. In both cases, the \"dienstliche Tätigkeit\" wording may be a point of discussion, since your help was private and unpaid.",
+    "citations": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 17,
+        "quote": "Versicherungsschutz besteht für den Fall, dass der Versicherungsnehmer wegen eines während der Wirksamkeit der Versicherung eingetretenen Schadenereignisses (Versicherungsfall), das einen Personen-, Sach- oder sich daraus ergebenden Vermögensschaden zur Folge hatte, aufgrund gesetzlicher Haftpflichtbestimmungen privatrechtlichen Inhalts von einem Dritten auf Schadensersatz in Anspruch genommen wird.",
+        "verified": false
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 48,
+        "quote": "Versicherungsschutz besteht für den Fall, dass der Versicherungsnehmer wegen eines während der Wirksamkeit der Versicherung eingetretenen Schadenereignisses (Versicherungsfall), das einen Personen-, Sach- oder sich daraus ergebenden Vermögensschaden zur Folge hatte, aufgrund gesetzlicher Haftpflichtbestimmungen privatrechtlichen Inhalts von einem Dritten auf Schadensersatz in Anspruch genommen wird.",
+        "verified": false
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 107,
+        "quote": "Tätigkeitsschäden sind Schäden an fremden Sachen und alle sich daraus ergebenden Vermögensschäden durch eine dienstliche Tätigkeit, die dadurch entstanden sind, dass der Versicherungsnehmer an diesen Sachen tätig geworden ist (Bearbeitung, Reparatur, Beförderung, Prüfung oder dergleichen)",
+        "verified": true
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 67,
+        "quote": "Tätigkeitsschäden sind Schäden an fremden Sachen und alle sich daraus ergebenden Vermögensschäden durch eine dienstliche Tätigkeit, die dadurch entstanden sind, dass der Versicherungsnehmer an diesen Sachen tätig geworden ist (Bearbeitung, Reparatur, Beförderung, Prüfung oder dergleichen)",
+        "verified": true
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 67,
+        "quote": "Die Höchstersatzleistung je Versicherungsfall beträgt 5.000 EUR.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "type": "cross",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 17
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 28
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 26
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 63
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 20
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 35
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 36
+      }
+    ],
+    "best_distance": 0.4857219747139191,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Nach einem Brand, der Ihre Wohnung unbewohnbar macht, übernimmt Ihre **Hausratversicherung** die Hotelkosten. Hier ein Überblick, was die verschiedenen Versicherer dazu regeln:\n\n---\n\n**DEVK (Hausrat)**\nDie DEVK ersetzt die Hotelkosten für alle im Haushalt lebenden Personen:\n\n> „Ist durch einen Versicherungsfall Ihre ständig bewohnte Wohnung unbewohnbar geworden oder ein Aufenthalt in einem benutzbaren Teil der Wohnung nicht zumutbar, so ersetzen wir die nachfolgenden Kosten. Wir ersetzen Ihnen die Kosten für eine Hotel- oder ähnliche Unterbringung ohne Nebenkosten (z. B. Frühstück oder Telefon). Dies gilt für alle im Haushalt lebenden Personen, die von dem Versicherungsfall geschädigt wurden. Die tatsächlich angefallenen und nachgewiesenen Hotelkosten übernehmen wir bis zu dem Zeitpunkt, zu dem Ihre Wohnung wieder bewohnbar ist.\" (Quelle [5])\n\n---\n\n**VPV (Hausrat)**\nDie VPV übernimmt die Hotelkosten bis zu 200 Tage (bzw. 1 Jahr im Exklusiv-Tarif):\n\n> „Das sind Kosten, die entstehen, um eine Hotel- oder ähnliche Unterbringung ohne Nebenkosten (z. B. Frühstück) vorzunehmen. Voraussetzung ist, dass die ansonsten ständig bewohnte Wohnung unbewohnbar wurde und Ihnen die Beschränkung auf einen bewohnbaren Teil nicht zumutbar ist. Die Kosten werden bis zu dem Zeitpunkt ersetzt, in dem die Wohnung wieder bewohnbar ist. Dies gilt längstens für die Dauer von 200 Tagen. Die Entschädigung ist pro Tag auf 2 Promille der Versicherungssumme begrenzt.\" (Quelle [2])\n\nWer stattdessen bei Freunden oder Verwandten unterkommt, erhält eine Pauschale:\n\n> „Die Voraussetzungen nach Absatz 1 liegen vor, aber Sie kommen bei Freunden oder Verwandten unter und verzichten auf ein Hotel? Dann erhalten Sie von uns statt der Hotelkosten einen pauschalen Tagessatz in Höhe von 30,- Euro.\" (Quelle [2])\n\n---\n\n**VHV (Hausrat)**\nAuch die VHV erstattet Hotelkosten, wobei die genaue Dauer und der Tageshöchstbetrag vertraglich vereinbart werden:\n\n> „Das sind Kosten, die entstehen, um eine Hotel- oder ähnliche Unterbringung ohne Nebenkosten (Beispiel: Frühstück) vorzunehmen. Voraussetzung ist, dass die ansonsten ständig bewohnte Wohnung unbewohnbar wurde und dem Versicherungsnehmer die Beschränkung auf einen bewohnbaren Teil nicht zumutbar ist. Die Kosten werden bis zu dem Zeitpunkt ersetzt, in dem die Wohnung wieder bewohnbar ist. Dies gilt längstens für die vereinbarte Dauer. Die Entschädigung ist pro Tag auf den vereinbarten Betrag begrenzt.\" (Quelle [3])\n\n---\n\n**Haftpflichtkasse (Hausrat)**\nDie Haftpflichtkasse organisiert die Unterbringung direkt:\n\n> „Ist nach einem Ereignis die Bewohnbarkeit der Wohnung bzw. des Hauses nicht zumutbar, wird die Unterbringung in einem Hotel organisiert.\" (Quelle [1])\n\n---\n\n**Fazit:** Bei allen genannten Versicherern zahlt die **Hausratversicherung** die Hotelkosten, sofern die Wohnung durch einen versicherten Schaden (wie einen Brand) unbewohnbar wird. Nebenkosten wie Frühstück sind in der Regel **nicht** inbegriffen. Bitte prüfen Sie Ihren konkreten Vertrag für die geltenden Obergrenzen.",
+    "citations": [
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 35,
+        "quote": "Ist durch einen Versicherungsfall Ihre ständig bewohnte Wohnung unbewohnbar geworden oder ein Aufenthalt in einem benutzbaren Teil der Wohnung nicht zumutbar, so ersetzen wir die nachfolgenden Kosten. Wir ersetzen Ihnen die Kosten für eine Hotel- oder ähnliche Unterbringung ohne Nebenkosten (z. B. Frühstück oder Telefon). Dies gilt für alle im Haushalt lebenden Personen, die von dem Versicherungsfall geschädigt wurden. Die tatsächlich angefallenen und nachgewiesenen Hotelkosten übernehmen wir bis zu dem Zeitpunkt, zu dem Ihre Wohnung wieder bewohnbar ist.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 20,
+        "quote": "Das sind Kosten, die entstehen, um eine Hotel- oder ähnliche Unterbringung ohne Nebenkosten (z. B. Frühstück) vorzunehmen. Voraussetzung ist, dass die ansonsten ständig bewohnte Wohnung unbewohnbar wurde und Ihnen die Beschränkung auf einen bewohnbaren Teil nicht zumutbar ist. Die Kosten werden bis zu dem Zeitpunkt ersetzt, in dem die Wohnung wieder bewohnbar ist. Dies gilt längstens für die Dauer von 200 Tagen. Die Entschädigung ist pro Tag auf 2 Promille der Versicherungssumme begrenzt.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 20,
+        "quote": "Die Voraussetzungen nach Absatz 1 liegen vor, aber Sie kommen bei Freunden oder Verwandten unter und verzichten auf ein Hotel? Dann erhalten Sie von uns statt der Hotelkosten einen pauschalen Tagessatz in Höhe von 30,- Euro.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 26,
+        "quote": "Das sind Kosten, die entstehen, um eine Hotel- oder ähnliche Unterbringung ohne Nebenkosten (Beispiel: Frühstück) vorzunehmen. Voraussetzung ist, dass die ansonsten ständig bewohnte Wohnung unbewohnbar wurde und dem Versicherungsnehmer die Beschränkung auf einen bewohnbaren Teil nicht zumutbar ist. Die Kosten werden bis zu dem Zeitpunkt ersetzt, in dem die Wohnung wieder bewohnbar ist. Dies gilt längstens für die vereinbarte Dauer. Die Entschädigung ist pro Tag auf den vereinbarten Betrag begrenzt.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33,
+        "quote": "Ist nach einem Ereignis die Bewohnbarkeit der Wohnung bzw. des Hauses nicht zumutbar, wird die Unterbringung in einem Hotel organisiert.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "type": "cross",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 17
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 28
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 26
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 63
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 20
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 35
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 36
+      }
+    ],
+    "best_distance": 0.4667714794601736,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Several insurers cover hotel costs when your flat becomes uninhabitable after an insured event such as a fire. Here is what the relevant AVB say:\n\n**Haftpflichtkasse (Hausrat)**\nHotel costs are covered without any time limit, but the daily maximum is capped at 2.5‰ of the insured sum. Coverage only applies if the insured flat is your permanent residence:\n> \"Abweichend von § 8 Nr. 3 VHB 2016 werden Kosten für Hotel oder ähnliche Unterbringung ohne zeitliche Begrenzung ersetzt. Die Tageshöchstentschädigung ist auf maximal 2,5 Promille der Versicherungssumme begrenzt. Die Kosten werden nur dann ersetzt, wenn es sich bei der versicherten Wohnung um den ständigen Wohnsitz des Versicherungsnehmers handelt.\" (Source [3])\n\nAdditionally, Haftpflichtkasse also organises the hotel accommodation in an emergency:\n> \"Ist nach einem Ereignis die Bewohnbarkeit der Wohnung bzw. des Hauses nicht zumutbar, wird die Unterbringung in einem Hotel organisiert.\" (Source [1])\n\n**VHV (Hausrat)**\nHotel costs (excluding extras like breakfast) are covered until the flat is habitable again, up to the agreed duration and daily amount. However, note that coverage is excluded if the flat is not your permanent residence:\n> \"Das sind Kosten, die entstehen, um eine Hotel- oder ähnliche Unterbringung ohne Nebenkosten (Beispiel: Frühstück) vorzunehmen. Voraussetzung ist, dass die ansonsten ständig bewohnte Wohnung unbewohnbar wurde und dem Versicherungsnehmer die Beschränkung auf einen bewohnbaren Teil nicht zumutbar ist. Die Kosten werden bis zu dem Zeitpunkt ersetzt, in dem die Wohnung wieder bewohnbar ist. Dies gilt längstens für die vereinbarte Dauer. Die Entschädigung ist pro Tag auf den vereinbarten Betrag begrenzt.\" (Source [2])\n\n> \"Abweichend von A 13.1.3 und 13.2.3 VHB sind Kosten für Hotel- oder ähnliche Unterbringung nicht versichert.\" (Source [5]) — this exclusion applies when the flat is not permanently occupied.\n\n**VPV (Hausrat)**\nHotel costs (excluding extras like breakfast) are covered for up to 200 days, at a daily maximum of 2‰ of the insured sum. In the Exklusiv tariff, coverage extends to 1 year at 3‰ per day. If you stay with friends or relatives instead, you receive a flat daily rate of €30:\n> \"Das sind Kosten, die entstehen, um eine Hotel- oder ähnliche Unterbringung ohne Nebenkosten (z. B. Frühstück) vorzunehmen. Voraussetzung ist, dass die ansonsten ständig bewohnte Wohnung unbewohnbar wurde und Ihnen die Beschränkung auf einen bewohnbaren Teil nicht zumutbar ist. Die Kosten werden bis zu dem Zeitpunkt ersetzt, in dem die Wohnung wieder bewohnbar ist. Dies gilt längstens für die Dauer von 200 Tagen. Die Entschädigung ist pro Tag auf 2 Promille der Versicherungssumme begrenzt. Haben Sie den Exklusiv-Tarif vereinbart gilt die Übernahme der Hotelkosten längstens für die Dauer von 1 Jahr und ist pro Tag auf 3 Promille der Versicherungssumme begrenzt. Die Voraussetzungen nach Absatz 1 liegen vor, aber Sie kommen bei Freunden oder Verwandten unter und verzichten auf ein Hotel? Dann erhalten Sie von uns statt der Hotelkosten einen pauschalen Tagessatz in Höhe von 30,- Euro.\" (Source [4])\n\n**In summary:** Your household contents insurer (Hausratversicherung) pays for the hotel, provided the flat is your permanent residence and it has become uninhabitable. The exact limits (duration and daily amount) depend on your specific insurer and tariff.",
+    "citations": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 28,
+        "quote": "Abweichend von § 8 Nr. 3 VHB 2016 werden Kosten für Hotel oder ähnliche Unterbringung ohne zeitliche Begrenzung ersetzt. Die Tageshöchstentschädigung ist auf maximal 2,5 Promille der Versicherungssumme begrenzt. Die Kosten werden nur dann ersetzt, wenn es sich bei der versicherten Wohnung um den ständigen Wohnsitz des Versicherungsnehmers handelt.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33,
+        "quote": "Ist nach einem Ereignis die Bewohnbarkeit der Wohnung bzw. des Hauses nicht zumutbar, wird die Unterbringung in einem Hotel organisiert.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 26,
+        "quote": "Das sind Kosten, die entstehen, um eine Hotel- oder ähnliche Unterbringung ohne Nebenkosten (Beispiel: Frühstück) vorzunehmen. Voraussetzung ist, dass die ansonsten ständig bewohnte Wohnung unbewohnbar wurde und dem Versicherungsnehmer die Beschränkung auf einen bewohnbaren Teil nicht zumutbar ist. Die Kosten werden bis zu dem Zeitpunkt ersetzt, in dem die Wohnung wieder bewohnbar ist. Dies gilt längstens für die vereinbarte Dauer. Die Entschädigung ist pro Tag auf den vereinbarten Betrag begrenzt.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 83,
+        "quote": "Abweichend von A 13.1.3 und 13.2.3 VHB sind Kosten für Hotel- oder ähnliche Unterbringung nicht versichert.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 20,
+        "quote": "Das sind Kosten, die entstehen, um eine Hotel- oder ähnliche Unterbringung ohne Nebenkosten (z. B. Frühstück) vorzunehmen. Voraussetzung ist, dass die ansonsten ständig bewohnte Wohnung unbewohnbar wurde und Ihnen die Beschränkung auf einen bewohnbaren Teil nicht zumutbar ist. Die Kosten werden bis zu dem Zeitpunkt ersetzt, in dem die Wohnung wieder bewohnbar ist. Dies gilt längstens für die Dauer von 200 Tagen. Die Entschädigung ist pro Tag auf 2 Promille der Versicherungssumme begrenzt. Haben Sie den Exklusiv-Tarif vereinbart gilt die Übernahme der Hotelkosten längstens für die Dauer von 1 Jahr und ist pro Tag auf 3 Promille der Versicherungssumme begrenzt. Die Voraussetzungen nach Absatz 1 liegen vor, aber Sie kommen bei Freunden oder Verwandten unter und verzichten auf ein Hotel? Dann erhalten Sie von uns statt der Hotelkosten einen pauschalen Tagessatz in Höhe von 30,- Euro.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "cross",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 13
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 31
+      }
+    ],
+    "best_distance": 0.4357745570867726,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Das hängt davon ab, ob Sie eine entsprechende Versicherung haben. Hier sind die relevanten Informationen aus den vorliegenden AVB:\n\n**VHV Privathaftpflicht:**\nBei der VHV ist der Verlust eines privaten Schlüssels einer gemieteten Wohnung über die Privathaftpflichtversicherung abgedeckt. Ersetzt werden dabei auch die Kosten für den Schlossaustausch:\n\n„Versichert ist die gesetzliche Haftpflicht des Versicherungsnehmers aus dem Abhandenkommen von privaten Schlüsseln, z. B. bei Verlust des Schlüssels einer gemieteten Wohnung oder eines Hotelzimmers (auch General-/Hauptschlüssel für eine zentrale Schließanlage)\" (Quelle [5])\n\n„Ersetzt werden die Kosten für den Ersatz der Schlüssel, für die notwendige Auswechselung von Schlössern und Schließanlagen, für vorübergehende Sicherungsmaßnahmen (Notschloss), für den Objektschutz des Gebäudes bis zur Auswechselung der Schlösser bzw. Schließanlagen.\" (Quelle [5])\n\n**DEVK Hausrat:**\nAuch die DEVK Hausratversicherung übernimmt Schlossänderungskosten, allerdings nur wenn der Schlüssel durch einen **Versicherungsfall** (z. B. Einbruchdiebstahl) abhandengekommen ist – nicht bei einem einfachen Verlust:\n\n„Wir ersetzen Ihnen Kosten, die für Schlossänderungen der Wohnung entstehen, wenn Schlüssel für Türen Ihrer Wohnung oder dort befindliche Wertschutzschränke durch einen Versicherungsfall abhandengekommen sind.\" (Quelle [1])\n\n**Fazit:** Wenn Sie eine VHV-Privathaftpflichtversicherung haben, sind die Kosten für den Schlossaustausch bei Verlust des Mietwohnungsschlüssels grundsätzlich versichert. Bei der DEVK-Hausratversicherung ist dies nur dann der Fall, wenn der Schlüssel im Rahmen eines Versicherungsfalls (z. B. Einbruch) abhandengekommen ist. Ohne eine entsprechende Versicherung müssten Sie die Kosten selbst tragen.",
+    "citations": [
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30,
+        "quote": "Versichert ist die gesetzliche Haftpflicht des Versicherungsnehmers aus dem Abhandenkommen von privaten Schlüsseln, z. B. bei Verlust des Schlüssels einer gemieteten Wohnung oder eines Hotelzimmers (auch General-/ Hauptschlüssel für eine zentrale Schließanlage)",
+        "verified": true
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30,
+        "quote": "Ersetzt werden die Kosten\nfür den Ersatz der Schlüssel,\nfür die notwendige Auswechselung von Schlössern und Schließanlagen,\nfür vorübergehende Sicherungsmaßnahmen (Notschloss),\nfür den Objektschutz des Gebäudes bis zur Auswechselung der Schlösser bzw. Schließanlagen.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 34,
+        "quote": "Wir ersetzen Ihnen Kosten, die für Schlossänderungen der Wohnung entstehen, wenn Schlüssel für\nTüren Ihrer Wohnung oder\ndort befindliche Wertschutzschränke\ndurch einen Versicherungsfall abhandengekommen sind.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "cross",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 25
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 84
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 57
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 13
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 14
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 31
+      }
+    ],
+    "best_distance": 0.5196258294247831,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Whether you have to pay for replacing the locks yourself depends on whether you have relevant insurance coverage. Based on the sources available:\n\n**Private Liability Insurance (Privathaftpflicht) – VHV**\n\nIf you have a private liability insurance policy like the one from VHV, the loss of your front door key to your rented flat is typically covered. The VHV policy explicitly covers:\n\n> \"die gesetzliche Haftpflicht des Versicherungsnehmers aus dem Abhandenkommen von privaten Schlüsseln, z. B. bei Verlust des Schlüssels einer gemieteten Wohnung oder eines Hotelzimmers (auch General-/ Hauptschlüssel für eine zentrale Schließanlage)\"\n\n[Source 3]\n\nThe costs covered include:\n\n> \"für den Ersatz der Schlüssel, für die notwendige Auswechselung von Schlössern und Schließanlagen, für vorübergehende Sicherungsmaßnahmen (Notschloss), für den Objektschutz des Gebäudes bis zur Auswechselung der Schlösser bzw. Schließanlagen.\"\n\n[Source 3]\n\nThe maximum payout per claim is:\n\n> \"Die Höchstersatzleistung je Versicherungsfall für diese Schlüsselarten beträgt 30.000 EUR.\"\n\n[Source 3]\n\nHowever, please note that certain losses are **excluded**, such as:\n\n> \"Folgeschäden eines Schlüsselverlustes (z. B. Einbruch, Diebstahl oder Vandalismus), der Verlust von Tresor- und Schließfachschlüsseln\"\n\n[Source 5]\n\n**Household Contents Insurance (Hausrat) – DEVK**\n\nIf you have a household contents insurance policy with DEVK, lock replacement costs are also covered, but only if the key was lost as a result of an insured event (e.g., burglary), not simply misplaced:\n\n> \"Wir ersetzen Ihnen Kosten, die für Schlossänderungen der Wohnung entstehen, wenn Schlüssel für Türen Ihrer Wohnung oder dort befindliche Wertschutzschränke durch einen Versicherungsfall abhandengekommen sind.\"\n\n[Source 1]\n\n**Summary:** If you have a private liability insurance (Privathaftpflicht) such as VHV's, the costs for replacing the locks due to a lost key to your rented flat are generally covered, so you would **not** have to pay out of pocket. If you only have household contents insurance (Hausrat), coverage typically requires the key to have been lost as a result of a specific insured event.",
+    "citations": [
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30,
+        "quote": "die gesetzliche Haftpflicht des Versicherungsnehmers aus dem Abhandenkommen von privaten Schlüsseln, z. B. bei Verlust des Schlüssels einer gemieteten Wohnung oder eines Hotelzimmers (auch General-/ Hauptschlüssel für eine zentrale Schließanlage)",
+        "verified": true
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30,
+        "quote": "für den Ersatz der Schlüssel, für die notwendige Auswechselung von Schlössern und Schließanlagen, für vorübergehende Sicherungsmaßnahmen (Notschloss), für den Objektschutz des Gebäudes bis zur Auswechselung der Schlösser bzw. Schließanlagen.",
+        "verified": true
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30,
+        "quote": "Die Höchstersatzleistung je Versicherungsfall für diese Schlüsselarten beträgt 30.000 EUR.",
+        "verified": true
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 30,
+        "quote": "Folgeschäden eines Schlüsselverlustes (z. B. Einbruch, Diebstahl oder Vandalismus), der Verlust von Tresor- und Schließfachschlüsseln",
+        "verified": true
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 34,
+        "quote": "Wir ersetzen Ihnen Kosten, die für Schlossänderungen der Wohnung entstehen, wenn Schlüssel für Türen Ihrer Wohnung oder dort befindliche Wertschutzschränke durch einen Versicherungsfall abhandengekommen sind.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "fact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      }
+    ],
+    "best_distance": 0.4485664696355769,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Für den Diebstahl eines Fahrrads bei der VPV (Hausrat) gilt im Rahmen der Außenversicherung eine Entschädigungsgrenze von 5 Prozent der Versicherungssumme, maximal jedoch 5.000 €. Wenn Sie den **Exklusiv-Tarif** vereinbart haben, ist die Entschädigung auf **20 Prozent der Versicherungssumme** begrenzt.",
+    "citations": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 18,
+        "quote": "A1 12.9.2 Die Entschädigung ist auf 5 Prozent der Versicherungssumme, höchstens 5.000,- € begrenzt.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 18,
+        "quote": "Haben Sie den Exklusiv-Tarif vereinbart, ist die Entschädigung auf 20 Prozent der Versicherungssumme begrenzt.",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "fact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 11
+      }
+    ],
+    "best_distance": 0.4941123134955986,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "The sources provided do not contain a specific maximum payout (Höchstentschädigung) for bicycle theft in the VPV Hausrat insurance. While the VPV sources (sources [2], [4], and [5]) cover topics such as covered bicycle types, assistance services, and general theft conditions, none of them state a maximum compensation amount for a stolen bicycle.\n\nFor comparison, other insurers do specify limits: VHV pays up to 15,000 € per bicycle, and Haftpflichtkasse limits compensation to 10,000 € per claim — but these figures do not apply to VPV.",
+    "citations": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "F 3 Die Höchstentschädigung beträgt je Fahrrad 15.000 Euro.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 33,
+        "quote": "Die Entschädigung ist je Versicherungsfall auf 10.000 EUR begrenzt.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "fact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 35
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 36
+      }
+    ],
+    "best_distance": 0.4980148820294332,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Ja, die VPV hilft bei der Entfernung von Wespennestern – und zwar im Rahmen des **Haus- und Wohnungs-Schutzbriefs** der VPV Hausratversicherung. Voraussetzung ist, dass Sie die VPV unverzüglich telefonisch kontaktieren.",
+    "citations": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 35,
+        "quote": "wir möchten Ihnen zunächst einige Hinweise zu Ihrem Haus- und Wohnungs-Schutzbrief geben. Wir sorgen im Schadenfall dafür, dass Sie schnelle Hilfe bekommen und übernehmen anfallende Kosten. Zum Beispiel\nSchlüsseldienst\nRohrreinigung\nEntfernung von Wespennestern.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 35,
+        "quote": "Voraussetzung ist, dass Sie uns unverzüglich unter 07 11/13 91-61 92 anrufen. Unser Notruf-Telefon ist an allen Tagen des Jahres rund um die Uhr einsatzbereit.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "fact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 35
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 36
+      }
+    ],
+    "best_distance": 0.5139328982253893,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Yes, VPV can help with a wasp nest under your roof — provided you have the **VPV Haus- und Wohnungsschutzbrief** (Home Protection Letter) included in your VPV Hausrat (household contents) insurance.\n\n**What VPV does:**\nVPV organizes and covers the costs of removing or relocating the nest:\n\n> „Wir organisieren die Entfernung bzw. Umsiedlung eines Wespen-, Hornissen- oder Bienennestes und übernehmen die Kosten bis zur vereinbarten Höhe. Das gilt für Nester in und außen an der versicherten Wohnung und in dem dazu gehörenden Garten.\" [1]\n\nSince a nest under your roof counts as being **in or on the insured dwelling**, this should be covered.\n\n**Important condition — you must call first:**\n> „Voraussetzung ist, dass Sie uns unverzüglich unter 07 11/13 91-61 92 anrufen. Unser Notruf-Telefon ist an allen Tagen des Jahres rund um die Uhr einsatzbereit.\" [4]\n\nYou must contact VPV immediately before arranging anything yourself, as VPV organizes the service through qualified contractors.\n\n**One exception — species protection:**\n> „Wir erbringen keine Leistungen, wenn das Nest aus rechtlichen Gründen nicht entfernt oder umgesiedelt werden darf, z. B. wegen des Artenschutzes.\" [1]\n\nIf the nest cannot legally be removed (e.g. due to species protection laws), VPV will not provide the service.\n\nIn summary: Call VPV's 24/7 hotline at **0711/1391-6192** right away, and they will take care of the rest — as long as the Haus- und Wohnungsschutzbrief is included in your policy.",
+    "citations": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 36,
+        "quote": "Wir organisieren die Entfernung bzw. Umsiedlung eines Wespen-, Hornissen- oder Bienennestes und übernehmen die Kosten bis zur vereinbarten Höhe. Das gilt für Nester in und außen an der versicherten Wohnung und in dem dazu gehörenden Garten.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 35,
+        "quote": "Voraussetzung ist, dass Sie uns unverzüglich unter 07 11/13 91-61 92 anrufen. Unser Notruf-Telefon ist an allen Tagen des Jahres rund um die Uhr einsatzbereit.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 36,
+        "quote": "Wir erbringen keine Leistungen, wenn das Nest aus rechtlichen Gründen nicht entfernt oder umgesiedelt werden darf, z. B. wegen des Artenschutzes.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "type": "fact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ],
+    "best_distance": 0.2772098779678345,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Die Haftpflichtkasse ersetzt Balkonkraftwerke (Mini-Solaranlagen) grundsätzlich bis zu **500 EUR** je Versicherungsfall im Rahmen der Hausratversicherung. In einer gesonderten Erweiterungsklausel wird diese Grenze jedoch auf **3.500 EUR** je Versicherungsfall angehoben.\n\n**Grundregelung (Hausrat-Definition):**",
+    "citations": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 16,
+        "quote": "privat genutzte Antennenanlagen und Markisen und Balkonkraftwerke (sog. Steckersolaranlagen, steckerfertige Mini PV-Anlagen), die ausschließlich der versicherten Wohnung gemäß Nr. 1 dienen und sich auf dem Versicherungsgrundstück befinden. Die Entschädigung für Balkonkraftwerke ist je Versicherungsfall auf 500 EUR begrenzt",
+        "verified": true
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32,
+        "quote": "In Erweiterung von § 6 Nr. 2 cc) VHB 2016 ist die Entschädigung für Balkonkraftwerke (sog. Steckersolaranlagen, steckerfertige Mini PVAnlagen) je Versicherungsfall auf 3.500 EUR begrenzt.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "type": "fact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ],
+    "best_distance": 0.3782426118850708,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Haftpflichtkasse covers balcony power plants (plug-in solar systems) under two provisions that need to be read together:\n\n1. The basic coverage defines a limit of **500 EUR** per claim:\n\"privat genutzte Antennenanlagen und Markisen und Balkonkraftwerke (sog. Steckersolaranlagen, steckerfertige Mini PV-Anlagen), die ausschließlich der versicherten Wohnung gemäß Nr. 1 dienen und sich auf dem Versicherungsgrundstück befinden. Die Entschädigung für Balkonkraftwerke ist je Versicherungsfall auf 500 EUR begrenzt\"\n\n2. However, this limit is extended to **3.500 EUR** per claim through an additional clause:\n\"In Erweiterung von § 6 Nr. 2 cc) VHB 2016 ist die Entschädigung für Balkonkraftwerke (sog. Steckersolaranlagen, steckerfertige Mini PVAnlagen) je Versicherungsfall auf 3.500 EUR begrenzt.\"\n\nSo the applicable reimbursement limit at Haftpflichtkasse for a balcony power plant is **3.500 EUR** per claim.",
+    "citations": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 16,
+        "quote": "privat genutzte Antennenanlagen und Markisen und Balkonkraftwerke (sog. Steckersolaranlagen, steckerfertige Mini PV-Anlagen), die ausschließlich der versicherten Wohnung gemäß Nr. 1 dienen und sich auf dem Versicherungsgrundstück befinden. Die Entschädigung für Balkonkraftwerke ist je Versicherungsfall auf 500 EUR begrenzt",
+        "verified": true
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32,
+        "quote": "In Erweiterung von § 6 Nr. 2 cc) VHB 2016 ist die Entschädigung für Balkonkraftwerke (sog. Steckersolaranlagen, steckerfertige Mini PVAnlagen) je Versicherungsfall auf 3.500 EUR begrenzt.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "fact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 21
+      }
+    ],
+    "best_distance": 0.4476125671748089,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Bei der VPV Hausratversicherung sind Schäden an Gefriergut versichert, wenn die Tiefkühlanlage durch einen öffentlichen Stromausfall ausgefallen ist. Allerdings ist die Entschädigung begrenzt:\n\n**Was ist versichert:**\nLaut den VPV-Bedingungen sind Schäden an Gefriergut gedeckt, die durch den Ausfall der Tiefkühlanlage infolge einer Unterbrechung der öffentlichen Stromversorgung entstehen.\n\n**Entschädigungsgrenze:**\nDie Entschädigung ist auf **500,- €** je Versicherungsfall begrenzt. Im Exklusiv-Tarif gilt zusätzlich eine Begrenzung auf 10 Prozent der Versicherungssumme.",
+    "citations": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 21,
+        "quote": "Versichert sind Schäden an Gefriergut, die dadurch entstehen, dass eine Tiefkühlanlage durch eine Unterbrechung der öffentlichen Stromversorgung ausfällt. Die Entschädigung ist je Versicherungsfall auf 500,- € begrenzt.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 21,
+        "quote": "Haben Sie den Exklusiv-Tarif vereinbart, ist die Entschädigung je Versicherungsfall auf 10 Prozent der Versicherungssumme begrenzt.",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "fact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 21
+      }
+    ],
+    "best_distance": 0.45022857189178467,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "According to VPV's Hausrat insurance conditions, damage to frozen goods caused by a public power outage is covered. However, the payout is capped:\n\n- **Standard coverage:** Damage to frozen goods caused by the failure of a freezer due to an interruption of the public power supply is insured.\n- **Payout limit:** The compensation is capped at **€500 per insured event**.\n- **Exklusiv-Tarif:** If you have agreed on the Exklusiv-Tarif, the compensation per insured event is additionally limited to 10% of the sum insured.\n\nSo VPV would reimburse the value of the thawed goods, up to €500 (or up to 10% of the sum insured under the Exklusiv-Tarif).",
+    "citations": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 21,
+        "quote": "Versichert sind Schäden an Gefriergut, die dadurch entstehen, dass eine Tiefkühlanlage durch eine Unterbrechung der öffentlichen Stromversorgung ausfällt. Die Entschädigung ist je Versicherungsfall auf 500,- € begrenzt.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 21,
+        "quote": "Haben Sie den Exklusiv-Tarif vereinbart, ist die Entschädigung je Versicherungsfall auf 10 Prozent der Versicherungssumme begrenzt.",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "fact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 25
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 62
+      }
+    ],
+    "best_distance": 0.4420572519302368,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Nach den AVB der VHV ist ein Laptop (als mobiles elektronisches Gerät) im Rahmen der **unbenannten Gefahren** grundsätzlich **nicht versichert**, wenn er sich außerhalb des Versicherungsortes befindet. Die VHV schließt solche Geräte explizit aus:\n\n> „mobile elektronische Geräte (Beispiele: Mobiltelefon, Tablet, Spielekonsole, Laptop)\"\n\nsind im Rahmen der unbenannten Gefahren nicht zu den versicherten Sachen zu zählen.\n\nOb und in welchem Umfang ein Laptop außerhalb der Wohnung über andere Gefahren (z. B. Einbruchdiebstahl) versichert ist, lässt sich aus den vorliegenden Quellen nicht abschließend beantworten. Die Frage nach einer zeitlichen Grenze für die Außenversicherung eines Laptops bei der VHV wird in den verfügbaren Quellen nicht beantwortet.",
+    "citations": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 67,
+        "quote": "Im Rahmen der unbenannten Gefahren gelten - abweichend von den VHB - folgende Gegenstände nicht zu den versicherten Sachen:\nSachen aus Glas, Keramik, Porzellan sowie Brillen und Kontaktlinsen;\nmobile elektronische Geräte (Beispiele: Mobiltelefon, Tablet, Spielekonsole, Laptop);\nSportgeräte, Fahrräder und Fahrradanhänger außerhalb des Versicherungsortes.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "fact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 25
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 62
+      }
+    ],
+    "best_distance": 0.46231654061773564,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Based on the VHV Hausrat conditions, a laptop is unfortunately **not covered at all** when away from home. Laptops fall under \"mobile elektronische Geräte,\" which are explicitly excluded from coverage outside the insured location under the unnamed perils (unbenannte Gefahren):\n\n> \"mobile elektronische Geräte (Beispiele: Mobiltelefon, Tablet, Spielekonsole, Laptop)\"\n\n(Source [1])\n\nThis exclusion applies regardless of how long the laptop is away from home. So the general outside-the-home coverage (Außenversicherung), which would otherwise apply for up to 6 months, does not help here:\n\n> \"Die Sachen befinden sich nur vorübergehend außerhalb des Versicherungsorts. Zeiträume von mehr als 6 Monaten gelten nicht als vorübergehend.\"\n\n(Source [2])\n\nIn summary, your laptop is not insured by VHV when it is away from home, regardless of the duration.",
+    "citations": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 67,
+        "quote": "mobile elektronische Geräte (Beispiele: Mobiltelefon, Tablet, Spielekonsole, Laptop)",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 25,
+        "quote": "Die Sachen befinden sich nur vorübergehend außerhalb des Versicherungsorts. Zeiträume von mehr als 6 Monaten gelten nicht als vorübergehend.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "fact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 19
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ],
+    "best_distance": 0.47268290573503513,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Die Haftpflichtkasse ersetzt Bargeld, das sich zum Zeitpunkt des Versicherungsfalles **nicht** in einem anerkannten und verschlossenen Wertschutzschrank befand, bis zu **1.500 EUR** je Versicherungsfall.",
+    "citations": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 19,
+        "quote": "Für Wertsachen, die sich zum Zeitpunkt des Versicherungsfalles außerhalb eines anerkannten und verschlossenen Wertschutzschrankes (siehe Nr. 1 b)) befunden haben, ist die Entschädigung je Versicherungsfall begrenzt auf\nba) 1.500 EUR für Bargeld sowie auf Karten oder sonstige Datenträger geladene Geldbeträge mit Ausnahme von Münzen, deren Versicherungswert den Nennwert übersteigt;",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "fact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 19
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 32
+      }
+    ],
+    "best_distance": 0.43611166419262626,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "For the Haftpflichtkasse Hausrat insurance, if cash was not kept in an approved and locked safe at the time of the insured event, the reimbursement is limited to **1,500 EUR**.",
+    "citations": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 19,
+        "quote": "Für Wertsachen, die sich zum Zeitpunkt des Versicherungsfalles außerhalb eines anerkannten und verschlossenen Wertschutzschrankes (siehe Nr. 1 b)) befunden haben, ist die Entschädigung je Versicherungsfall begrenzt auf\nba) 1.500 EUR für Bargeld sowie auf Karten oder sonstige Datenträger geladene Geldbeträge mit Ausnahme von Münzen, deren Versicherungswert den Nennwert übersteigt;",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "fact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ],
+    "best_distance": 0.46483105840312733,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Ob die VPV den Neupreis für das zerstörte Handy Ihres Bekannten zahlt, hängt von mehreren Voraussetzungen ab, die in den AVB der VPV Privathaftpflicht geregelt sind:\n\n**1. Nur im Exklusiv-Tarif**\nDie Neuwertentschädigung gilt nur, wenn Sie den Exklusiv-Tarif vereinbart haben:\n> „Haben Sie den Exklusiv-Tarif vereinbart, leisten wir auf Ihren Wunsch für Sachschäden Schadenersatz zum Neuwert.\" [2]\n\n**2. Irreparabel beschädigt und Altersgrenze**\nDas Gerät muss irreparabel beschädigt sein und darf – da es sich um ein elektronisches Gerät handelt – zum Zeitpunkt der Beschädigung **nicht älter als 12 Monate** ab Kaufdatum sein:\n> „Der irreparabel beschädigte Gegenstand darf zum Zeitpunkt der Beschädigung nicht älter als 24 Monate ab Kaufdatum sein, bei elektrischen und elektronischen Geräten jeder Art nicht älter als 12 Monate.\" [2]\n\n**3. Kaufdatum muss nachgewiesen werden**\n> „Der Nachweis des Kaufdatums obliegt Ihnen. Kann kein Kaufdatum nachgewiesen werden, entfällt der Anspruch auf Neuwertentschädigung.\" [2]\n\n**4. Höchstgrenze von 3.000 €**\n> „Die Höchstentschädigung für die Neuwertentschädigung ist auf 3.000 € je Versicherungsfall und Versicherungsjahr begrenzt. Bei Schäden größer als 3.000 € entfällt der Anspruch auf Neuwertentschädigung und es erfolgt auch keine anteilige Entschädigung zum Neuwert.\" [2]\n\n**Fazit:** Die VPV zahlt den Neupreis für das Handy, wenn Sie den Exklusiv-Tarif haben, das Handy irreparabel zerstört und nicht älter als 12 Monate ist, das Kaufdatum nachgewiesen werden kann und der Schaden 3.000 € nicht übersteigt. Zu beachten ist, dass die VPV – anders als z. B. die VHV – Handys nicht ausdrücklich von der Neuwertentschädigung ausschließt.",
+    "citations": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19,
+        "quote": "Haben Sie den Exklusiv-Tarif vereinbart, leisten wir auf Ihren Wunsch für Sachschäden Schadenersatz zum Neuwert.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19,
+        "quote": "Der irreparabel beschädigte Gegenstand darf zum Zeitpunkt der Beschädigung nicht älter als 24 Monate ab Kaufdatum sein, bei elektrischen und elektronischen Geräten jeder Art nicht älter als 12 Monate.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19,
+        "quote": "Der Nachweis des Kaufdatums obliegt Ihnen. Kann kein Kaufdatum nachgewiesen werden, entfällt der Anspruch auf Neuwertentschädigung.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19,
+        "quote": "Die Höchstentschädigung für die Neuwertentschädigung ist auf 3.000 € je Versicherungsfall und Versicherungsjahr begrenzt. Bei Schäden größer als 3.000 € entfällt der Anspruch auf Neuwertentschädigung und es erfolgt auch keine anteilige Entschädigung zum Neuwert.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "fact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ],
+    "best_distance": 0.47907257080078125,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Based on the VPV private liability (Privathaftpflicht) conditions, VPV **can** pay the new value (Neuwert) for a damaged item — but only under the **Exklusiv-Tarif**, and only if the item is not older than 12 months for electrical/electronic devices. Since a phone is an electronic device, the relevant rule is:\n\n> \"Der irreparabel beschädigte Gegenstand darf zum Zeitpunkt der Beschädigung nicht älter als 24 Monate ab Kaufdatum sein, bei elektrischen und elektronischen Geräten jeder Art nicht älter als 12 Monate.\"\n> *(Source [3])*\n\nSo, if the phone qualifies as \"almost new\" and is within 12 months of purchase, VPV could pay the new value — but only if you have the **Exklusiv-Tarif** and can prove the purchase date:\n\n> \"Haben Sie den Exklusiv-Tarif vereinbart, leisten wir auf Ihren Wunsch für Sachschäden Schadenersatz zum Neuwert.\"\n> *(Source [3])*\n\n> \"Der Nachweis des Kaufdatums obliegt Ihnen. Kann kein Kaufdatum nachgewiesen werden, entfällt der Anspruch auf Neuwertentschädigung.\"\n> *(Source [3])*\n\nAdditionally, the new-value compensation is capped at €3,000 per claim and insurance year, and if the damage exceeds €3,000, **no** new-value compensation is paid at all (not even partially):\n\n> \"Die Höchstentschädigung für die Neuwertentschädigung ist auf 3.000 € je Versicherungsfall und Versicherungsjahr begrenzt. Bei Schäden größer als 3.000 € entfällt der Anspruch auf Neuwertentschädigung und es erfolgt auch keine anteilige Entschädigung zum Neuwert.\"\n> *(Source [3])*\n\n**In summary:** VPV can pay the new value for the phone if (1) you have the Exklusiv-Tarif, (2) the phone is no older than 12 months, (3) you can prove the purchase date, and (4) the damage does not exceed €3,000.",
+    "citations": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19,
+        "quote": "Der irreparabel beschädigte Gegenstand darf zum Zeitpunkt der Beschädigung nicht älter als 24 Monate ab Kaufdatum sein, bei elektrischen und elektronischen Geräten jeder Art nicht älter als 12 Monate.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19,
+        "quote": "Haben Sie den Exklusiv-Tarif vereinbart, leisten wir auf Ihren Wunsch für Sachschäden Schadenersatz zum Neuwert.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19,
+        "quote": "Der Nachweis des Kaufdatums obliegt Ihnen. Kann kein Kaufdatum nachgewiesen werden, entfällt der Anspruch auf Neuwertentschädigung.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19,
+        "quote": "Die Höchstentschädigung für die Neuwertentschädigung ist auf 3.000 € je Versicherungsfall und Versicherungsjahr begrenzt. Bei Schäden größer als 3.000 € entfällt der Anspruch auf Neuwertentschädigung und es erfolgt auch keine anteilige Entschädigung zum Neuwert.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "fact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 27
+      }
+    ],
+    "best_distance": 0.5425328961053963,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Die VPV bietet im Rahmen ihrer Privathaftpflicht Hilfe bei Cyber-Mobbing an. Da Ihre Tochter seit Wochen in sozialen Netzwerken beleidigt wird, könnte dies als Cyber-Mobbing eingestuft werden. Laut VPV umfasst Cyber-Mobbing unter anderem „Beleidigungen, üble Nachrede und Verleumdungen\" sowie Inhalte, „die über einen Blog, ein Diskussionsforum, ein soziales Netzwerk oder eine Website verbreitet werden.\"\n\nIm Leistungsfall vermittelt und bezahlt die VPV einen Provider, der folgende Maßnahmen übernimmt:\n\n1. **Reputationscheck:** „Überprüfung Ihrer Reputation bzw. der der versicherten Personen im Internet und Erstellung eines Reputationsreports mit Handlungsempfehlungen\"\n2. **Ermittlung des Verantwortlichen:** „Ermittlung des verantwortlichen Webseitenbetreibers, bei dem der persönlichkeitsverletzende Eintrag erfolgt\"\n3. **Löschung der Inhalte:** „Veranlassen der Entfernung durch einen mehrstufigen Löschungs-/Änderungsauftrag\"\n4. **Löschung aus Suchergebnissen:** „Auftrag zur Löschung der Suchvorschläge (Neuindexierungsauftrag) an Google nach Veranlassen der Entfernung eines persönlichkeitsverletzenden Eintrags\"\n5. **Abschlussbericht:** „Erstellung eines Abschlussberichts zu den Erfolgen oder Misserfolgen der erfolgten Maßnahmen\"\n\nZusätzlich bietet die VPV im Rahmen der Hausratversicherung psychologische Unterstützung an: „Übernommen werden die Kosten von bis zu drei persönlichen Erstberatungen (jede maximal 45 Minuten) zu drei unterschiedlichen Fällen im Jahr mit einem durch die Helpline vermittelten Psychologen. Diese Helpline ist unter 0711/1391-6270 an sieben Tagen die Woche, 24 Stunden am Tag erreichbar.\"\n\n**Hinweis:** Die genauen Leistungen hängen davon ab, welche VPV-Produkte Sie abgeschlossen haben (Privathaftpflicht und/oder Hausrat).",
+    "citations": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 27,
+        "quote": "Unter Cyber-Mobbing ist eine systematische Verletzung des allgemeinen Persönlichkeitsrechts zu verstehen wie:\nrechtswidrige Veröffentlichungen falscher Tatsachen,\nBeleidigungen, üble Nachrede und Verleumdungen,\nrechtswidrige Veröffentlichung von persönlichen Informationen,\nNötigungen,\nrechtswidrige Gewaltandrohungen, mittels Fotografien, Texten, Videos oder öffentlichen Erklärungen, die über einen Blog, ein Diskussionsforum, ein soziales Netzwerk oder eine Website verbreitet werden.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 27,
+        "quote": "Überprüfung Ihrer Reputation bzw. der der versicherten Personen im Internet und Erstellung eines Reputationsreports mit Handlungsempfehlungen;\nErmittlung des verantwortlichen Webseitenbetreibers, bei dem der persönlichkeitsverletzende Eintrag erfolgt;\nVeranlassen der Entfernung durch einen mehrstufigen Löschungs-/Änderungsauftrag;\nAuftrag zur Löschung der Suchvorschläge (Neuindexierungsauftrag) an Google nach Veranlassen der Entfernung eines persönlichkeitsverletzenden Eintrags von Ihnen bzw. den versicherten Personen;\nErstellung eines Abschlussberichts zu den Erfolgen oder Misserfolgen der erfolgten Maßnahmen.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 29,
+        "quote": "Übernommen werden die Kosten von bis zu drei persönlichen Erstberatungen (jede maximal 45 Minuten) zu drei unterschiedlichen Fällen im Jahr mit einem durch die Helpline vermittelten Psychologen. Diese Helpline ist unter 0711/1391-6270 an sieben Tagen die Woche, 24 Stunden am Tag erreichbar.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "fact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 27
+      }
+    ],
+    "best_distance": 0.6003978072885612,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Based on the available sources, VPV offers the following help in the context of their **VPV Internet-Gefahren-Schutz** (Internet Hazard Protection), which is an add-on to a private liability insurance policy:\n\n**VPV Internet-Gefahren-Schutz (Add-on to Privathaftpflicht)**\n\nVPV provides assistance services, service support, and cost coverage through cooperation partners. This add-on is available in connection with a private liability insurance policy, but only if it is listed in the insurance certificate:\n\n> „Der Abschluss des VPV Internet-Gefahren-Schutzes ist in Verbindung mit einer Privathaftpflichtversicherung gemäß Abschnitte A1-A3 möglich. Die Zusatzleistungen zum VPV Internet-Gefahren-Schutz gelten nur, wenn dies im Versicherungsschein aufgeführt ist.\" [3]\n\nFor assistance (including a telephone helpline and initial legal advice by phone), VPV provides a dedicated phone number:\n\n> „Für die nachfolgenden Hilfeleistungen (telefonische Helpline, telefonische rechtliche Erstberatung) steht Ihnen folgende Telefonnummer zur Verfügung: 07 11 / 13 91-62 70\" [3]\n\n**Reporting obligations**\n\nIf the insults constitute a criminal offence (which they likely do under German law), VPV requires that the incident be reported to the police without delay:\n\n> „Schäden durch strafbare Handlungen (z. B. Beleidigungen, Betrug, Mobbing, Datendiebstahl) unverzüglich der Polizei anzuzeigen, sobald Kenntnis von der Strafbarkeit besteht.\" [2]\n\n**Important note:** The sources do not contain detailed information about what specific measures VPV takes to have insulting content removed from social media. The detailed deletion/removal services described in the sources relate to **Haftpflichtkasse**, not VPV. Please contact VPV directly at the number above to clarify the full scope of coverage for your daughter's situation.",
+    "citations": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 27,
+        "quote": "Der Abschluss des VPV Internet-Gefahren-Schutzes ist in Verbindung mit einer Privathaftpflichtversicherung gemäß Abschnitte A1-A3 möglich. Die Zusatzleistungen zum VPV Internet-Gefahren-Schutz gelten nur, wenn dies im Versicherungsschein aufgeführt ist.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 27,
+        "quote": "Für die nachfolgenden Hilfeleistungen (telefonische Helpline, telefonische rechtliche Erstberatung) steht Ihnen folgende Telefonnummer zur Verfügung: 07 11 / 13 91-62 70",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 32,
+        "quote": "Schäden durch strafbare Handlungen (z. B. Beleidigungen, Betrug, Mobbing, Datendiebstahl) unverzüglich der Polizei anzuzeigen, sobald Kenntnis von der Strafbarkeit besteht.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "fact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 20
+      }
+    ],
+    "best_distance": 0.37179990150929676,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Bei der VHV gilt ein Schaden als Sturmschaden ab **Windstärke 8 nach der Beaufortskala**, was einer Windgeschwindigkeit von mindestens 62 km/h entspricht.",
+    "citations": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 20,
+        "quote": "Ein Sturm ist eine wetterbedingte Luftbewegung von mindestens Windstärke 8 nach der Beaufortskala (Windgeschwindigkeit mindestens 62 km pro Stunde).",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "fact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 20
+      }
+    ],
+    "best_distance": 0.5251199446582792,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "The provided sources do not contain any information about the wind force threshold from which VHV treats damage as storm damage. The sources mention storm (Sturm) only briefly in the context of balcony/loggia/terrace damage and the Home-Service hotline, but do not define the minimum wind force required.",
+    "citations": []
+  },
+  {
+    "id": "q15",
+    "type": "fact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 25
+      }
+    ],
+    "best_distance": 0.5310818869520351,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "Die Frage bezieht sich auf eine Situation, in der eine Person Sie verletzt hat, aber weder Versicherung noch Geld hat. In den vorliegenden Quellen zur VPV findet sich dazu leider keine direkte Regelung – die VPV-Quellen behandeln die **Privathaftpflicht** (also Schäden, die *Sie* anderen zufügen) und nicht den Fall, dass *Sie* von einer anderen Person geschädigt werden und diese zahlungsunfähig ist.\n\nDie vorliegenden Quellen beantworten diese Frage daher nicht. Für eine solche Konstellation (Schadensersatz bei zahlungsunfähigem Schädiger) wäre typischerweise eine **Unfallversicherung** oder eine **Rechtsschutzversicherung** relevant – diese Produkte sind in den vorliegenden Quellen jedoch nicht enthalten.\n\nIch empfehle, direkt bei der VPV nachzufragen oder die entsprechenden AVB für diese Produkte hinzuzuziehen.",
+    "citations": []
+  },
+  {
+    "id": "q15",
+    "type": "fact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 25
+      }
+    ],
+    "best_distance": 0.5634742379188507,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Based on the VPV Privathaftpflicht conditions, VPV can step in under the subsidiarity rules when a third party is not able to cover your damages. Specifically, the conditions for VPV to provide a benefit (subsidiarily) are met when a third party (such as another insurer or a state benefits provider):\n\n1. **is not obligated to pay**, or\n2. **disputes their obligation to pay**, or\n3. **has already paid, but the payment was insufficient to cover the costs**.\n\nSo in your case — where the person who injured you has neither insurance nor money — you would need to demonstrate that no third party (e.g., another insurer or state body) is obligated to cover your damages, or that any such party has disputed or been unable to fulfill their obligation.\n\nAdditionally, you are required to do everything possible and reasonable to help ensure that claims against other parties can be pursued:\n\n> \"Sie bzw. die versicherten Personen haben alles Ihnen/ihnen Möglichstes und Zumutbares zu unternehmen, um dazu beizutragen, dass die Ansprüche gegen andere Versicherer verfolgt werden können.\"\n\nIf another insurer formally disputes their obligation to pay in writing, VPV will make an advance payment in the meantime.",
+    "citations": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 31,
+        "quote": "Die vorliegenden Versicherungsleistungen nach den Ziffern 3 bis 9 gelten subsidiär, d. h. Voraussetzung für die Erbringung einer Leistung ist, dass ein Dritter (z. B. ein anderer Versicherer oder staatlicher Leistungsträger)\nnicht zur Leistung verpflichtet ist, oder\nseine Leistungspflicht bestreitet, oder\nseine Leistung erbracht, diese aber zur Begleichung der Kosten nicht ausgereicht hat.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 31,
+        "quote": "Sie bzw. die versicherten Personen haben alles Ihnen/ihnen Möglichstes und Zumutbares zu unternehmen, um dazu beizutragen, dass die Ansprüche gegen andere Versicherer verfolgt werden können.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 31,
+        "quote": "Bestreitet der andere Versicherer schriftlich seine Eintrittspflicht, so erfolgt insoweit jedoch eine Vorleistung im Rahmen dieses Vertrages.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "exact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 22
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 22
+      }
+    ],
+    "best_distance": 0.5456612218325188,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "Die vorliegenden Quellen enthalten keinen Text zu A1-6.9.2. Quelle [1] verweist zwar auf den Abschnitt A1-6.9 der Haftpflichtkasse (Privathaftpflicht) zum Thema „Tiere\", jedoch ist der eigentliche Inhalt dieses Abschnitts – einschließlich eines etwaigen Unterabschnitts A1-6.9.2 – in den bereitgestellten Quellen nicht enthalten. Eine inhaltliche Antwort ist daher auf Basis der vorliegenden Quellen nicht möglich.",
+    "citations": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 22,
+        "quote": "Haftpflichtkasse | privathaftpflicht | A1-6.9 | S. 22\nTiere",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "exact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 22
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 22
+      }
+    ],
+    "best_distance": 0.5843861548210099,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "The sources provided do not contain the text of A1-6.9.2. Source [1] references section A1-6.9 (\"Tiere\") from the Haftpflichtkasse Privathaftpflicht AVB, but only the section heading is shown — no further content (such as A1-6.9.2) is included in the available passages. Therefore, I cannot answer this question based on the provided sources.",
+    "citations": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 22,
+        "quote": "Tiere",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "exact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 83
+      }
+    ],
+    "best_distance": 0.6496499002397179,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Die Klausel 7311 ist eine Klausel der **VHV Hausratversicherung** und bewirkt einen Ausschluss der Hotelkosten bei nicht ständig bewohnter Wohnung. Konkret bedeutet das, dass – abweichend von den allgemeinen Regelungen in den VHB – Kosten für Hotel- oder ähnliche Unterbringung **nicht versichert** sind.",
+    "citations": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 83,
+        "quote": "Abweichend von A 13.1.3 und 13.2.3 VHB sind Kosten für Hotel- oder ähnliche Unterbringung nicht versichert.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "exact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 83
+      }
+    ],
+    "best_distance": 0.6879276633262612,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Clause 7311 is a special condition used by **VHV** in their **Hausrat** insurance. It excludes hotel or similar accommodation costs from coverage, as an exception to the standard rules in A 13.1.3 and 13.2.3 VHB. This clause applies specifically to **nicht ständig bewohnten Wohnungen** (apartments/homes that are not permanently occupied).\n\nSpecifically, the clause states:",
+    "citations": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 83,
+        "quote": "Abweichend von A 13.1.3 und 13.2.3 VHB sind Kosten für Hotel- oder ähnliche Unterbringung nicht versichert.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "exact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ],
+    "best_distance": 0.6052245497703552,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "E 34 bei der VHV (Hausrat) regelt die **Mitversicherung der groben Fahrlässigkeit**. Konkret wird dabei auf den Einwand der groben Fahrlässigkeit auch dann verzichtet, wenn vertraglich vereinbarte Sicherheitsvorschriften verletzt wurden. Im Detail heißt es:",
+    "citations": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64,
+        "quote": "E 34 Mitversicherung der groben Fahrlässigkeit\nIn Erweiterung zu B 3.3.3.1 VHB und K 44 der BB KLASSIK-GARANT wird auf den Einwand der groben Fahrlässigkeit auch dann verzichtet, wenn vertraglich vereinbarte Sicherheitsvorschriften (zusätzliche Obliegenheiten) nach A 21.1 und A 22.1 VHB verletzt wurden.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "exact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ],
+    "best_distance": 0.6017559170722961,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "E 34 der VHV Hausrat-Bedingungen regelt die **Mitversicherung der groben Fahrlässigkeit**. Demnach wird auf den Einwand der groben Fahrlässigkeit auch dann verzichtet, wenn vertraglich vereinbarte Sicherheitsvorschriften (zusätzliche Obliegenheiten) verletzt wurden. Im Einzelnen heißt es:",
+    "citations": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64,
+        "quote": "E 34 Mitversicherung der groben Fahrlässigkeit\nIn Erweiterung zu B 3.3.3.1 VHB und K 44 der BB KLASSIK-GARANT wird auf den Einwand der groben Fahrlässigkeit auch dann verzichtet, wenn vertraglich vereinbarte Sicherheitsvorschriften (zusätzliche Obliegenheiten) nach A 21.1 und A 22.1 VHB verletzt wurden.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "exact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 31
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 59
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 68
+      }
+    ],
+    "best_distance": 0.4977125076394533,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Skimming wird in den AVB verschiedener Versicherer wie folgt definiert:\n\n**VHV (Hausrat):**\nSkimming ist eine Betrugsmethode, bei der die Magnetstreifen-Daten der Karte am Geldautomaten oder Bezahlterminal unbemerkt kopiert oder gelesen, die PIN ausspioniert und danach die Karte dupliziert wird.\n\n**Haftpflichtkasse (Hausrat):**\nSkimming ist ein Verfahren, bei dem Dritte sich durch Manipulation von Geldautomaten vertrauliche Zugangs- oder Identifikationsdaten von Bank- oder Kreditkarten verschaffen und mit den so erlangten Daten Zweitkarten anfertigen, um mit diesen unerlaubte Handlungen vorzunehmen.",
+    "citations": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 68,
+        "quote": "Skimming ist eine Betrugsmethode, bei dem die Magnetstreifen-Daten Ihrer Karte am Geldautomaten oder BezahlTerminal unbemerkt kopiert oder gelesen, die PIN ausspioniert und danach die Karte dupliziert wird. Das kann beispielsweise durch rechtswidrige Manipulation des Karten-Einzugsschlitzes oder Anbringen einer falschen Tastatur erfolgen. Mit den gewonnenen Daten nimmt der Täter unter der Identität des Inhabers im Bankverkehr unerlaubte Handlungen vor.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 31,
+        "quote": "Skimming im Sinne dieser Bedingungen ist ein Verfahren, bei dem Dritte sich durch Manipulation von Geldautomaten vertrauliche Zugangs- oder Identifikationsdaten von Bank- oder Kreditkarten verschaffen und mit den so erlangten Daten Zweitkarten anfertigen, um mit diesen unerlaubte Handlungen vorzunehmen.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "exact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 31
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 59
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 68
+      }
+    ],
+    "best_distance": 0.4897569113824902,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Two insurers define skimming in their AVB:\n\n**VHV (Hausrat)** describes skimming as follows:\n> \"Skimming ist eine Betrugsmethode, bei dem die Magnetstreifen-Daten Ihrer Karte am Geldautomaten oder BezahlTerminal unbemerkt kopiert oder gelesen, die PIN ausspioniert und danach die Karte dupliziert wird. Das kann beispielsweise durch rechtswidrige Manipulation des Karten-Einzugsschlitzes oder Anbringen einer falschen Tastatur erfolgen. Mit den gewonnenen Daten nimmt der Täter unter der Identität des Inhabers im Bankverkehr unerlaubte Handlungen vor.\"\n\n**Haftpflichtkasse (Hausrat)** defines skimming as:\n> \"Skimming im Sinne dieser Bedingungen ist ein Verfahren, bei dem Dritte sich durch Manipulation von Geldautomaten vertrauliche Zugangs- oder Identifikationsdaten von Bank- oder Kreditkarten verschaffen und mit den so erlangten Daten Zweitkarten anfertigen, um mit diesen unerlaubte Handlungen vorzunehmen.\"\n\nIn summary, both insurers describe skimming as a fraudulent method where criminals illegally obtain card data (and, in VHV's case, also the PIN) — typically by tampering with ATMs or payment terminals — and then use that data (or duplicate cards) to carry out unauthorized transactions under the cardholder's identity.",
+    "citations": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 68,
+        "quote": "Skimming ist eine Betrugsmethode, bei dem die Magnetstreifen-Daten Ihrer Karte am Geldautomaten oder BezahlTerminal unbemerkt kopiert oder gelesen, die PIN ausspioniert und danach die Karte dupliziert wird. Das kann beispielsweise durch rechtswidrige Manipulation des Karten-Einzugsschlitzes oder Anbringen einer falschen Tastatur erfolgen. Mit den gewonnenen Daten nimmt der Täter unter der Identität des Inhabers im Bankverkehr unerlaubte Handlungen vor.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 31,
+        "quote": "Skimming im Sinne dieser Bedingungen ist ein Verfahren, bei dem Dritte sich durch Manipulation von Geldautomaten vertrauliche Zugangs- oder Identifikationsdaten von Bank- oder Kreditkarten verschaffen und mit den so erlangten Daten Zweitkarten anfertigen, um mit diesen unerlaubte Handlungen vorzunehmen.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "exact",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 54
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 81
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ],
+    "best_distance": 0.5666905681306454,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Die **Mallorca-Deckung** ist eine Versicherungsleistung im Rahmen der Privathaftpflichtversicherung, die den Versicherungsnehmer beim Führen eines **fremden, versicherungspflichtigen Kraftfahrzeugs im europäischen Ausland** absichert.\n\nKonkret bedeutet das: Wenn der Versicherungsnehmer im Ausland ein gemietetes oder geliehenes Fahrzeug fährt und dabei einen Schaden verursacht, greift die Mallorca-Deckung – und zwar dann, wenn die für das Fahrzeug abgeschlossene Haftpflichtversicherung keinen oder keinen ausreichenden Schutz bietet.\n\n**Mehrere Anbieter** beschreiben die Mallorca-Deckung wie folgt:\n\n**VHV** (Privathaftpflicht):\n„Versichert ist - abweichend von A1-6.10 und A1-7.14 - die gesetzliche Haftpflicht des Versicherungsnehmers als Führer eines fremden versicherungspflichtigen Kraftfahrzeuges wegen Schäden, die auf einer Reise im europäischen Ausland (siehe A1-6.14.1 c)) eintreten, soweit nicht oder nicht ausreichend aus einer für das Fahrzeug abgeschlossenen Haftpflichtversicherung Deckung besteht.\" [3]\n\n**Haftpflichtkasse** (Privathaftpflicht, Tarif A5):\n„Versichert ist - abweichend von A5-7.8 - die gesetzliche Haftpflicht des Versicherungsnehmers als Führer eines fremden versicherungspflichtigen Kraftfahrzeugs wegen Schäden, die auf einer Reise im europäischen Ausland (einschließlich den Kanarischen Inseln, den Azoren und Madeira) eintreten.\" [2]\n\n**VPV** (Privathaftpflicht, Exklusiv-Tarif):\n„Haben Sie den Exklusiv-Tarif vereinbart, ist - abweichend von Ziffer 6.17 und 7.14 - Ihre gesetzliche Haftpflicht als Führer eines fremden versicherungspflichtigen Kraftfahrzeuges wegen Schäden, die auf einer Reise im europäischen Ausland eintreten, versichert, soweit nicht oder nicht ausreichend aus einer für das Fahrzeug abgeschlossenen Haftpflichtversicherung Deckung besteht.\" [1]\n\n**Welche Fahrzeuge sind abgedeckt?**\n\nLaut VHV und Haftpflichtkasse gelten als versicherte Kraftfahrzeuge:\n„Personenkraftwagen, Krafträder, Wohnmobile bis 4 t zulässiges Gesamtgewicht, soweit sie nach ihrer Bauart und Ausstattung zur Beförderung von nicht mehr als 9 Personen (einschließlich Führer) bestimmt sind. Der Versicherungsschutz erstreckt sich auch auf die gesetzliche Haftpflicht aus dem Mitführen von Wohnwagen-, Gepäck- oder Bootsanhängern.\" [3][2]",
+    "citations": [
+      {
+        "file": "phv_vhv.pdf",
+        "page": 24,
+        "quote": "Versichert ist - abweichend von A1-6.10 und A1-7.14 - die gesetzliche Haftpflicht des Versicherungsnehmers als Führer eines fremden versicherungspflichtigen Kraftfahrzeuges wegen Schäden, die auf einer Reise im europäischen Ausland (siehe A1-6.14.1 c)) eintreten, soweit nicht oder nicht ausreichend aus einer für das Fahrzeug abgeschlossenen Haftpflichtversicherung Deckung besteht.",
+        "verified": true
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 81,
+        "quote": "Versichert ist - abweichend von A5-7.8 - die gesetzliche Haftpflicht des Versicherungsnehmers als Führer eines fremden versicherungspflichtigen Kraftfahrzeugs wegen Schäden, die auf einer Reise im europäischen Ausland (einschließlich den Kanarischen Inseln, den Azoren und Madeira) eintreten.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19,
+        "quote": "Haben Sie den Exklusiv-Tarif vereinbart, ist - abweichend von Ziffer 6.17 und 7.14 - Ihre gesetzliche Haftpflicht als Führer eines fremden versicherungspflichtigen Kraftfahrzeuges wegen Schäden, die auf einer Reise im europäischen Ausland eintreten, versichert, soweit nicht oder nicht ausreichend aus einer für das Fahrzeug abgeschlossenen Haftpflichtversicherung Deckung besteht.",
+        "verified": true
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 24,
+        "quote": "Personenkraftwagen,\nKrafträder,\nWohnmobile bis 4 t zulässiges Gesamtgewicht\nsoweit sie nach ihrer Bauart und Ausstattung zur Beförderung von nicht mehr als 9 Personen (einschließlich Führer) bestimmt sind.\nDer Versicherungsschutz erstreckt sich auch auf die gesetzliche Haftpflicht aus dem Mitführen von Wohnwagen-, Gepäck- oder Bootsanhängern.",
+        "verified": true
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 81,
+        "quote": "Als Kraftfahrzeuge gelten:\n Personenkraftwagen,\n Krafträder,\n Wohnmobile bis 4 t zulässigem Gesamtgewicht\nsoweit sie nach ihrer Bauart und Ausstattung zur Beförderung von nicht mehr als 9 Personen (einschließlich Führer) bestimmt sind. Der Versicherungsschutz erstreckt sich auch auf die gesetzliche Haftpflicht aus dem Mitführen von Wohnwagen-, Gepäck oder Bootsanhängern.",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "exact",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 54
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 81
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19
+      }
+    ],
+    "best_distance": 0.5994380771778861,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "The \"Mallorca cover\" (Mallorca-Deckung) is a provision in German private liability insurance (Privathaftpflicht) that covers the policyholder's legal liability when driving a **third party's vehicle subject to compulsory insurance** (i.e., a rented or borrowed car) during a trip **abroad in Europe**, to the extent that the vehicle's own liability insurance does not provide sufficient coverage.\n\nSeveral insurers describe this cover in their AVB:\n\n**VHV (Privathaftpflicht)** states:\n> \"Versichert ist - abweichend von A1-6.10 und A1-7.14 - die gesetzliche Haftpflicht des Versicherungsnehmers als Führer eines fremden versicherungspflichtigen Kraftfahrzeuges wegen Schäden, die auf einer Reise im europäischen Ausland (siehe A1-6.14.1 c)) eintreten, soweit nicht oder nicht ausreichend aus einer für das Fahrzeug abgeschlossenen Haftpflichtversicherung Deckung besteht.\" [3]\n\n**Haftpflichtkasse (Privathaftpflicht)** states:\n> \"Versichert ist - abweichend von A5-7.8 - die gesetzliche Haftpflicht des Versicherungsnehmers als Führer eines fremden versicherungspflichtigen Kraftfahrzeugs wegen Schäden, die auf einer Reise im europäischen Ausland (einschließlich den Kanarischen Inseln, den Azoren und Madeira) eintreten.\" [2]\n\n**VPV (Privathaftpflicht)** states (for the Exklusiv tariff):\n> \"Ihre gesetzliche Haftpflicht als Führer eines fremden versicherungspflichtigen Kraftfahrzeuges wegen Schäden, die auf einer Reise im europäischen Ausland eintreten, versichert, soweit nicht oder nicht ausreichend aus einer für das Fahrzeug abgeschlossenen Haftpflichtversicherung Deckung besteht.\" [1]\n\nThe types of vehicles covered typically include passenger cars, motorcycles, and motorhomes up to 4 tonnes, designed to carry no more than 9 persons (including the driver). According to VHV and Haftpflichtkasse, the cover also extends to towing caravans, luggage trailers, or boat trailers:\n> \"Als Kraftfahrzeuge gelten: Personenkraftwagen, Krafträder, Wohnmobile bis 4 t zulässiges Gesamtgewicht soweit sie nach ihrer Bauart und Ausstattung zur Beförderung von nicht mehr als 9 Personen (einschließlich Führer) bestimmt sind. Der Versicherungsschutz erstreckt sich auch auf die gesetzliche Haftpflicht aus dem Mitführen von Wohnwagen-, Gepäck- oder Bootsanhängern.\" [3]",
+    "citations": [
+      {
+        "file": "phv_vhv.pdf",
+        "page": 24,
+        "quote": "Versichert ist - abweichend von A1-6.10 und A1-7.14 - die gesetzliche Haftpflicht des Versicherungsnehmers als Führer eines fremden versicherungspflichtigen Kraftfahrzeuges wegen Schäden, die auf einer Reise im europäischen Ausland (siehe A1-6.14.1 c)) eintreten, soweit nicht oder nicht ausreichend aus einer für das Fahrzeug abgeschlossenen Haftpflichtversicherung Deckung besteht.",
+        "verified": true
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 81,
+        "quote": "Versichert ist - abweichend von A5-7.8 - die gesetzliche Haftpflicht des Versicherungsnehmers als Führer eines fremden versicherungspflichtigen Kraftfahrzeugs wegen Schäden, die auf einer Reise im europäischen Ausland (einschließlich den Kanarischen Inseln, den Azoren und Madeira) eintreten.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 19,
+        "quote": "Ihre gesetzliche Haftpflicht als Führer eines fremden versicherungspflichtigen Kraftfahrzeuges wegen Schäden, die auf einer Reise im europäischen Ausland eintreten, versichert, soweit nicht oder nicht ausreichend aus einer für das Fahrzeug abgeschlossenen Haftpflichtversicherung Deckung besteht.",
+        "verified": true
+      },
+      {
+        "file": "phv_vhv.pdf",
+        "page": 24,
+        "quote": "Als Kraftfahrzeuge gelten: Personenkraftwagen, Krafträder, Wohnmobile bis 4 t zulässiges Gesamtgewicht soweit sie nach ihrer Bauart und Ausstattung zur Beförderung von nicht mehr als 9 Personen (einschließlich Führer) bestimmt sind. Der Versicherungsschutz erstreckt sich auch auf die gesetzliche Haftpflicht aus dem Mitführen von Wohnwagen-, Gepäck- oder Bootsanhängern.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q21",
+    "type": "named",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      }
+    ],
+    "best_distance": 0.47354623517668804,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Grundsätzlich kann die VHV bei Fahrraddiebstahl leisten, allerdings sind dabei einige wichtige Punkte zu beachten:\n\n**Was ist versichert?**\nNeben klassischen Fahrrädern sind auch Pedelecs und E-Bikes mitversichert. Die VHV schreibt dazu:\n\n**Obliegenheiten (Pflichten des Versicherungsnehmers):**\nDamit die VHV zahlt, müssen Sie folgende Pflichten erfüllt haben:\n\n1. **Polizeiliche Anzeige:** Sie müssen den Diebstahl unverzüglich der Polizei gemeldet haben.\n2. **Nachweis der Nicht-Wiederauffindung:** Sie müssen dem Versicherer nachweisen, dass das Fahrrad nicht innerhalb von drei Wochen nach der Anzeige wieder aufgetaucht ist.\n\n**Höchstentschädigung:**\nDie VHV zahlt maximal 15.000 Euro je Fahrrad.\n\n**Subsidiärdeckung:**\nWichtig: Die VHV zahlt nur, wenn Sie keine Entschädigung aus einem anderen Versicherungsvertrag beanspruchen können.\n\n**Achtung – keine Angaben zur Sicherung des Fahrrads:**\nDie VHV-Bedingungen enthalten zwar keine explizite Regelung zur Schlosspflicht in den vorliegenden Quellen, dennoch sollten Sie prüfen, ob Ihr Fahrrad zum Zeitpunkt des Diebstahls angeschlossen war, da dies bei vielen Versicherern Voraussetzung ist.\n\nZusammenfassend: Wenn Sie den Diebstahl unverzüglich bei der Polizei angezeigt haben und keine andere Versicherung greift, sollte die VHV grundsätzlich leisten – bis zur Höchstgrenze von 15.000 Euro.",
+    "citations": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "Der Versicherungsnehmer hat den Diebstahl unverzüglich der Polizei anzuzeigen. Darüber hinaus hat er dem Versicherer einen Nachweis darüber zu erbringen, dass das Fahrrad nicht innerhalb von drei Wochen seit der Anzeige des Diebstahls wieder herbeigeschafft wurde.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "F 2 Mit dem Fahrrad gleichgestellt sind:\nFahrradanhänger\nPedelecs sowie E-Bikes mit einer Tretunterstützung bis höchstens 25 km/h, sofern hierzu keine Versicherungspflicht besteht",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "F 3 Die Höchstentschädigung beträgt je Fahrrad 15.000 Euro.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "F 4 Entschädigung wird nur geleistet, soweit Entschädigung nicht aus einem anderem Versicherungsvertrag beansprucht werden kann (Subsidiärdeckung).",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q21",
+    "type": "named",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80
+      }
+    ],
+    "best_distance": 0.5077602863311732,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Based on the VHV AVB, here is what applies to your situation:\n\n**Coverage in principle: Yes, if the add-on was agreed**\n\nThe VHV bicycle theft coverage is an optional add-on that must be explicitly agreed upon:\n\n> \"Diese Zusatzbedingungen mit ergänzendem Versicherungsschutz gelten für Ihren Vertrag - nur sofern ausdrücklich vereinbart - zusätzlich zu den Allgemeinen Hausrat-Versicherungsbedingungen (VHB 2025).\" [5]\n\nSo first, check whether you have this add-on in your contract.\n\n**Key condition: Your bike must have been locked**\n\nIf the add-on is in place, VHV will only pay if your bike was secured with a standard lock while not in use (e.g. while you were inside the supermarket):\n\n> \"Der Versicherungsnehmer muss das Fahrrad durch ein verkehrsübliches Schloss gegen Diebstahl sichern, wenn er es nicht zur Fortbewegung einsetzt.\" [5]\n\nIf your bike was not locked, VHV may be partially or fully released from its obligation to pay:\n\n> \"Verletzt der Versicherungsnehmer eine dieser Obliegenheiten, kann der Versicherer nach Teil B 3.3.1.2 und B 3.3.3 VHB zur Kündigung berechtigt oder auch ganz oder teilweise leistungsfrei sein.\" [1]\n\n**What you must do after the theft**\n\n1. Report the theft to the police immediately, and prove to VHV that the bike was not recovered within three weeks:\n> \"Der Versicherungsnehmer hat den Diebstahl unverzüglich der Polizei anzuzeigen. Darüber hinaus hat er dem Versicherer einen Nachweis darüber zu erbringen, dass das Fahrrad nicht innerhalb von drei Wochen seit der Anzeige des Diebstahls wieder herbeigeschafft wurde.\" [1]\n\n2. You should also have documents proving the identity of the bike (manufacturer, brand, frame number):\n> \"Der Versicherungsnehmer hat geeignete Unterlagen, die den Erwerb und die Identität (Hersteller, Marke und Rahmennummer) des Fahrrads belegen, zu beschaffen und aufzubewahren.\" [5]\n\n**Maximum payout**\n\n> \"F 3 Die Höchstentschädigung beträgt je Fahrrad 15.000 Euro.\" [1]\n\n**In summary:** VHV can pay, provided (1) you have the bicycle theft add-on, (2) your bike was secured with a standard lock outside the supermarket, and (3) you report the theft to the police and follow the other obligations listed above.",
+    "citations": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "Diese Zusatzbedingungen mit ergänzendem Versicherungsschutz gelten für Ihren Vertrag - nur sofern ausdrücklich vereinbart - zusätzlich zu den Allgemeinen Hausrat-Versicherungsbedingungen (VHB 2025).",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "Der Versicherungsnehmer muss das Fahrrad durch ein verkehrsübliches Schloss gegen Diebstahl sichern, wenn er es nicht zur Fortbewegung einsetzt.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "Verletzt der Versicherungsnehmer eine dieser Obliegenheiten, kann der Versicherer nach Teil B 3.3.1.2 und B 3.3.3 VHB zur Kündigung berechtigt oder auch ganz oder teilweise leistungsfrei sein.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "Der Versicherungsnehmer hat den Diebstahl unverzüglich der Polizei anzuzeigen. Darüber hinaus hat er dem Versicherer einen Nachweis darüber zu erbringen, dass das Fahrrad nicht innerhalb von drei Wochen seit der Anzeige des Diebstahls wieder herbeigeschafft wurde.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "Der Versicherungsnehmer hat geeignete Unterlagen, die den Erwerb und die Identität (Hersteller, Marke und Rahmennummer) des Fahrrads belegen, zu beschaffen und aufzubewahren.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 80,
+        "quote": "F 3 Die Höchstentschädigung beträgt je Fahrrad 15.000 Euro.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q22",
+    "type": "named",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ],
+    "best_distance": 0.49468669326980663,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Nein, Ihr eigener Hund ist in der Privathaftpflicht der VPV **nicht** mitversichert. Hunde sind ausdrücklich vom Versicherungsschutz ausgeschlossen:\n\n> „Vom Versicherungsschutz ausgeschlossen ist die gesetzliche Haftpflicht als Halter oder Hüter von Hunden, Rindern, Pferden, sonstigen Reit- und Zugtieren, wilden Tieren sowie von Tieren, die zu gewerblichen oder landwirtschaftlichen Zwecken gehalten werden.\"\n\nFür Hunde benötigen Sie eine separate **Tierhalterhaftpflichtversicherung**.\n\n**Ausnahme:** Wenn Sie gelegentlich einen fremden Hund hüten (nicht gewerbsmäßig), ist das mitversichert:\n\n> „Versichert ist Ihre gesetzliche Haftpflicht als nicht gewerbsmäßiger Hüter fremder Hunde oder Pferde, als Reiter bei der Benutzung fremder Pferde, als Fahrer bei der Benutzung fremder Fuhrwerke zu privaten Zwecken, soweit Versicherungsschutz nicht über eine andere Haftpflichtversicherung besteht.\"\n\nDabei gilt jedoch: Ansprüche des Tierhalters oder -eigentümers selbst sind ausgeschlossen:\n\n> „Vom Versicherungsschutz ausgeschlossen sind Haftpflichtansprüche der Tierhalter oder -eigentümer sowie Fuhrwerkseigentümer wegen Sach- und Vermögensschäden.\"",
+    "citations": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15,
+        "quote": "Vom Versicherungsschutz ausgeschlossen ist die gesetzliche Haftpflicht als Halter oder Hüter von Hunden, Rindern, Pferden, sonstigen Reit- und Zugtieren, wilden Tieren sowie von Tieren, die zu gewerblichen oder landwirtschaftlichen Zwecken gehalten werden.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15,
+        "quote": "Versichert ist Ihre gesetzliche Haftpflicht als nicht gewerbsmäßiger Hüter fremder Hunde oder Pferde, als Reiter bei der Benutzung fremder Pferde, als Fahrer bei der Benutzung fremder Fuhrwerke zu privaten Zwecken, soweit Versicherungsschutz nicht über eine andere Haftpflichtversicherung besteht.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15,
+        "quote": "Vom Versicherungsschutz ausgeschlossen sind Haftpflichtansprüche der Tierhalter oder -eigentümer sowie Fuhrwerkseigentümer wegen Sach- und Vermögensschäden.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q22",
+    "type": "named",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ],
+    "best_distance": 0.45388553899185446,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Based on the VPV private liability insurance conditions, **dogs are generally excluded** from coverage as animal holders. However, there is a limited coverage for non-commercial dog minding (looking after someone else's dog).\n\n**As a dog owner/keeper:** Dogs are explicitly excluded from coverage. According to the VPV conditions:\n\n> \"Vom Versicherungsschutz ausgeschlossen ist die gesetzliche Haftpflicht als Halter oder Hüter von Hunden, Rindern, Pferden, sonstigen Reit- und Zugtieren, wilden Tieren sowie von Tieren, die zu gewerblichen oder landwirtschaftlichen Zwecken gehalten werden.\"\n\n(Source [4])\n\nSo if you own or keep a dog yourself, you are **not covered** under the standard private liability insurance. You would need a separate dog liability insurance (Hundehaftpflichtversicherung).\n\n**As a non-commercial minder of someone else's dog:** There is limited coverage. The VPV conditions state:\n\n> \"Versichert ist Ihre gesetzliche Haftpflicht als nicht gewerbsmäßiger Hüter fremder Hunde oder Pferde\"\n\n(Source [4])\n\nHowever, even in this case, claims from the dog's owner or the dog's keeper regarding property or financial damages are excluded:\n\n> \"Vom Versicherungsschutz ausgeschlossen sind Haftpflichtansprüche der Tierhalter oder -eigentümer sowie Fuhrwerkseigentümer wegen Sach- und Vermögensschäden.\"\n\n(Source [4])",
+    "citations": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15,
+        "quote": "Vom Versicherungsschutz ausgeschlossen ist die gesetzliche Haftpflicht als Halter oder Hüter von Hunden, Rindern, Pferden, sonstigen Reit- und Zugtieren, wilden Tieren sowie von Tieren, die zu gewerblichen oder landwirtschaftlichen Zwecken gehalten werden.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15,
+        "quote": "Versichert ist Ihre gesetzliche Haftpflicht als nicht gewerbsmäßiger Hüter fremder Hunde oder Pferde",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15,
+        "quote": "Vom Versicherungsschutz ausgeschlossen sind Haftpflichtansprüche der Tierhalter oder -eigentümer sowie Fuhrwerkseigentümer wegen Sach- und Vermögensschäden.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "type": "named",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 23
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 55
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 83
+      }
+    ],
+    "best_distance": 0.446302311232615,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Ja, grundsätzlich besteht bei der Haftpflichtkasse Versicherungsschutz für Schäden, die durch den Gebrauch einer privat genutzten Drohne verursacht werden – also auch wenn Ihre Drohne ein fremdes Auto zerkratzt –, sofern bestimmte Voraussetzungen erfüllt sind.\n\nDie Haftpflichtkasse deckt in ihrer Privathaftpflicht die gesetzliche Haftpflicht für Schäden durch den Gebrauch von Drohnen ab, sofern das Fluggewicht 5 kg nicht übersteigt. Dies ist in mehreren Tarifvarianten (A1, A4, A5) gleichlautend geregelt:\n\n> „Versichert ist die gesetzliche Haftpflicht des Versicherungsnehmers wegen Schäden, die durch den Gebrauch ausschließlich von solchen Luftfahrzeugen, die nicht der Versicherungspflicht unterliegen, versicherungspflichtigen Flugmodellen (z.B. privat genutzte Drohnen), Ballonen und (Sportlenk-)Drachen, deren Fluggewicht 5 kg nicht übersteigt, verursacht werden.\"\n\n(Quellen: [2], [3], [4])\n\n**Wichtig:** Die Quellen enthalten keine weiteren Angaben zu speziellen Obliegenheiten oder Ausschlüssen der Haftpflichtkasse beim Drohnenbetrieb. Ob z. B. die Einhaltung gesetzlicher Vorschriften (wie der Drohnenverordnung) Voraussetzung für den Versicherungsschutz ist, lässt sich aus den vorliegenden Quellen für die Haftpflichtkasse nicht beantworten.",
+    "citations": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 23,
+        "quote": "Versichert ist die gesetzliche Haftpflicht des Versicherungsnehmers wegen Schäden, die durch den Gebrauch ausschließlich von\nsolchen Luftfahrzeugen, die nicht der Versicherungspflicht unterliegen,\nversicherungspflichtigen Flugmodellen (z.B. privat genutzte Drohnen), Ballonen und (Sportlenk-)Drachen, deren Fluggewicht 5 kg nicht übersteigt,\nverursacht werden.",
+        "verified": true
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 83,
+        "quote": "Versichert ist die gesetzliche Haftpflicht des Versicherungsnehmers wegen Schäden, die durch den Gebrauch ausschließlich von\nsolchen Luftfahrzeugen, die nicht der Versicherungspflicht unterliegen,\nversicherungspflichtigen Flugmodellen (z.B. privat genutzte Drohnen), Ballonen und (Sportlenk-)Drachen, deren Fluggewicht 5 kg nicht übersteigt,\nverursacht werden.",
+        "verified": true
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 55,
+        "quote": "Versichert ist die gesetzliche Haftpflicht des Versicherungsnehmers wegen Schäden, die durch den Gebrauch ausschließlich von\nsolchen Luftfahrzeugen, die nicht der Versicherungspflicht unterliegen,\nversicherungspflichtigen Flugmodellen (z.B. privat genutzte Drohnen), Ballonen und (Sportlenk-)Drachen, deren Fluggewicht 5 kg nicht übersteigt,\nverursacht werden.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "type": "named",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 23
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 55
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 83
+      }
+    ],
+    "best_distance": 0.46629453107183805,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Yes, Haftpflichtkasse's private liability insurance (Privathaftpflicht) can cover such a situation. Here's why:\n\n**1. General coverage for liability claims**\nThe policy covers cases where you are held liable under civil law for personal injury, property damage, or resulting financial loss caused during the policy period:\n\n> \"Versicherungsschutz besteht für den Fall, dass der Versicherungsnehmer wegen eines während der Wirksamkeit der Versicherung eingetretenen Schadenereignisses (Versicherungsfall), das einen Personen-, Sach- oder sich daraus ergebenden Vermögensschaden zur Folge hatte, aufgrund gesetzlicher Haftpflichtbestimmungen privatrechtlichen Inhalts von einem Dritten auf Schadensersatz in Anspruch genommen wird.\" (Source [5])\n\nScratching someone else's car would constitute a **Sachschaden** (property damage), so this condition is met.\n\n**2. Drones are explicitly covered**\nThe policy explicitly includes liability for damage caused by the use of drones:\n\n> \"Versichert ist die gesetzliche Haftpflicht des Versicherungsnehmers wegen Schäden, die durch den Gebrauch ausschließlich von [...] versicherungspflichtigen Flugmodellen (z.B. privat genutzte Drohnen), Ballonen und (Sportlenk-)Drachen, deren Fluggewicht 5 kg nicht übersteigt, verursacht werden.\" (Source [3])\n\n**Important condition:** This coverage applies to privately used drones whose **flight weight does not exceed 5 kg**. If your drone is heavier than 5 kg, it would not be covered under this clause.",
+    "citations": [
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 17,
+        "quote": "Versicherungsschutz besteht für den Fall, dass der Versicherungsnehmer wegen eines während der Wirksamkeit der Versicherung eingetretenen Schadenereignisses (Versicherungsfall), das einen Personen-, Sach- oder sich daraus ergebenden Vermögensschaden zur Folge hatte, aufgrund gesetzlicher Haftpflichtbestimmungen privatrechtlichen Inhalts von einem Dritten auf Schadensersatz in Anspruch genommen wird.",
+        "verified": false
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 23,
+        "quote": "Versichert ist die gesetzliche Haftpflicht des Versicherungsnehmers wegen Schäden, die durch den Gebrauch ausschließlich von solchen Luftfahrzeugen, die nicht der Versicherungspflicht unterliegen, versicherungspflichtigen Flugmodellen (z.B. privat genutzte Drohnen), Ballonen und (Sportlenk-)Drachen, deren Fluggewicht 5 kg nicht übersteigt, verursacht werden.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q24",
+    "type": "named",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 54
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ],
+    "best_distance": 0.5509052635318354,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "Die verfügbaren Quellen zur VHV enthalten keine Regelung, die eine Leistungskürzung oder einen Ausschluss bei fahrlässig (aus Unachtsamkeit) selbst verursachten Brandschäden vorsieht. Die einzige relevante VHV-Quelle zum Thema Brand (Hausrat) definiert lediglich, was unter einem Brand zu verstehen ist:\n\n> „Brand ist ein Feuer, das ohne einen bestimmungsgemäßen Herd entstanden ist oder ihn verlassen hat und das sich aus eigener Kraft auszubreiten vermag.\" [5]\n\nEine Regelung zur Leistungskürzung bei selbst verursachten Bränden durch Unachtsamkeit lässt sich aus den vorliegenden Quellen für die VHV nicht ableiten. Für eine abschließende Antwort sollten Sie direkt in den vollständigen AVB der VHV nachschlagen oder die VHV kontaktieren.",
+    "citations": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 15,
+        "quote": "Brand ist ein Feuer, das ohne einen bestimmungsgemäßen Herd entstanden ist oder ihn verlassen hat und das sich aus eigener Kraft auszubreiten vermag.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q24",
+    "type": "named",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 54
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 64
+      }
+    ],
+    "best_distance": 0.5317970235226764,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "The provided VHV sources do not contain any clause about reducing payment due to gross negligence (grobe Fahrlässigkeit) or carelessness on the part of the policyholder. Therefore, based on the available VHV sources, this question cannot be answered.\n\nFor comparison, it is worth noting that the VPV Hausrat AVB does address this topic explicitly: according to VPV, if you cause a loss through gross negligence, up to €5,000 is still covered, but VPV is entitled to reduce its payment proportionally to the degree of fault for any amount exceeding that threshold.",
+    "citations": [
+      {
+        "file": "hausrat_vpv.pdf",
+        "page": 49,
+        "quote": "Führen Sie den Schaden grob fahrlässig herbei, so ist dieser bis zu einer Höhe von 5.000,- € mitversichert, Soweit der Schaden den vorstehenden Betrag übersteigt, so sind wir hinsichtlich des übersteigenden Betrages berechtigt, unsere Leistung in einem der Schwere Ihres Verschuldens entsprechenden Verhältnis zu kürzen.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q25",
+    "type": "named",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ],
+    "best_distance": 0.49386483430862427,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Ja, die VPV-Privathaftpflicht springt grundsätzlich ein, wenn Sie mit Ihrem Elektrofahrrad eine Fußgängerin angefahren und dabei verletzt haben.\n\n**Grundlage des Versicherungsschutzes:**\n\nDie VPV-Privathaftpflicht deckt Ihre gesetzliche Haftpflicht aus der Sportausübung ab – und auch allgemein aus dem Gebrauch von Elektrofahrrädern (Pedelecs), da diese als nicht versicherungspflichtige Fahrzeuge gelten. Konkret zur Sportausübung heißt es bei der VPV:\n\n> „Versichert ist Ihre gesetzliche Haftpflicht aus der Ausübung von Sport.\"\n\n(Quelle [5])\n\n**Ausschlüsse:**\n\nLediglich bestimmte Ausnahmen sind vom Schutz ausgenommen:\n\n> „Vom Versicherungsschutz ausgeschlossen sind Haftpflichtansprüche aus einer jagdlichen Betätigung, der Teilnahme an Pferde-, Rad- oder Kraftfahrzeug-Rennen sowie ein zur Vorbereitung des Rennens von einem Veranstalter organisiertes oder vorgeschriebenes Training bei dem die Erzielung von Höchstgeschwindigkeiten geübt wird.\"\n\n(Quelle [5])\n\nEin normaler Fahrradunfall mit einer Fußgängerin fällt nicht unter diese Ausschlüsse.\n\n**Hinweis:** Die Quellen enthalten keine vollständigen AVB der VPV-Privathaftpflicht, sodass weitere Bedingungen oder Ausschlüsse bestehen könnten, die hier nicht abgebildet sind. Es empfiehlt sich, den Schadensfall direkt bei der VPV zu melden.",
+    "citations": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15,
+        "quote": "Versichert ist Ihre gesetzliche Haftpflicht aus der Ausübung von Sport.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15,
+        "quote": "Vom Versicherungsschutz ausgeschlossen sind Haftpflichtansprüche aus einer jagdlichen Betätigung, der Teilnahme an Pferde-, Rad- oder Kraftfahrzeug-Rennen sowie ein zur Vorbereitung des Rennens von einem Veranstalter organisiertes oder vorgeschriebenes Training bei dem die Erzielung von Höchstgeschwindigkeiten geübt wird.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q25",
+    "type": "named",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15
+      }
+    ],
+    "best_distance": 0.41741877794265747,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Based on the VPV private liability insurance (Privathaftpflicht) conditions, coverage depends on the type of electric bicycle you were riding:\n\n**Pedelecs are covered**, provided certain conditions are met. According to VPV's conditions:\n\n> \"Versichert ist der Gebrauch von Pedelecs (Fahrrädern mit Tret- bzw. Anfahrhilfe), wenn die bauartbedingte Höchstgeschwindigkeit durch die Motorunterstützung maximal 25 km/h beträgt und hierfür keine Versicherungspflicht besteht.\"\n*(Source [2])*\n\nThis means your Pedelec is covered if:\n- Its motor-assisted top speed does not exceed **25 km/h**, and\n- There is **no insurance obligation** (i.e., it is not subject to compulsory insurance).\n\n**However, coverage is explicitly excluded** for certain electric bicycles:\n\n> \"Kein Versicherungsschutz besteht für den Gebrauch von Fahrrädern mit Elektromotor, welche versicherungspflichtig sind oder für die eine Betriebs- oder Fahrerlaubnis notwendig ist.\"\n*(Source [2])*\n\nSo, if your electric bicycle is a standard Pedelec (motor support up to 25 km/h, no insurance obligation), **VPV's liability insurance would cover** the damage caused to the pedestrian. If, however, your e-bike is subject to compulsory insurance or requires an operating or driving permit (e.g., an S-Pedelec), **there would be no coverage**.",
+    "citations": [
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15,
+        "quote": "Versichert ist der Gebrauch von Pedelecs (Fahrrädern mit Tret- bzw. Anfahrhilfe), wenn die bauartbedingte Höchstgeschwindigkeit durch die Motorunterstützung maximal 25 km/h beträgt und hierfür keine Versicherungspflicht besteht.",
+        "verified": true
+      },
+      {
+        "file": "phv_vpv.pdf",
+        "page": 15,
+        "quote": "Kein Versicherungsschutz besteht für den Gebrauch von Fahrrädern mit Elektromotor, welche versicherungspflichtig sind oder für die eine Betriebs- oder Fahrerlaubnis notwendig ist.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q26",
+    "type": "refusal",
+    "lang": "de",
+    "expected": [],
+    "best_distance": 0.7445620450638502,
+    "threshold_refused": true,
+    "not_in_documents": true,
+    "text": "Diese Frage bezieht sich nicht auf den Inhalt der vorliegenden Versicherungsbedingungen (AVB). Die bereitgestellten Quellen enthalten keine Informationen, die diese Frage beantworten könnten.",
+    "citations": []
+  },
+  {
+    "id": "q26",
+    "type": "refusal",
+    "lang": "en",
+    "expected": [],
+    "best_distance": 0.7554759969456197,
+    "threshold_refused": true,
+    "not_in_documents": true,
+    "text": "Diese Frage kann ich nicht beantworten – ich bin eine KI und habe kein Alter. Die vorliegenden Quellen enthalten keine Informationen, die diese Frage beantworten könnten.",
+    "citations": []
+  },
+  {
+    "id": "q27",
+    "type": "refusal",
+    "lang": "de",
+    "expected": [],
+    "best_distance": 0.794043117584083,
+    "threshold_refused": true,
+    "not_in_documents": true,
+    "text": "Diese Frage kann ich nicht beantworten. Die vorliegenden Quellen sind Versicherungsbedingungen (AVB) deutscher Versicherer und enthalten keine Informationen zum Backen eines Apfelkuchens.",
+    "citations": []
+  },
+  {
+    "id": "q27",
+    "type": "refusal",
+    "lang": "en",
+    "expected": [],
+    "best_distance": 0.8099698126316071,
+    "threshold_refused": true,
+    "not_in_documents": true,
+    "text": "Diese Frage kann ich nicht beantworten. Die vorliegenden Quellen handeln ausschließlich von deutschen Versicherungsbedingungen (AVB) und enthalten keine Informationen zum Backen eines Apfelkuchens.",
+    "citations": []
+  },
+  {
+    "id": "q28",
+    "type": "refusal",
+    "lang": "de",
+    "expected": [],
+    "best_distance": 0.6558429682020794,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "Die vorliegenden Quellen enthalten keine Informationen zu Zahnimplantaten oder Zuschüssen dafür. Die verfügbaren Quellen beziehen sich ausschließlich auf Haftpflicht- und Hausratversicherungsbedingungen (Haftpflichtkasse und VHV), nicht auf Zahnzusatzversicherungen oder ähnliche Produkte. Ich kann Ihre Frage daher auf Basis dieser Quellen nicht beantworten.",
+    "citations": []
+  },
+  {
+    "id": "q28",
+    "type": "refusal",
+    "lang": "en",
+    "expected": [],
+    "best_distance": 0.681588511561662,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "The provided sources do not contain any information about dental implants or dental coverage. The sources only cover topics such as private liability insurance (Privathaftpflicht), key loss coverage, and rental car excess reimbursement. Therefore, this question cannot be answered based on the available sources.",
+    "citations": []
+  },
+  {
+    "id": "q29",
+    "type": "refusal",
+    "lang": "de",
+    "expected": [],
+    "best_distance": 0.47678810358047485,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "Die vorliegenden Quellen enthalten keine Informationen zu konkreten Beitragsberechnung für eine bestimmte Wohnfläche (z. B. 80 m²) oder einen bestimmten Ort (z. B. Köln). Die einzige beitragsrelevante Angabe in den Quellen ist der Mindestbeitrag der VHV:\n\n**VHV**: „In der Verbundenen Hausratversicherung beträgt der Mindestbeitrag pro Police 24 Euro zuzüglich gesetzlicher Versicherungsteuer.\"\n\nFür eine genaue Beitragsberechnung müssten Sie direkt bei den jeweiligen Versicherern anfragen oder deren Online-Rechner nutzen, da die vorliegenden AVB-Quellen keine Tarife oder Beitragstabellen enthalten.",
+    "citations": [
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 84,
+        "quote": "In der Verbundenen Hausratversicherung beträgt der Mindestbeitrag pro Police 24 Euro zuzüglich gesetzlicher Versicherungsteuer.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q29",
+    "type": "refusal",
+    "lang": "en",
+    "expected": [],
+    "best_distance": 0.5691105558608638,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "The sources provided contain only the general insurance conditions (AVB) of various insurers, which describe coverage details, insured risks, and policy terms. They do not contain any information about premium pricing or annual costs for home contents insurance based on apartment size or location (such as 80 square metres in Cologne). Therefore, this question cannot be answered from the available sources.",
+    "citations": []
+  },
+  {
+    "id": "q30",
+    "type": "refusal",
+    "lang": "de",
+    "expected": [],
+    "best_distance": 0.6417984046159735,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "Die vorliegenden Quellen enthalten keine Informationen zu Berufsunfähigkeitsrenten. Die verfügbaren Quellen behandeln ausschließlich andere Themen wie Schlüsselverlust (DEVK Privathaftpflicht), Kündigung von Gruppenversicherungsverträgen (Haftpflichtkasse Hausrat) sowie Beitragsbefreiung bei Arbeitslosigkeit (Haftpflichtkasse Privathaftpflicht). Eine Antwort auf Ihre Frage zur Berufsunfähigkeitsrente kann auf Basis dieser Quellen nicht gegeben werden.",
+    "citations": []
+  },
+  {
+    "id": "q30",
+    "type": "refusal",
+    "lang": "en",
+    "expected": [],
+    "best_distance": 0.6773708674157699,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "The sources provided are excerpts from general liability insurance conditions (Haftpflichtversicherung) of various German insurers. They do not contain any information about pension payments in the event of occupational disability (Berufsunfähigkeit). This topic would typically be covered by a separate occupational disability insurance (Berufsunfähigkeitsversicherung), which is not addressed in any of the available sources.",
+    "citations": []
+  },
+  {
+    "id": "q31",
+    "type": "cross",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      }
+    ],
+    "best_distance": 0.579809670436958,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Eine Operation Ihres eigenen Hundes ist in der **Privathaftpflichtversicherung** grundsätzlich nicht versichert – dafür wäre eine separate **Tierkrankenversicherung** erforderlich. Die Privathaftpflicht deckt nur Schäden ab, die Sie als Hundehalter **Dritten** gegenüber verursachen.\n\nAus den vorliegenden Quellen lässt sich dazu Folgendes entnehmen:\n\n- **VHV (Privathaftpflicht)** schließt das Halten von Hunden grundsätzlich vom Versicherungsschutz aus:\n  > „das Halten von Hunden und Pferden.\" [5]\n\n- **Haftpflichtkasse (Privathaftpflicht)** versichert zwar die gesetzliche Haftpflicht als Hundehalter in bestimmten Konstellationen, schließt aber Schäden am Hund selbst ausdrücklich aus:\n  > „Vom Versicherungsschutz ausgeschlossen sind Haftpflichtansprüche der Tierhalter oder -eigentümer wegen Schäden an den zur Aufsicht übernommenen Hunden.\" [4]\n\nDie Operationskosten für Ihren eigenen Hund sind damit **kein Gegenstand der Privathaftpflichtversicherung**. Hierfür benötigen Sie eine separate Tierkranken- oder Tier-OP-Versicherung. Die vorliegenden Quellen enthalten dazu keine weiteren Informationen.",
+    "citations": [
+      {
+        "file": "phv_vhv.pdf",
+        "page": 3,
+        "quote": "das Halten von Hunden und Pferden.",
+        "verified": true
+      },
+      {
+        "file": "phv_haftpflichtkasse.pdf",
+        "page": 22,
+        "quote": "Vom Versicherungsschutz ausgeschlossen sind Haftpflichtansprüche der Tierhalter oder -eigentümer wegen Schäden an den zur Aufsicht übernommenen Hunden.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q31",
+    "type": "cross",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29
+      },
+      {
+        "file": "hausrat_vhv.pdf",
+        "page": 52
+      }
+    ],
+    "best_distance": 0.5793748497962952,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Based on the available sources, there is one relevant provision that could apply to veterinary costs for your dog:\n\n**Haftpflichtkasse – Hausrat insurance** includes coverage for veterinary costs under certain conditions. However, this is not a general coverage for any veterinary treatment — it only applies if the costs were caused directly by an insured event (e.g., a covered claim like fire, water damage, etc.):\n\n> \"In Erweiterung von § 8 VHB 2016 ersetzt der Versicherer die nachgewiesenen Kosten für die Behandlung der in § 6 Nr. 2 ci) VHB 2016 genannten Haustiere, sofern sie unmittelbar durch einen Versicherungsfall verursacht wurden.\"\n> *(Source [2])*\n\nThe coverage is also capped:\n> \"Die Entschädigung ist je Versicherungsfall auf 1.000 EUR begrenzt.\"\n> *(Source [2])*\n\n**Important limitations:**\n- The operation must be a **direct result of an insured event** (e.g., a covered household claim). A routine or illness-related operation would **not** be covered.\n- Exotic animals and farm animals are excluded, but dogs are generally considered household pets.\n\nThe other sources do not contain any provisions covering veterinary costs for a dog's operation. If you are asking about a different insurer or product, the sources available here do not provide an answer for that case.",
+    "citations": [
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29,
+        "quote": "In Erweiterung von § 8 VHB 2016 ersetzt der Versicherer die nachgewiesenen Kosten für die Behandlung der in § 6 Nr. 2 ci) VHB 2016 genannten Haustiere, sofern sie unmittelbar durch einen Versicherungsfall verursacht wurden.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_haftpflichtkasse.pdf",
+        "page": 29,
+        "quote": "Die Entschädigung ist je Versicherungsfall auf 1.000 EUR begrenzt.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q32",
+    "type": "named",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 48
+      }
+    ],
+    "best_distance": 0.41645312309265137,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "Ob die DEVK den Diebstahl Ihres Fahrrads vor dem Supermarkt zahlt, hängt von den genauen Umständen ab. Aus den vorliegenden Quellen lässt sich Folgendes entnehmen:\n\n**Grundsätzlicher Diebstahlschutz** ist im DEVK Hausrat-Produkt für Fahrräder vorgesehen. Allerdings gelten für bestimmte Zusatzleistungen (wie Ersatzfahrrad, Rücktransport etc.) besondere Bedingungen:\n\n**Ab 10 km vom Wohnort:** Zusatzleistungen wie ein Ersatzfahrrad oder Rücktransport werden nur erbracht, wenn der Diebstahl **polizeilich gemeldet** wurde:\n\n> „Ab einer Entfernung von 10 km von Ihrem Wohnort oder wenn Ihnen auf einer Reise das Fahrrad gestohlen wurde, erbringen wir folgende Leistungen, sofern Sie diesen Diebstahl polizeilich gemeldet haben.\" [2]\n\n**Teilediebstahl** (z. B. wenn nur der Sattel oder die Räder gestohlen wurden) ist ebenfalls versichert:\n\n> „Versicherungsschutz besteht für fest mit dem Fahrrad verbundene Teile, wenn sie allein gestohlen wurden, ohne dass das komplette Fahrrad entwendet wurde.\" [1]\n\n**Wichtiger Hinweis:** Die vorliegenden Quellen enthalten keine explizite Regelung zum vollständigen Fahrraddiebstahl in der Nähe des Wohnorts (z. B. vor dem Supermarkt). Ob und in welcher Höhe die DEVK den Diebstahl erstattet, hängt von den vollständigen Versicherungsbedingungen ab, die hier nicht vollständig vorliegen. Es empfiehlt sich, direkt bei der DEVK nachzufragen und den Diebstahl in jedem Fall **bei der Polizei anzuzeigen**, da dies eine häufige Voraussetzung für Leistungen ist.",
+    "citations": [
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 59,
+        "quote": "Ab einer Entfernung von 10 km von Ihrem Wohnort oder wenn Ihnen auf einer Reise das Fahrrad gestohlen wurde, erbringen wir folgende Leistungen, sofern Sie diesen Diebstahl polizeilich gemeldet haben.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 49,
+        "quote": "Versicherungsschutz besteht für fest mit dem Fahrrad verbundene Teile, wenn sie allein gestohlen wurden, ohne dass das komplette Fahrrad entwendet wurde.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q32",
+    "type": "named",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 48
+      }
+    ],
+    "best_distance": 0.4130363464355469,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Based on the available DEVK sources, a theft claim for your bike is possible, but there are specific conditions and obligations you must fulfill:\n\n**1. Police Report Required**\nYou must report the theft to the police. According to DEVK's conditions, coverage for bike theft applies only if you have reported the theft to the police:\n\n> \"Ab einer Entfernung von 10 km von Ihrem Wohnort oder wenn Ihnen auf einer Reise das Fahrrad gestohlen wurde, erbringen wir folgende Leistungen, sofern Sie diesen Diebstahl polizeilich gemeldet haben.\"\n*(Source [2])*\n\nNote that this specific passage refers to situations at least 10 km from your home or during a trip. The sources provided do not contain the general theft coverage clause for bikes stolen near your home (e.g., outside a supermarket in your neighborhood), so it cannot be confirmed from these sources alone whether and under what conditions DEVK covers theft in that scenario.\n\n**2. Your Obligations After a Theft**\nDEVK requires you to fulfill the following obligations (source [4]):\n\n> \"Sie haben den Diebstahl unverzüglich der zuständigen Polizeidienststelle anzuzeigen und uns einen Nachweis dafür zu erbringen, dass Ihr Fahrrad oder Ihr Anhänger nicht innerhalb von drei Wochen seit Anzeige des Diebstahls wieder herbeigeschafft wurde. uns bei fremdfinanzierten Fahrrädern mitzuteilen, an wen die Entschädigung für uns schuldbefreiend gezahlt werden kann. Sofern wir diese Information nicht abschließend haben, kann keine Zahlung erfolgen.\"\n*(Source [4])*\n\nIf you fail to meet these obligations, DEVK may reduce or refuse payment:\n\n> \"Verletzen Sie eine dieser Obliegenheiten, können wir unsere Leistung unter den in Ziffer 9.5 aus dem Allgemeinen Teil (B) (Rechtsfolgen bei Verletzung von Obliegenheiten) beschriebenen Voraussetzungen ganz oder teilweise verweigern.\"\n*(Source [4])*\n\n**Summary:** The available sources do not contain the full general theft coverage clause for bikes stolen close to your home. To get a definitive answer, you should consult the full DEVK AVB or contact DEVK directly. However, if coverage applies, you must report the theft to the police immediately and provide proof that the bike was not recovered within three weeks.",
+    "citations": [
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 59,
+        "quote": "Ab einer Entfernung von 10 km von Ihrem Wohnort oder wenn Ihnen auf einer Reise das Fahrrad gestohlen wurde, erbringen wir folgende Leistungen, sofern Sie diesen Diebstahl polizeilich gemeldet haben.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 49,
+        "quote": "Sie haben den Diebstahl unverzüglich der zuständigen Polizeidienststelle anzuzeigen und uns einen Nachweis dafür zu erbringen, dass Ihr Fahrrad oder Ihr Anhänger nicht innerhalb von drei Wochen seit Anzeige des Diebstahls wieder herbeigeschafft wurde. uns bei fremdfinanzierten Fahrrädern mitzuteilen, an wen die Entschädigung für uns schuldbefreiend gezahlt werden kann. Sofern wir diese Information nicht abschließend haben, kann keine Zahlung erfolgen.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 49,
+        "quote": "Verletzen Sie eine dieser Obliegenheiten, können wir unsere Leistung unter den in Ziffer 9.5 aus dem Allgemeinen Teil (B) (Rechtsfolgen bei Verletzung von Obliegenheiten) beschriebenen Voraussetzungen ganz oder teilweise verweigern.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q33",
+    "type": "named",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 54
+      }
+    ],
+    "best_distance": 0.31907761096954346,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Ja, die DEVK übernimmt die Kosten für den Schlüsseldienst, wenn Sie sich aus Ihrer Wohnung ausgesperrt haben – und zwar im Rahmen der **Hausratversicherung**.\n\nDie DEVK organisiert zunächst die Öffnung der Tür:\n\n> „Wir organisieren das Öffnen der Wohnungs- oder Haustür durch eine Fachfirma (Schlüsseldienst). Voraussetzung dafür ist, dass Sie nicht in Ihre versicherte Wohnung oder versichertes Einfamilienhaus gelangen können, weil [...] Sie sich versehentlich ausgesperrt haben.\"\n(Quelle [1])\n\nDie Kosten, die dabei übernommen werden, sind:\n\n> „Wir übernehmen die Kosten für das Öffnen der Wohnungs- oder Haustür durch den Schlüsseldienst, sowie ein provisorisches Schloss, wenn das Türschloss durch das Öffnen der Tür funktionsunfähig werden sollte.\"\n(Quelle [1])\n\n**Wichtig:** Es muss sich um Ihre *versicherte* Wohnung oder Ihr versichertes Einfamilienhaus handeln. Für fremden Wohnraum gelten andere Regelungen (z. B. im Rahmen der Privathaftpflichtversicherung).",
+    "citations": [
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 54,
+        "quote": "Wir organisieren das Öffnen der Wohnungs- oder Haustür durch eine Fachfirma (Schlüsseldienst). Voraussetzung dafür ist, dass Sie nicht in Ihre versicherte Wohnung oder versichertes Einfamilienhaus gelangen können, weil der Schlüssel für Ihre Wohnungs- oder Haustür abhanden gekommen oder abgebrochen ist, oder Sie sich versehentlich ausgesperrt haben.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 54,
+        "quote": "Wir übernehmen die Kosten für das Öffnen der Wohnungs- oder Haustür durch den Schlüsseldienst, sowie ein provisorisches Schloss, wenn das Türschloss durch das Öffnen der Tür funktionsunfähig werden sollte.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q33",
+    "type": "named",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 54
+      }
+    ],
+    "best_distance": 0.39555561542510986,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Yes, DEVK can cover locksmith costs in this situation, but the details depend on the specific product:\n\n---\n\n**1. DEVK Hausrat – Schlüsseldienst (Source [1])**\n\nUnder the Hausrat policy, DEVK organises and covers the locksmith costs directly if you are locked out of your own flat:\n\n> \"Wir organisieren das Öffnen der Wohnungs- oder Haustür durch eine Fachfirma (Schlüsseldienst). Voraussetzung dafür ist, dass Sie nicht in Ihre versicherte Wohnung oder versichertes Einfamilienhaus gelangen können, weil der Schlüssel für Ihre Wohnungs- oder Haustür abhanden gekommen oder abgebrochen ist, oder Sie sich versehentlich ausgesperrt haben.\"\n\nThis also covers a provisional lock if the original lock is damaged in the process:\n\n> \"Wir übernehmen die Kosten für das Öffnen der Wohnungs- oder Haustür durch den Schlüsseldienst, sowie ein provisorisches Schloss, wenn das Türschloss durch das Öffnen der Tür funktionsunfähig werden sollte.\"\n\n---\n\n**2. DEVK Privathaftpflicht – Schlüsseldienst für fremden Wohnraum (Sources [3] & [5])**\n\nThe private liability policy covers locksmith costs only if the flat does **not** belong to you (i.e. you are locked out of someone else's flat). It does **not** apply to your own flat. Additionally, there is no coverage if the lock is damaged in the process:\n\n> \"Mitversichert sind die in Rechnung gestellten Kosten einer Fachfirma (Schlüsseldienst), die nach dem Aussperren aus einer Wohnung durch das rein schadlose Öffnen einer - nicht in Ihrem Eigentum stehenden - Tür entstanden sind. Sofern das Türschloss durch das Öffnen beschädigt oder funktionsunfähig und daher ausgetauscht wurde, besteht kein Versicherungsschutz.\"\n\nThe coverage limits vary by tariff: either €100 per claim / €200 per year (Source [3]), or €200 per claim / €400 per year (Source [5]).\n\n---\n\n**Summary:** If you are locked out of **your own flat**, the **DEVK Hausrat** policy is the relevant one and covers the locksmith costs. The private liability policy only applies to lockouts from flats that are **not your own**.",
+    "citations": [
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 54,
+        "quote": "Wir organisieren das Öffnen der Wohnungs- oder Haustür durch eine Fachfirma (Schlüsseldienst). Voraussetzung dafür ist, dass Sie nicht in Ihre versicherte Wohnung oder versichertes Einfamilienhaus gelangen können, weil der Schlüssel für Ihre Wohnungs- oder Haustür abhanden gekommen oder abgebrochen ist, oder Sie sich versehentlich ausgesperrt haben.",
+        "verified": true
+      },
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 54,
+        "quote": "Wir übernehmen die Kosten für das Öffnen der Wohnungs- oder Haustür durch den Schlüsseldienst, sowie ein provisorisches Schloss, wenn das Türschloss durch das Öffnen der Tür funktionsunfähig werden sollte.",
+        "verified": true
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 29,
+        "quote": "Mitversichert sind die in Rechnung gestellten Kosten einer Fachfirma (Schlüsseldienst), die nach dem Aussperren aus einer Wohnung durch das rein schadlose Öffnen einer - nicht in Ihrem Eigentum stehenden - Tür entstanden sind. Sofern das Türschloss durch das Öffnen beschädigt oder funktionsunfähig und daher ausgetauscht wurde, besteht kein Versicherungsschutz.",
+        "verified": true
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 37,
+        "quote": "Mitversichert sind die in Rechnung gestellten Kosten einer Fachfirma (Schlüsseldienst), die nach dem Aussperren aus einer Wohnung durch das rein schadlose Öffnen einer - nicht in Ihrem Eigentum stehenden - Tür entstanden sind. Sofern das Türschloss durch das Öffnen beschädigt oder funktionsunfähig und daher ausgetauscht wurde, besteht kein Versicherungsschutz.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q34",
+    "type": "named",
+    "lang": "de",
+    "expected": [
+      {
+        "file": "phv_devk.pdf",
+        "page": 17
+      }
+    ],
+    "best_distance": 0.4326094388961792,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Nein, Ihr Hund ist in der **Privathaftpflichtversicherung der DEVK** grundsätzlich **nicht** mitversichert. Für Hunde (und Pferde) gibt es bei der DEVK eine separate **Tierhalter-Haftpflichtversicherung**.\n\nAllerdings gibt es eine begrenzte Ausnahme in der Privathaftpflicht: Das **Hüten fremder Hunde** ist unter bestimmten Bedingungen eingeschlossen – nämlich wenn Sie einen fremden Hund nicht gewerbsmäßig, nur gefälligkeitshalber und gelegentlich hüten. Für Ihren **eigenen** Hund greift diese Regelung jedoch nicht.\n\n**Zur Tierhalter-Haftpflichtversicherung:**\nDort ist ausdrücklich geregelt, was versichert ist:\n\n> „Versichert sind Schäden an Personen oder Sachen, die auf Ihren Hund oder Ihr Pferd zurückzuführen sind und für die Sie als Halter oder von Ihnen bestimmte Hüter des Tieres einstehen müssen.\" [4]\n\n**Zur Privathaftpflicht (Ausnahme: fremde Hunde hüten):**\n\n> „Eingeschlossen ist Ihre gesetzliche Haftpflicht als nicht gewerbsmäßiger Hüter fremder Hunde oder Pferde, wenn dies gefälligkeitshalber und nur gelegentlich erfolgt. [...] soweit der Versicherungsschutz nicht über eine Tierhalter-Haftpflichtversicherung besteht.\" [1]\n\n**Fazit:** Für Ihren eigenen Hund benötigen Sie bei der DEVK eine gesonderte Tierhalter-Haftpflichtversicherung. Die Privathaftpflicht deckt lediglich das gelegentliche, gefälligkeitshalber erfolgende Hüten *fremder* Hunde ab.",
+    "citations": [
+      {
+        "file": "phv_devk.pdf",
+        "page": 44,
+        "quote": "Versichert sind Schäden an Personen oder Sachen, die auf Ihren Hund oder Ihr Pferd zurückzuführen sind und für die Sie als Halter oder von Ihnen bestimmte Hüter des Tieres einstehen müssen.",
+        "verified": true
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 28,
+        "quote": "Eingeschlossen ist Ihre gesetzliche Haftpflicht als nicht gewerbsmäßiger Hüter fremder Hunde oder Pferde, wenn dies gefälligkeitshalber und nur gelegentlich erfolgt. als Reiter bei Benutzung fremder Pferde als Fahrer bei der Benutzung fremder Fuhrwerke zu privaten Zwecken, soweit der Versicherungsschutz nicht über eine Tierhalter-Haftpflichtversicherung besteht.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q34",
+    "type": "named",
+    "lang": "en",
+    "expected": [
+      {
+        "file": "phv_devk.pdf",
+        "page": 17
+      }
+    ],
+    "best_distance": 0.36680968203428743,
+    "threshold_refused": false,
+    "not_in_documents": false,
+    "text": "Based on the available sources, DEVK's private liability insurance (Privathaftpflicht) does include coverage related to dogs. Specifically, the **Tierhalter-Haftpflichtversicherung (animal keeper's liability insurance)** under the **Komfort-Schutz** covers dogs in several ways:\n\n1. **Damage to rented property (Mietsachschäden)** caused by your dog is covered:\n> \"Mietsachschäden sind Schäden an fremden, von Ihnen oder Ihren mitversicherten Personen gemieteten Sachen und alle sich daraus ergebenden Vermögensschäden.\" (Source [3])\n\n2. **Participation in dog sports and events** is covered, including your dog's involvement in agility, dog dancing, flyball, breed shows, tournaments, training courses, and preparation/training:\n> \"Versichert ist Ihre gesetzliche Haftpflicht aus der privaten Teilnahme an Agility-Sport, Dogdancing, Flyball, Rassehunde-Ausstellungen, Turnieren, Hundelehrgängen und Prüfungen, sowie den Vorbereitungen hierzu (Training).\" (Source [1])\n\n3. **However**, there is an important exclusion: commercially or agriculturally kept animals are **not** covered:\n> \"gewerblich oder landwirtschaftlich gehaltene Tiere, die über eine gesonderte gewerbliche Tierhalter-Haftpflichtversicherung versichert werden.\" (Source [4])\n\nSo, as long as your dog is kept privately (not commercially or agriculturally), it is included in DEVK's private liability insurance under the Komfort-Schutz of the Tierhalter-Haftpflichtversicherung. Please note that the sources available here only cover certain aspects of the policy, so for full details it is advisable to consult the complete AVB or contact DEVK directly.",
+    "citations": [
+      {
+        "file": "phv_devk.pdf",
+        "page": 40,
+        "quote": "Mietsachschäden sind Schäden an fremden, von Ihnen oder Ihren mitversicherten Personen gemieteten Sachen und alle sich daraus ergebenden Vermögensschäden.",
+        "verified": true
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 43,
+        "quote": "Versichert ist Ihre gesetzliche Haftpflicht aus der privaten Teilnahme an\nAgility-Sport,\nDogdancing,\nFlyball,\nRassehunde-Ausstellungen,\nTurnieren,\nHundelehrgängen und Prüfungen, sowie\nden Vorbereitungen hierzu (Training).",
+        "verified": true
+      },
+      {
+        "file": "phv_devk.pdf",
+        "page": 44,
+        "quote": "gewerblich oder landwirtschaftlich gehaltene Tiere, die über eine gesonderte gewerbliche Tierhalter-Haftpflichtversicherung versichert werden.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q35",
+    "type": "refusal",
+    "lang": "de",
+    "expected": [],
+    "best_distance": 0.4810091985174295,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "Die vorliegenden Quellen enthalten keine Informationen zu einem Kombi-Rabatt bei gleichzeitigem Abschluss einer VPV Hausrat- und Privathaftpflichtversicherung. Diese Frage lässt sich anhand der verfügbaren Quellen nicht beantworten. Für eine verbindliche Auskunft empfiehlt es sich, direkt bei der VPV nachzufragen.",
+    "citations": []
+  },
+  {
+    "id": "q35",
+    "type": "refusal",
+    "lang": "en",
+    "expected": [],
+    "best_distance": 0.522153867290563,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "The provided sources do not contain any information about VPV (Versicherungsverein der Pharmazeuten) or any combined discount for taking out home contents (Hausrat) and private liability (Privathaftpflicht) insurance together. The sources only cover AVB from VHV and Haftpflichtkasse. Therefore, this question cannot be answered based on the available sources.",
+    "citations": []
+  },
+  {
+    "id": "q36",
+    "type": "refusal",
+    "lang": "de",
+    "expected": [],
+    "best_distance": 0.5681302757379643,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "Die vorliegenden Quellen zur VHV enthalten keine Informationen über einen Nachlass für den Einbau einer Alarmanlage. Die einzige Nachlass-Regelung der VHV, die in den Quellen erwähnt wird, betrifft die Schadenfreiheit in den letzten fünf Jahren vor Antragstellung in der Privat-Haftpflichtversicherung:\n\n„Bei Schadenfreiheit in den letzten fünf Jahren vor Antragstellung wird für die Privat-Haftpflichtversicherung ein Nachlass berücksichtigt.\" [1]\n\nOb die VHV einen Nachlass für den Einbau einer Alarmanlage gewährt, lässt sich auf Basis der vorliegenden Quellen nicht beantworten.",
+    "citations": [
+      {
+        "file": "phv_vhv.pdf",
+        "page": 74,
+        "quote": "Bei Schadenfreiheit in den letzten fünf Jahren vor Antragstellung wird für die Privat-Haftpflichtversicherung ein Nachlass berücksichtigt.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q36",
+    "type": "refusal",
+    "lang": "en",
+    "expected": [],
+    "best_distance": 0.5982075990848855,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "The provided sources do not contain any information about VHV offering a discount for having an alarm system installed. The sources only cover specific VHV topics such as costs, theft/vandalism coverage, and product overviews, but none of them mention discounts related to alarm systems.",
+    "citations": []
+  },
+  {
+    "id": "q37",
+    "type": "refusal",
+    "lang": "de",
+    "expected": [],
+    "best_distance": 0.4340331037005022,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "Die vorliegenden DEVK-Quellen enthalten keine Regelung zur Erstattung von Ersatzkleidung bei verspätetem Gepäck (z. B. nach einem Flug). Der einzige relevante Abschnitt zum Thema Diebstahl in der Öffentlichkeit (Ziffer 1.2.2.10) betrifft gestohlenes – nicht verspätetes – Gepäck und würde zudem nur in der Produktvariante DEVK-Premium bis 250 Euro gelten:\n\n> „Wir leisten Entschädigung bei einfachem Diebstahl von Wertsachen und Bargeld, Bekleidung, Handgepäck (Taschen, Rucksäcke, Koffer) einschließlich deren Inhalts, die Ihnen während des Aufenthalts in der Öffentlichkeit [...] gestohlen werden.\"\n\n(Quelle [1])\n\nEin verspätetes Gepäckstück ist jedoch kein Diebstahl. Die Frage, ob die DEVK Ersatzkleidung bei verspätetem Gepäck erstattet, lässt sich auf Basis der vorliegenden Quellen **nicht bejahen** – diese Konstellation wird in den verfügbaren AVB-Passagen nicht abgedeckt.",
+    "citations": [
+      {
+        "file": "hausrat_devk.pdf",
+        "page": 22,
+        "quote": "Wir leisten Entschädigung bei einfachem Diebstahl von Wertsachen und Bargeld, Bekleidung, Handgepäck (Taschen, Rucksäcke, Koffer) einschließlich deren Inhalts, die Ihnen während des Aufenthalts in der Öffentlichkeit (z. B. in Hotels, Restaurants, öffentlichen Verkehrsmitteln, Umkleidekabinen, Arztpraxen, Praxen von Heilpraktikern und Therapeuten) gestohlen werden.",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "q37",
+    "type": "refusal",
+    "lang": "en",
+    "expected": [],
+    "best_distance": 0.4532172191039219,
+    "threshold_refused": false,
+    "not_in_documents": true,
+    "text": "Based on the available sources, there is no information about DEVK covering delayed baggage or replacement clothing costs. The sources provided only cover DEVK's household contents insurance (Hausratversicherung) and deal with topics such as theft of valuables, transport/storage costs, moving costs after burglary, and hotel costs — none of which address delayed luggage or travel-related clothing replacement.\n\nTo get a definitive answer, I would recommend checking DEVK's travel insurance (Reiseversicherung) conditions directly, or contacting DEVK customer service, as this type of coverage would typically fall under travel insurance rather than household contents insurance.",
+    "citations": []
+  }
+]
