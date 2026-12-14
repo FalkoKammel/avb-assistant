@@ -3,12 +3,35 @@ from avb.retrieve import Hit
 
 CHUNK = "Für Fahrräder und Fahrradanhänger erstreckt sich der\nVersicherungsschutz auch auf Diebstahl."
 
+# Letter-spaced text as Docling extracts it (phv_haftpflichtkasse p.17)
+SPACED_CHUNK = (
+    "aufgrund\ng e s e t z l i c h e r H a f t p f l i c h t b e s t i m m u n g e n "
+    "p r i v a t r e c h t l i c h e n I n h a l t s"
+)
+
 
 # ---verify_quote---
 
 
 def test_line_break_in_chunk_matches_space_in_quote():
     assert verify_quote("erstreckt sich der Versicherungsschutz", CHUNK) is True
+
+
+def test_multiple_spaces_and_tabs_are_ignored():
+    chunk = "erstreckt sich  der\n\tVersicherungsschutz"
+    assert verify_quote("erstreckt  sich der   Versicherungsschutz", chunk) is True
+
+
+def test_letter_spaced_text_matches_normal_quote():
+    quote = "aufgrund gesetzlicher Haftpflichtbestimmungen privatrechtlichen Inhalts"
+    assert verify_quote(quote, SPACED_CHUNK) is True
+
+
+def test_changed_word_in_letter_spaced_text_is_not_verified():
+    assert (
+        verify_quote("aufgrund gesetzliche Haftpflichtbestimmungen", SPACED_CHUNK)
+        is False
+    )
 
 
 def test_verifies_quote():
@@ -22,6 +45,7 @@ def test_does_not_verify_wrong_quote():
 def test_does_not_verify_empty_quote():
     assert verify_quote("", CHUNK) is False
     assert verify_quote("   ", CHUNK) is False
+    assert verify_quote(" \n\t ", CHUNK) is False
 
 
 def test_quote_with_invented_ending_is_not_verified():

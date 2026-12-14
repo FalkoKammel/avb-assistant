@@ -12,7 +12,6 @@ if TYPE_CHECKING:
 
 ANSWER_MODEL_ID = "eu.anthropic.claude-sonnet-4-6"
 REGION = "eu-central-1"
-MAX_DISTANCE = 0.70
 
 ANSWER_TOOL: "ToolTypeDef" = {
     "toolSpec": {
@@ -76,8 +75,8 @@ class Answer:
 
 
 def verify_quote(quote: str, chunk_text: str) -> bool:
-    clean_quote = re.sub(r"\s+", " ", quote).strip()
-    clean_chunk_text = re.sub(r"\s+", " ", chunk_text).strip()
+    clean_quote = re.sub(r"\s+", "", quote)
+    clean_chunk_text = re.sub(r"\s+", "", chunk_text)
     if not clean_quote:
         return False
     return clean_quote in clean_chunk_text
