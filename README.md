@@ -43,11 +43,12 @@ The reasons behind these choices are in [docs/decisions.md](docs/decisions.md).
 
 | Answers (hybrid) | German | English |
 |---|---|---|
-| quotes verified | 67/71 | 81/86 |
+| quotes verified | 67/71 | 84/86 |
 | expected page cited | 22/29 | 22/29 |
 | wrongly answered "not covered" | 4/29 | 4/29 |
 | correctly refused | 8/8 | 8/8 |
 
+Quote counts were rechecked on 2026-12-14 after the quote check stopped depending on whitespace (letter-spaced text in one PDF made three correct quotes fail). The answers themselves were not regenerated.
 Hybrid search does not yet beat vector search alone. The question set is small, so a difference of one or two questions says little.
 
 ## What is still missing
