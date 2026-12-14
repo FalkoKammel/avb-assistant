@@ -15,6 +15,8 @@ ask:     question -> vector search + BM25, merged with Reciprocal Rank Fusion
              -> top 5 chunks -> Claude Sonnet 4.6 -> quote check -> answer
 ```
 
+The same core (`src/avb/service.py`) is used by three entry points: the CLI, a FastAPI app and an MCP server.
+
 - **Quote check:** code verifies that every cited quote appears word for word in the chunk it cites. A quote that fails is marked as unverified.
 - **Refusal:** if even the closest chunk is too far from the question, the model is not called. Otherwise the model can still answer that the documents don't cover it.
 - **EU only:** both models run on Amazon Bedrock through EU inference profiles, called from `eu-central-1`.
@@ -25,6 +27,7 @@ The reasons behind these choices are in [docs/decisions.md](docs/decisions.md).
 
 - `avb ingest` and `avb ask` on the command line; `ask` takes `--insurer`, `--product` and `--mode vector|bm25|hybrid`
 - A FastAPI app with `POST /ask`, `GET /health` and Swagger UI at `/docs`
+- An MCP server (stdio) with the tool `search_terms`: hybrid search with optional insurer and product filters, returning the top 5 passages as structured output
 - Evals for retrieval and answers, with every question in German and English
 - Tests, lint and type checks in CI
 
@@ -51,7 +54,7 @@ Hybrid search does not yet beat vector search alone. The question set is small, 
 
 Planned in [docs/PLAN.md](docs/PLAN.md), not built yet:
 
-- MCP server, to use the assistant from Claude Desktop
+- MCP tool `ask_terms` (the full answer with verified quotes) and setup in Claude Desktop
 - Deployment: Dockerfile, AWS CDK stack, Lambda
 - A comparison agent ("compare insurer A and B on topic X") with an approval step
 - Evals in CI and a single `avb eval` command
@@ -107,6 +110,18 @@ uv run --env-file .env avb ask "Is my dog covered?" --insurer DEVK --product pri
 # API with Swagger UI on http://127.0.0.1:8000/docs
 uv run --env-file .env fastapi dev src/avb/api.py
 ```
+
+## MCP server
+
+The MCP server runs over stdio and builds the BM25 index once at startup. To try it in the [MCP Inspector](https://github.com/modelcontextprotocol/inspector) (needs Node.js):
+
+```bash
+npx @modelcontextprotocol/inspector uv run --env-file .env python -m avb.mcp_server
+```
+
+Switch the server on in the Inspector, open the Tools tab and call `search_terms`. Each call embeds the query on Bedrock.
+
+`uv run mcp dev src/avb/mcp_server.py` does not work here: it loads the file under a module name that is not registered, and the generic `Context[AppContext]` type then fails during import. Starting the server as a module (`python -m avb.mcp_server`) avoids this.
 
 ## Tests and evals
 
