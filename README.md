@@ -27,7 +27,10 @@ The reasons behind these choices are in [docs/decisions.md](docs/decisions.md).
 
 - `avb ingest` and `avb ask` on the command line; `ask` takes `--insurer`, `--product` and `--mode vector|bm25|hybrid`
 - A FastAPI app with `POST /ask`, `GET /health` and Swagger UI at `/docs`
-- An MCP server (stdio) with the tool `search_terms`: hybrid search with optional insurer and product filters, returning the top 5 passages as structured output
+- An MCP server (stdio) with two tools, both with optional insurer and product filters:
+  - `ask_terms`: the full answer with quotes, each marked as verified or not, and `found: false` when the documents don't answer the question
+  - `search_terms`: the top 5 passages from hybrid search, for comparing insurers or reading a clause
+- The MCP server in Claude Desktop on Windows, with the server running in WSL
 - Evals for retrieval and answers, with every question in German and English
 - Tests, lint and type checks in CI
 
@@ -55,7 +58,6 @@ Hybrid search does not yet beat vector search alone. The question set is small, 
 
 Planned in [docs/PLAN.md](docs/PLAN.md), not built yet:
 
-- MCP tool `ask_terms` (the full answer with verified quotes) and setup in Claude Desktop
 - Deployment: Dockerfile, AWS CDK stack, Lambda
 - A comparison agent ("compare insurer A and B on topic X") with an approval step
 - Evals in CI and a single `avb eval` command
@@ -66,6 +68,8 @@ Known weaknesses:
 - Some tables of contents end up in the chunks.
 - A clause name does not always say whether it belongs to the main terms, an add-on or a product tier, so an answer can mix them up.
 - Unverified quotes are flagged but still returned, and claims in the answer text itself are not checked.
+- The answer text can refer to passages by number ("[5]"), but those numbers don't match the order of the returned citations.
+- Retrieval sometimes misses the clause that decides the answer. In Claude Desktop the model often makes up for this with a second `search_terms` call; the CLI and the API search only once.
 - BM25 does not split German compounds and helps little with English questions.
 - The embedding model and the answer model have not been compared with alternatives yet.
 - Scanned PDFs are not supported.
@@ -120,9 +124,45 @@ The MCP server runs over stdio and builds the BM25 index once at startup. To try
 npx @modelcontextprotocol/inspector uv run --env-file .env python -m avb.mcp_server
 ```
 
-Switch the server on in the Inspector, open the Tools tab and call `search_terms`. Each call embeds the query on Bedrock.
+Switch the server on in the Inspector, open the Tools tab and call `search_terms` or `ask_terms`. Each call embeds the query on Bedrock; `ask_terms` also calls Claude and takes about 5 to 20 seconds.
 
 `uv run mcp dev src/avb/mcp_server.py` does not work here: it loads the file under a module name that is not registered, and the generic `Context[AppContext]` type then fails during import. Starting the server as a module (`python -m avb.mcp_server`) avoids this.
+
+### Claude Desktop (Windows, server in WSL)
+
+Claude Desktop starts the server through `wsl.exe`. Find the values for your machine in WSL:
+
+```bash
+wsl.exe -l -v    # distribution name, e.g. Ubuntu-24.04
+pwd              # in the repo: the project path
+which uv         # full path to uv
+```
+
+In Claude Desktop, open Settings → Desktop app → Local MCP servers → Edit config, and add a `mcpServers` entry next to the existing keys:
+
+```json
+"mcpServers": {
+  "avb-assistant": {
+    "command": "wsl.exe",
+    "args": [
+      "-d", "<distribution>",
+      "--cd", "<project path>",
+      "--",
+      "<path to uv>", "run", "--env-file", ".env",
+      "python", "-m", "avb.mcp_server"
+    ]
+  }
+}
+```
+
+Before starting Claude Desktop:
+
+- The database must be running (`docker compose up -d`) and the AWS session valid (`aws sso login`).
+- `wsl.exe` starts a non-interactive shell that does not read `~/.bashrc`. Anything the server needs, such as `AWS_PROFILE`, belongs in `.env`. That is also why the config uses the full path to `uv`.
+
+Quit Claude Desktop from the tray icon and open it again; closing the window is not enough. The server then shows up as running. If it fails, the log is in `%APPDATA%\Claude\logs\mcp-server-avb-assistant.log`.
+
+**EU only applies to the server.** The tools call Bedrock in `eu-central-1` through EU inference profiles. The model that runs Claude Desktop itself is not bound to the EU, it sees everything the tools return, and the text it writes around the tool results is not quote-checked. For data that must stay in the EU, use the CLI or the API.
 
 ## Tests and evals
 
