@@ -21,6 +21,7 @@ class Question:
     en: str
     expected: list[Expected]
     type: QuestionType
+    answer_key: str | None = None
 
 
 def is_hit(hits: list[Hit], expected: list[Expected]) -> bool:
@@ -44,6 +45,7 @@ def load_questions(path: Path) -> list[Question]:
                         for e in data["expected"]
                     ],
                     type=data["type"],
+                    answer_key=data.get("answer_key"),
                 )
             )
     return questions
@@ -112,3 +114,19 @@ def answer_metrics(results: list[dict[str, Any]]) -> dict[str, tuple[int, int]]:
         "false_not_found": (false_not_found, n_answerable),
         "correct_refusal": (correct_refusals, n_refusal),
     }
+
+
+def correctness_counts(results: list[dict[str, Any]]) -> dict[str, tuple[int, int]]:
+    """Count judge verdicts as (count, total) pairs.
+
+    Callers filter by language; each result needs a "verdict" key.
+    """
+    counts = {"correct": 0, "partial": 0, "incorrect": 0}
+    for result in results:
+        verdict = result["verdict"]
+        if verdict not in counts:
+            raise ValueError(f"unknown verdict {verdict!r}")
+        counts[verdict] += 1
+
+    total = len(results)
+    return {verdict: (count, total) for verdict, count in counts.items()}

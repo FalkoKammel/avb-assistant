@@ -1,10 +1,13 @@
 from typing import Any
 
+import pytest
+
 from avb.evaluate import (
     Expected,
     Question,
     QuestionType,
     answer_metrics,
+    correctness_counts,
     expected_without_chunk,
     is_hit,
     load_questions,
@@ -206,3 +209,32 @@ def test_answer_metrics_empty() -> None:
         "false_not_found": (0, 0),
         "correct_refusal": (0, 0),
     }
+
+
+# ---correctness_counts---
+
+
+def test_counts_each_verdict() -> None:
+    assert correctness_counts(
+        [
+            {"verdict": "correct"},
+            {"verdict": "correct"},
+            {"verdict": "correct"},
+            {"verdict": "partial"},
+            {"verdict": "partial"},
+            {"verdict": "incorrect"},
+        ]
+    ) == {"correct": (3, 6), "partial": (2, 6), "incorrect": (1, 6)}
+
+
+def test_empty_list_returns_all_0() -> None:
+    assert correctness_counts([]) == {
+        "correct": (0, 0),
+        "partial": (0, 0),
+        "incorrect": (0, 0),
+    }
+
+
+def test_typo_raises_value_error() -> None:
+    with pytest.raises(ValueError):
+        correctness_counts([{"verdict": "incorect"}])
