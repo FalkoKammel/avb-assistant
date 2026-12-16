@@ -303,3 +303,32 @@ cases via `not_in_documents`.
   - Unverified quotes are detected but still shown: q09 DE/EN invented an
   "Exklusiv-Tarif … 10 Prozent" sentence that exists nowhere in hausrat_vpv.pdf;
   the answer text repeats it. Handling (warn / drop / retry) is a separate decision.
+
+---
+
+## 015 – Answer correctness: LLM judge against reference answers
+
+**Context:** The answer eval measures form, not content. Quote verification proves that a quote exists in its chunk; "expected source cited" proves that the right page was used. Neither shows whether the answer is right: q34 EN said a dog is covered by DEVK private liability (it is not), with three verified quotes and the expected page cited. Every planned change to retrieval and prompt changes the answers, so correctness needs a number.
+
+**Options:**
+1. Keep the existing metrics: cheap, but blind to wrong answers built from real quotes.
+2. Grade every answer by hand: most reliable, but 58 answers per run makes it too slow to repeat after each change.
+3. Key facts by string match (e.g. "15.000" must appear): deterministic, but fails on paraphrases, other number formats and yes/no answers.
+4. LLM judge against the retrieved chunks (faithfulness): checks that the answer follows from its sources, but not that the sources were the right ones; a wrong answer from the wrong chunk can pass.
+5. LLM judge against hand-written reference answers: checks the content; quality depends on the reference answers and on the judge.
+
+**Decision:** Option 5.
+- Each answerable question in `questions.jsonl` gets an `answer_key`: one or two sentences with the result (yes/no/amount) and the decisive condition, written by hand from the PDFs. Refusal questions have none (`load_questions` reads it with `.get`).
+- `evals/judge_answers.py` grades stored answers without regenerating them: `eu.anthropic.claude-sonnet-4-6`, temperature 0, forced tool `grade` with `reason` before `verdict` (`correct` | `partial` | `incorrect`), so the model weighs before it decides.
+- The judge compares only with the reference answer, not with the documents or its own knowledge. Page numbers, style and per-tariff details beyond the core do not count. Any contradiction is `incorrect`, including a false "not in the documents"; a missing decisive condition or a missing insurer in a comparison is `partial`. When unsure, the stricter verdict.
+- Results are saved as `judged_<answers timestamp>.json`; `correctness_counts` (in `evaluate.py`, tested) computes the numbers per language.
+
+**Consequences:**
+- Validation: 10 answers labelled by hand before the judge ran (`evals/human_labels.jsonl`), chosen to cover all three verdicts and known problem cases. Agreement 9/10. The one disagreement (q09 DE) was the judge being more lenient: the core (EUR 500) was right, but the answer added an invented "Exklusiv: 10 %" claim. A judge that only compares with the reference cannot see claims the reference does not mention; quote verification flags that case (unverified quote). The two metrics complement each other.
+- First run (answers from 2026-12-12): correct DE 9/29, EN 10/29; partial 10/29 each; incorrect DE 10/29, EN 9/29. "Expected source cited" (22/29) overstated quality.
+- Causes of the 19 incorrect answers: add-on or product confused with base cover (7), false "not in the documents" (7), insurers missing in comparison questions (3), invented content (1), judge inconsistent with its own rubric (1, q15 EN: too strict).
+- Every change to retrieval or prompt is measured with hit@5 and judged correctness.
+- The reference answers are the ground truth; an error in one becomes an error in the metric, so they are checked against the PDFs when changed.
+- With 29 questions one question is about 3.5 points; differences of one or two questions are noise.
+- Cost: 58 judge calls per run (estimated EUR 1–2).
+- Open: a stricter combined metric (correct and all quotes verified) to cover what the judge cannot see; re-check agreement on new cases after any change to the judge prompt.

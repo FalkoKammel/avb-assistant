@@ -1,0 +1,350 @@
+[
+  {
+    "question_id": "q01",
+    "lang": "de",
+    "verdict": "incorrect",
+    "reason": "The system answer correctly identifies VHV as requiring a separate add-on (not automatically covered) and mentions the EUR 15,000 limit per bike and the locking requirement. For DEVK, the system answer states coverage exists \"grundsätzlich\" (basically/in principle), which contradicts the reference that says DEVK only covers bicycle theft if separately agreed. Additionally, the system answer omits VPV and Haftpflichtkasse entirely, which are part of the comparison in the reference. The DEVK result is wrong (system says covered by default, reference says only if separately agreed)."
+  },
+  {
+    "question_id": "q01",
+    "lang": "en",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies DEVK as optional add-on, Haftpflichtkasse as covered (with €10,000 cap), and VPV as covered — all matching the reference. The locking condition is mentioned for all insurers. However, VHV is completely missing from the system answer, and the reference lists VHV as covered only if separately agreed (with a max of €15,000 per bike). Also, the VPV coverage limits (1% of sum insured, Exklusiv 2%) are not mentioned, but those are additional details. The missing VHV insurer is a decisive omission since the question asks about coverage across insurers."
+  },
+  {
+    "question_id": "q02",
+    "lang": "de",
+    "verdict": "partial",
+    "reason": "The system answer correctly covers VHV and VPV with accurate details (VHV: on request, no liability required; VPV: on request, EUR 20,000/30,000 Exklusiv, only if no breach of supervisory duty). These match the reference. However, the system answer is missing two insurers mentioned in the reference: Haftpflichtkasse (with its tiered coverage amounts) and DEVK (only Komfort/Premium, EUR 50,000/100,000). Since the question involves multiple insurers and two are entirely absent, this is a partial answer."
+  },
+  {
+    "question_id": "q02",
+    "lang": "en",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies VPV (€20,000/€30,000 Exklusiv, no breach of supervisory duty condition), VHV, and DEVK as covering this situation on request. It correctly notes the \"no other insurer liable\" condition for VPV and DEVK. However, it misses Haftpflichtkasse entirely, which the reference lists as a covered insurer. Additionally, for DEVK, the reference specifies coverage is only in Komfort/Premium tariffs, which the system answer omits. These are missing decisive conditions/insurers."
+  },
+  {
+    "question_id": "q03",
+    "lang": "de",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies VPV coverage for Gefälligkeitsschäden, including the EUR 15,000/30,000 limits and the condition that no other coverage exists — all matching the reference. For Haftpflichtkasse, the system answer mentions coverage but attributes it to the wrong clause (fremde bewegliche Sachen / borrowed items clause) rather than the correct Gefälligkeitsschaden provision cited in the reference. This is a contradiction in the core reasoning for Haftpflichtkasse. Additionally, VHV and DEVK are entirely missing from the system answer, which the reference lists as relevant insurers. The misattribution of the Haftpflichtkasse coverage to the wrong clause (and potentially wrong condition) constitutes a contradiction with the reference."
+  },
+  {
+    "question_id": "q03",
+    "lang": "en",
+    "verdict": "incorrect",
+    "reason": "The reference answer focuses on the specific provision for \"unpaid private help\" (gefälligkeitsschaden/implied liability waiver waived), confirming coverage for Haftpflichtkasse, VHV, VPV, and DEVK. The system answer instead frames this as a Tätigkeitsschaden question and gives incorrect/contradictory information: it says VHV covers up to €5,000 (the reference says VHV covers it \"on request\" under A1-6.21.2, not with a €5,000 limit), it says Haftpflichtkasse coverage is uncertain (the reference confirms it is covered), and it completely omits VPV and DEVK. The system answer also introduces doubt about whether coverage applies at all due to \"dienstliche Tätigkeit\" wording, which contradicts the reference's confirmation of coverage. The core result (covered vs. uncertain) contradicts the reference for multiple insurers."
+  },
+  {
+    "question_id": "q04",
+    "lang": "de",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies the home contents insurer (Hausratversicherung) as the payer for all four insurers (DEVK, VPV, VHV, Haftpflichtkasse), and correctly states the key condition (permanently occupied home uninhabitable, using habitable part unreasonable). For VPV, it correctly mentions 200 days and 2‰ per day (matching 0.2%), and the Exklusiv tariff's 1-year limit. For DEVK, it provides the general rule but omits the specific tier amounts (€50/150/200 per day for 50/150/200 days). For VHV, it vaguely says \"vereinbarte Dauer\" and \"vereinbarten Betrag\" rather than specifying 200 days at 0.2%. For Haftpflichtkasse, it omits the 100-day/0.1% details and the \"Einfach Besser\" tariff specifics. The core coverage result is correct for all insurers, but several decisive quantitative details (specific day limits and percentages for VHV, Haftpflichtkasse, DEVK tiers) are missing."
+  },
+  {
+    "question_id": "q04",
+    "lang": "en",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies the home contents insurer as the payer, with the condition that the flat must be permanently occupied and uninhabitable. For VHV and VPV, the core details match the reference (VHV: duration/daily amount per agreement; VPV: 200 days at 0.2%/2‰, Exklusiv 1 year at 0.3%/3‰). For Haftpflichtkasse, the system states \"without time limit\" at 2.5‰/day, which corresponds to the \"Einfach Besser\" tariff (unlimited at 0.25%/2.5‰) but misses the standard tariff (100 days at 0.1%/1‰). DEVK is entirely missing from the system answer. These are significant omissions — one insurer (DEVK) is completely absent and the Haftpflichtkasse standard tariff details are missing."
+  },
+  {
+    "question_id": "q05",
+    "lang": "de",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies VHV as covering key loss for a rented flat including lock replacement costs, which matches the reference. However, it misses Haftpflichtkasse and VPV entirely, which are part of the reference answer. The DEVK information provided is about the Hausrat policy (not the liability policy), while the reference mentions DEVK only covers this under the Premium tariff of the liability insurance with EUR 50,000 limit and EUR 150 deductible - this is a different product and contradicts the reference's framing. The system answer covers only one of the four insurers mentioned in the reference (VHV), and the DEVK information given is about a different product than what the reference discusses."
+  },
+  {
+    "question_id": "q05",
+    "lang": "en",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies VHV as covering key loss for a rented flat, which matches the reference. However, it misses Haftpflichtkasse and the nuanced VPV coverage entirely. For DEVK, the system answer incorrectly describes coverage under household contents insurance (Hausrat) rather than the liability policy (Premium tariff only, with EUR 50,000 limit and EUR 150 deductible), which contradicts the reference. The system answer also does not mention that DEVK only covers this under the Premium tariff. The partial coverage of VHV is correct but incomplete, and the DEVK information is misleading/incorrect in context."
+  },
+  {
+    "question_id": "q06",
+    "lang": "de",
+    "verdict": "incorrect",
+    "reason": "The reference states the limit is 1% of the sum insured (2% with Exklusiv tariff), with the option to buy a higher limit. The system answer states 5% (max €5,000) for the standard tariff and 20% for the Exklusiv tariff. Both the standard and Exklusiv tariff percentages contradict the reference answer. Additionally, the system answer omits the decisive condition that the bike must have been secured with a separate lock."
+  },
+  {
+    "question_id": "q06",
+    "lang": "en",
+    "verdict": "incorrect",
+    "reason": "The system answer claims the sources do not contain a specific maximum payout for bicycle theft under VPV, but the reference answer clearly states that VPV pays 1% of the sum insured per insured event (2% with the Exklusiv tariff), with a higher limit available for extra premium, and requires the bike to be secured with a separate lock. The system answer directly contradicts the reference by saying no maximum compensation amount is specified in the VPV sources."
+  },
+  {
+    "question_id": "q07",
+    "lang": "de",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies that VPV helps with wasp nest removal through the Haus- und Wohnungs-Schutzbrief, which matches the reference. However, it omits the decisive condition that this add-on (A5) must be part of the contract, the coverage amounts (EUR 500 per case / EUR 1,500 per year), and the important exception that removal is not covered if legally prohibited (e.g., species protection). These are significant missing details, particularly the add-on requirement and the legal prohibition exception."
+  },
+  {
+    "question_id": "q07",
+    "lang": "en",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies that VPV covers wasp nest removal/relocation under the Haus- und Wohnungsschutzbrief add-on, and correctly notes the species protection exception. However, the system answer omits the specific cost limits mentioned in the reference: up to EUR 500 per case and EUR 1,500 per year. These amounts are part of the core answer since the question asks about what VPV covers and the reference explicitly states these limits as part of the coverage details."
+  },
+  {
+    "question_id": "q08",
+    "lang": "de",
+    "verdict": "correct",
+    "reason": "The system answer correctly identifies both amounts: EUR 500 in the base conditions and EUR 3,500 in the extended/add-on clause, matching the reference answer's core figures. The system answer aligns with the reference on both limits and the distinction between base and extended coverage."
+  },
+  {
+    "question_id": "q08",
+    "lang": "en",
+    "verdict": "correct",
+    "reason": "The system answer correctly identifies both limits: EUR 500 in the base conditions and EUR 3,500 in the extended/Einfach Komplett tariff. This matches the reference answer's core information. The system answer also correctly notes that the 3,500 EUR limit applies as an extension, consistent with the reference's mention of the Einfach Komplett tariff clause. Nothing contradicts the reference."
+  },
+  {
+    "question_id": "q09",
+    "lang": "de",
+    "verdict": "correct",
+    "reason": "The system answer correctly identifies that VPV covers frozen goods spoiled due to public power supply interruption, and correctly states the €500 limit per insured event. The additional detail about the Exklusiv-Tarif (10% of insured sum) is extra information not contradicted by the reference. The core matches the reference answer."
+  },
+  {
+    "question_id": "q09",
+    "lang": "en",
+    "verdict": "correct",
+    "reason": "The system answer correctly identifies that VPV covers frozen goods spoiled due to a public power outage and correctly states the €500 per insured event cap, matching the core of the reference. The additional detail about the Exklusiv-Tarif (10% of sum insured) is extra information not contradicting the reference. All core elements match."
+  },
+  {
+    "question_id": "q10",
+    "lang": "de",
+    "verdict": "incorrect",
+    "reason": "The reference answer clearly states that VHV covers items temporarily outside the home for up to 6 months (base VHB), 12 months (KLASSIK-GARANT), or up to the sum insured (EXKLUSIV). The system answer incorrectly claims that laptops are not covered outside the home under unnamed perils and states the question cannot be answered from available sources. This directly contradicts the reference answer, which provides specific time limits for outside coverage."
+  },
+  {
+    "question_id": "q10",
+    "lang": "en",
+    "verdict": "incorrect",
+    "reason": "The system answer states the laptop is not covered at all when away from home, which directly contradicts the reference answer. The reference confirms coverage exists for up to 6 months under the base VHB, up to 12 months with KLASSIK-GARANT, and up to the sum insured with EXKLUSIV. The system answer even quotes the 6-month rule but then incorrectly concludes it doesn't apply due to an exclusion for mobile electronic devices. This is a direct contradiction of the reference answer's core finding."
+  },
+  {
+    "question_id": "q11",
+    "lang": "de",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies the 1,500 EUR limit for the base VHB tariff when cash is not in a locked safe. However, it omits the higher limits for the Einfach Besser (3,000 EUR) and Einfach Komplett (3,500 EUR) tariffs, which are part of the reference answer's core information about different coverage levels."
+  },
+  {
+    "question_id": "q11",
+    "lang": "en",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies the base VHB limit of EUR 1,500 for cash not kept in a safe, which matches the reference. However, it omits the higher limits for the Einfach Besser (EUR 3,000) and Einfach Komplett (EUR 3,500) tariffs, which are decisive parts of the full answer. The system answer is not wrong, but it is incomplete."
+  },
+  {
+    "question_id": "q12",
+    "lang": "de",
+    "verdict": "correct",
+    "reason": "The system answer correctly identifies all core conditions from the reference: Exklusiv tariff required, on request (\"auf Ihren Wunsch\"), irreparable damage, 12-month age limit for electronic devices, proof of purchase date required, and EUR 3,000 maximum. All decisive conditions match the reference answer perfectly, with no contradictions."
+  },
+  {
+    "question_id": "q12",
+    "lang": "en",
+    "verdict": "correct",
+    "reason": "The system answer matches the reference on all core points: Exklusiv tariff required, on request, electronic device must be no older than 12 months, proof of purchase date required, and €3,000 cap. The system answer also correctly notes that if damage exceeds €3,000, no new-value compensation is paid. All decisive conditions from the reference are present and nothing contradicts it."
+  },
+  {
+    "question_id": "q13",
+    "lang": "de",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies the key services offered by VPV: reputation report, removal of content, and up to three psychological consultations (45 minutes each). However, it misses two decisive conditions from the reference: (1) these services are only available with the optional \"Internet-Gefahren-Schutz\" add-on (A4), not as standard coverage; (2) the EUR 5,000 limit and three cases per year cap; and (3) the exclusion when provoked by the insured side. The system answer also incorrectly attributes the services to \"Privathaftpflicht\" and \"Hausratversicherung\" separately rather than to the optional Internet-Gefahren-Schutz add-on, which is a misleading framing. The core condition that this is only available as an optional add-on is missing, making this a partial answer at best. However, since the system answer implies standard coverage under existing products rather than an optional add-on, this could be considered contradicting the reference."
+  },
+  {
+    "question_id": "q13",
+    "lang": "en",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies that VPV's Internet-Gefahren-Schutz is an add-on (optional) product, which matches the reference. However, it fails to mention several decisive elements from the reference: the reputation report service, the removal of content (the system even explicitly states it lacks information about removal services), the psychological consultations (up to three initial consultations of 45 minutes each), the EUR 5,000 limit, the three cases per year limit, and the exclusion when provoked by the insured side. The system answer is incomplete on multiple core points and explicitly disclaims knowledge of removal services that the reference confirms are covered."
+  },
+  {
+    "question_id": "q14",
+    "lang": "de",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies the core threshold: wind force 8 Beaufort / at least 62 km/h. However, it omits the decisive supplementary condition mentioned in the reference: if the wind speed cannot be determined for the location, a storm is presumed upon proof of comparable damage nearby or that only a storm could have caused the damage. This is a decisive condition that is missing."
+  },
+  {
+    "question_id": "q14",
+    "lang": "en",
+    "verdict": "incorrect",
+    "reason": "The reference answer clearly states that VHV treats damage as storm damage from wind force 8 Beaufort (at least 62 km/h), with a presumption clause for nearby comparable damage. The system answer claims the sources do not contain this information, which directly contradicts the reference that provides a specific answer. This is an incorrect response."
+  },
+  {
+    "question_id": "q15",
+    "lang": "de",
+    "verdict": "incorrect",
+    "reason": "The system answer claims the VPV documents do not address this situation and cannot answer the question. However, the reference answer clearly provides specific requirements from the VPV terms (final judgment or enforceable settlement, proof of inability to pay, assignment of claim, and a note about the basic tariff exclusion up to EUR 2,500). The system answer directly contradicts the reference by stating the sources don't cover this case."
+  },
+  {
+    "question_id": "q15",
+    "lang": "en",
+    "verdict": "incorrect",
+    "reason": "The system answer describes general subsidiarity rules but misses the decisive conditions from the reference: (1) a final judgment or enforceable settlement from a court in the EU/Switzerland/Norway/Iceland/Liechtenstein, (2) proof of the injurer's inability to pay (failed/hopeless enforcement or insolvency), and (3) assignment of the claim with the enforceable copy. The system answer also omits the basic tariff exclusion of losses up to EUR 2,500. The system answer's content does not directly contradict the reference, but it fails to provide the core specific requirements VPV demands."
+  },
+  {
+    "question_id": "q16",
+    "lang": "de",
+    "verdict": "incorrect",
+    "reason": "The system answer claims the documents do not contain the content of A1-6.9.2 and that no answer is possible. However, the reference answer provides clear content for both Haftpflichtkasse and VHV regarding this clause. This directly contradicts the reference by stating the documents don't answer the question when they do."
+  },
+  {
+    "question_id": "q16",
+    "lang": "en",
+    "verdict": "incorrect",
+    "reason": "The system answer claims the documents do not contain the text of A1-6.9.2 and refuses to answer, but the reference answer provides specific content for both Haftpflichtkasse and VHV regarding this clause. This directly contradicts the reference, which gives a clear answer."
+  },
+  {
+    "question_id": "q17",
+    "lang": "de",
+    "verdict": "correct",
+    "reason": "The system answer correctly identifies Clause 7311 as belonging to VHV Hausratversicherung and correctly states that it excludes hotel or similar accommodation costs for a home that is not permanently occupied, deviating from the general VHB rules (matching A 13.1.3 and 13.2.3 VHB). All core elements match the reference answer."
+  },
+  {
+    "question_id": "q17",
+    "lang": "en",
+    "verdict": "correct",
+    "reason": "The system answer correctly identifies VHV as the insurer, correctly states that clause 7311 excludes hotel or similar accommodation costs, correctly references A 13.1.3 and 13.2.3 VHB as the standard rules being deviated from, and correctly specifies that it applies to homes/apartments that are not permanently occupied. All core elements match the reference answer. The answer appears to be cut off (\"Specifically, the clause states:\") but nothing contradicts the reference."
+  },
+  {
+    "question_id": "q18",
+    "lang": "de",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies that E 34 waives the gross negligence objection even when contractually agreed safety rules are breached, which matches the core of the reference. However, it omits the decisive detail that this extends K 44 and that E 34 is part of the EXKLUSIV cover. The answer appears to be cut off (\"Im Detail heißt es:\") without completing the explanation."
+  },
+  {
+    "question_id": "q18",
+    "lang": "en",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies that E 34 waives the gross negligence objection even when contractually agreed safety rules (additional obligations) are breached, which matches the core of the reference. However, it does not mention that this extends K 44, nor that E 34 is part of the EXKLUSIV cover — both of which are noted in the reference as relevant context. The system answer ends mid-sentence (\"Im Einzelnen heißt es:\") suggesting it is incomplete."
+  },
+  {
+    "question_id": "q19",
+    "lang": "de",
+    "verdict": "correct",
+    "reason": "The system answer correctly describes skimming for both VHV and Haftpflichtkasse: criminals manipulate cash machines/payment terminals to obtain card data and PIN, copy the card, and use the duplicate without authorization. This matches the core of the reference answer for both insurers. No contradictions are present."
+  },
+  {
+    "question_id": "q19",
+    "lang": "en",
+    "verdict": "correct",
+    "reason": "The system answer matches the reference well: both insurers (Haftpflichtkasse and VHV) are covered, and the core elements are present — criminals manipulate cash machines/payment terminals to obtain card data and PIN, copy the card, and use the duplicate for unauthorized actions. The system answer provides even more detail than the reference. Nothing contradicts the reference."
+  },
+  {
+    "question_id": "q20",
+    "lang": "de",
+    "verdict": "correct",
+    "reason": "The system answer correctly identifies the core of Mallorca-Deckung: coverage for liability as driver of someone else's compulsorily insured vehicle in European countries, only where the vehicle's own liability insurance does not or not sufficiently cover. It correctly identifies all three insurers (VHV, Haftpflichtkasse, VPV) and correctly notes that VPV requires the Exklusiv tariff. The system answer also adds useful detail about vehicle types. Nothing contradicts the reference."
+  },
+  {
+    "question_id": "q20",
+    "lang": "en",
+    "verdict": "correct",
+    "reason": "The system answer correctly identifies the core of Mallorca cover: liability as driver of someone else's compulsorily insured vehicle on a trip in European countries abroad, only where the vehicle's own liability insurance does not or not sufficiently cover. It correctly identifies all three insurers (VHV, Haftpflichtkasse, VPV Exklusiv only). The system answer also adds correct additional details (vehicle types, trailers) that the reference doesn't mention, but nothing contradicts the reference. All core elements match."
+  },
+  {
+    "question_id": "q21",
+    "lang": "de",
+    "verdict": "incorrect",
+    "reason": "The system answer correctly identifies the key conditions: police report without delay, non-recovery within three weeks, EUR 15,000 limit per bike, and subsidiarity to other insurance. However, it misses the decisive condition that the bicycle theft cover must be separately agreed (ZB Fahrraddiebstahl add-on) — the system answer implies coverage is generally available rather than requiring a specific add-on. Additionally, the system answer incorrectly states there is no explicit locking requirement in the VHV conditions, whereas the reference identifies the bike being locked as a decisive condition. This contradicts the reference on the locking requirement."
+  },
+  {
+    "question_id": "q21",
+    "lang": "en",
+    "verdict": "correct",
+    "reason": "The system answer correctly identifies all core elements from the reference: (1) coverage only with the optional add-on (ZB Fahrraddiebstahl), (2) the bike must have been locked, (3) theft must be reported to police without delay, (4) bike must not be recovered within three weeks, and (5) the EUR 15,000 per bike limit. The system answer also mentions the \"secondary to other insurance\" aspect is not included, but that is an omission of additional detail rather than a contradiction. Nothing in the system answer contradicts the reference."
+  },
+  {
+    "question_id": "q22",
+    "lang": "de",
+    "verdict": "correct",
+    "reason": "The system answer correctly states that the policyholder's own dog is not covered (liability as keeper of a dog is excluded) and that non-commercial minding of other people's dogs is covered — both core points match the reference. The system answer adds extra detail (exclusion of claims by the animal owner) which does not contradict the reference."
+  },
+  {
+    "question_id": "q22",
+    "lang": "en",
+    "verdict": "correct",
+    "reason": "The system answer correctly identifies both core points from the reference: (1) liability as a dog keeper/owner is excluded, and (2) non-commercial minding of someone else's dog is covered. The system answer even provides additional detail about exclusions within the minding coverage, which does not contradict the reference. All decisive conditions match."
+  },
+  {
+    "question_id": "q23",
+    "lang": "de",
+    "verdict": "correct",
+    "reason": "The system answer correctly identifies that the Haftpflichtkasse covers privately used drones up to 5 kg flying weight across all three tariffs (A1, A4, A5), matching the core of the reference answer. The system answer also correctly states that legal liability for damages caused by drone use is covered. Nothing in the system answer contradicts the reference."
+  },
+  {
+    "question_id": "q23",
+    "lang": "en",
+    "verdict": "correct",
+    "reason": "The system answer correctly identifies that Haftpflichtkasse covers drone damage (scratching a car) under private liability insurance, and correctly states the key condition that the drone's flight weight must not exceed 5 kg. It also correctly characterizes the coverage as legal liability for property damage. The system answer does not mention the three specific tariffs (A1, A4, A5), but that is an additional detail rather than a contradicting statement. Nothing in the system answer contradicts the reference."
+  },
+  {
+    "question_id": "q24",
+    "lang": "de",
+    "verdict": "incorrect",
+    "reason": "The reference answer clearly states that VHV's base VHB waives the gross negligence objection for home contents, meaning no payment reduction occurs for gross negligence (including self-caused fires from carelessness). The system answer says the available sources contain no regulation about payment reductions for negligently caused fires, and recommends consulting the full AVB — effectively claiming the documents don't answer the question. This contradicts the reference, which provides a definitive answer based on the AVB (B 4.12.1.3). The system answer fails to identify the gross negligence waiver that the reference cites as the decisive provision."
+  },
+  {
+    "question_id": "q24",
+    "lang": "en",
+    "verdict": "incorrect",
+    "reason": "The reference answer clearly states that VHV's base VHB waives the gross negligence objection for home contents (with a specific exception), and that KLASSIK-GARANT and EXKLUSIV extend this further. The system answer incorrectly claims the VHV sources do not contain any clause about gross negligence and states the question cannot be answered. This directly contradicts the reference, which provides a definitive answer about VHV's coverage. The system answer's statement that the documents don't answer the question is incorrect per the reference."
+  },
+  {
+    "question_id": "q25",
+    "lang": "de",
+    "verdict": "partial",
+    "reason": "The system answer correctly states that VPV private liability covers e-bikes (pedelecs) that are not subject to insurance requirements, which matches the reference. However, the decisive condition from the reference — that coverage applies only to pedelecs with motor assistance up to 25 km/h that require no insurance, and that S-pedelecs or e-bikes requiring insurance/operating license are NOT covered — is missing from the system answer. The system answer does not mention the exclusion for insurance-required e-bikes (S-pedelecs), which is a decisive condition in the reference. This is a partial match: the core for the standard pedelec case is correct, but the important exclusion for S-pedelecs/insurance-required e-bikes is absent."
+  },
+  {
+    "question_id": "q25",
+    "lang": "en",
+    "verdict": "correct",
+    "reason": "The system answer correctly identifies that pedelecs with motor assistance up to 25 km/h and no insurance obligation are covered, and that e-bikes requiring insurance or an operating/driving licence (like S-pedelecs) are not covered. This matches the reference answer exactly, including the key conditions and the exclusion clause."
+  },
+  {
+    "question_id": "q31",
+    "lang": "de",
+    "verdict": "incorrect",
+    "reason": "The system answer correctly states that a dog operation is not covered under standard liability insurance and that a separate pet health insurance would be needed. However, the reference answer specifies that home contents insurance (Hausratversicherung) does cover vet costs for pets injured by an insured event (e.g., fire) — Haftpflichtkasse up to EUR 1,000 and VHV with KLASSIK-GARANT. The system answer completely misses this key nuance: it only discusses liability insurance (Privathaftpflicht) and never mentions the home contents coverage for pet injuries caused by insured events. This is a decisive condition/coverage that the system answer omits entirely, making the answer incomplete and partially contradictory in spirit (it says \"the documents contain no further information\" when they do)."
+  },
+  {
+    "question_id": "q31",
+    "lang": "en",
+    "verdict": "incorrect",
+    "reason": "The system answer correctly identifies Haftpflichtkasse's coverage (vet costs only if caused directly by an insured event, capped at EUR 1,000, excluding exotic/farm animals). However, it misses VHV with KLASSIK-GARANT, which the reference also lists as covering vet costs under the same condition. The system answer states \"the other sources do not contain any provisions covering veterinary costs,\" which contradicts the reference's mention of VHV. This makes the answer partial at best, but since it actively contradicts the reference by denying VHV coverage, it is incorrect."
+  },
+  {
+    "question_id": "q32",
+    "lang": "de",
+    "verdict": "incorrect",
+    "reason": "The reference answer states that coverage requires: (1) an optional bicycle theft insurance add-on must have been agreed, (2) the bike must have been provably locked with a separate lock (frame lock doesn't count), (3) police report filed without delay, and (4) bike not recovered within three weeks. The system answer mentions police reporting as a condition but completely misses the decisive condition that bicycle theft insurance is an optional add-on that must be separately agreed upon. It also omits the locking requirement (separate lock, frame lock insufficient) and the three-week non-recovery condition. The system answer incorrectly implies there is a \"grundsätzlicher Diebstahlschutz\" (basic theft protection) in the DEVK household product for bicycles, which contradicts the reference that says coverage only exists if the optional add-on was agreed. This is a core contradiction."
+  },
+  {
+    "question_id": "q32",
+    "lang": "en",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies the police report requirement and the three-week non-recovery proof obligation, which match the reference. However, it misses two decisive conditions from the reference: (1) that bicycle theft coverage is only available as an optional add-on that must be separately agreed upon, and (2) that the bike must be provably locked with a separate lock (frame lock not counting). The system answer actually hedges by saying it cannot confirm coverage applies at all near the home, which partially acknowledges uncertainty, but it never mentions the locking requirement or the optional add-on nature of the coverage. These are decisive conditions per the reference."
+  },
+  {
+    "question_id": "q33",
+    "lang": "de",
+    "verdict": "incorrect",
+    "reason": "The system answer correctly states that DEVK covers locksmith costs for lockouts, including door opening and a temporary lock. However, it attributes this to the Hausratversicherung (home contents insurance) rather than the Haus- und Wohnungsschutzbrief (a specific add-on/rider). This is a decisive condition per the reference: coverage is only available if the Haus- und Wohnungsschutzbrief is part of the contract. Additionally, the system answer omits the requirement that the locksmith must be arranged by DEVK's assistance service, and the cost limits (EUR 500 per case / EUR 1,500 per year) are not mentioned. The misidentification of the product (Hausratversicherung vs. Haus- und Wohnungsschutzbrief) contradicts the reference on a decisive condition."
+  },
+  {
+    "question_id": "q33",
+    "lang": "en",
+    "verdict": "partial",
+    "reason": "The system answer correctly identifies that DEVK covers locksmith costs for being locked out of one's own flat, and correctly describes the coverage (opening the door and a provisional lock). However, the reference specifies this coverage is under the \"Haus- und Wohnungsschutzbrief\" add-on, not the standard Hausrat policy. The system answer also omits the decisive conditions: (1) the coverage requires the Haus- und Wohnungsschutzbrief to be part of the contract, and (2) the locksmith must be arranged by DEVK's assistance service. Additionally, the system answer omits the specific limits (EUR 500 per case / EUR 1,500 per year). The system answer attributes the coverage to \"DEVK Hausrat\" generally, which may be misleading since it's actually a specific add-on (Schutzbrief). These are missing decisive conditions."
+  },
+  {
+    "question_id": "q34",
+    "lang": "de",
+    "verdict": "correct",
+    "reason": "The system answer correctly states that the user's own dog is not covered under DEVK's private liability insurance and that a separate Tierhalter-Haftpflichtversicherung is needed — matching the reference's core finding. The additional information about coverage for occasionally watching someone else's dog does not contradict the reference; it is extra correct information. The reference's mention of clause 6.6 and the \"unless otherwise agreed\" condition is not explicitly addressed, but the core result (not covered, separate policy needed) is correctly conveyed."
+  },
+  {
+    "question_id": "q34",
+    "lang": "en",
+    "verdict": "incorrect",
+    "reason": "The reference answer states that dogs are excluded from DEVK's private liability insurance unless otherwise agreed, and require a separate Tierhalter-Haftpflicht policy. The system answer contradicts this by claiming dogs ARE included in DEVK's private liability insurance under the Komfort-Schutz of the Tierhalter-Haftpflichtversicherung. The system answer conflates the separate Tierhalter-Haftpflichtversicherung with the Privathaftpflicht, and reaches the opposite conclusion from the reference on the core question of whether dogs are covered under private liability insurance."
+  }
+]
