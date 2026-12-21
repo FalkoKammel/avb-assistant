@@ -130,3 +130,21 @@ def correctness_counts(results: list[dict[str, Any]]) -> dict[str, tuple[int, in
 
     total = len(results)
     return {verdict: (count, total) for verdict, count in counts.items()}
+
+
+def changed_verdicts(
+    before: list[dict[str, Any]], after: list[dict[str, Any]]
+) -> list[tuple[str, str, str, str]]:
+    """Return (question_id, lang, old_verdict, new_verdict) for every answer
+    whose verdict changed, sorted by question_id and lang."""
+    before_map = {(r["question_id"], r["lang"]): r["verdict"] for r in before}
+    after_map = {(r["question_id"], r["lang"]): r["verdict"] for r in after}
+    common = before_map.keys() & after_map.keys()
+
+    changed: list[tuple[str, str, str, str]] = []
+    for question_id, lang in sorted(common):
+        old = before_map[(question_id, lang)]
+        new = after_map[(question_id, lang)]
+        if old != new:
+            changed.append((question_id, lang, old, new))
+    return changed
