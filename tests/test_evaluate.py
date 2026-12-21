@@ -7,6 +7,7 @@ from avb.evaluate import (
     Question,
     QuestionType,
     answer_metrics,
+    changed_verdicts,
     correctness_counts,
     expected_without_chunk,
     is_hit,
@@ -122,7 +123,8 @@ def test_load_questions_turns_expected_into_objects(tmp_path):
     questions = load_questions(path)
     assert [q.id for q in questions] == ["q01", "q26"]
     assert questions[0].expected == [Expected("hausrat_vhv.pdf", 52)]
-    assert questions[1].expected == []
+    assert questions[0].answer_key == "Yes."
+    assert questions[1].answer_key is None
 
 
 RESULTS: list[dict[str, Any]] = [
@@ -238,3 +240,43 @@ def test_empty_list_returns_all_0() -> None:
 def test_typo_raises_value_error() -> None:
     with pytest.raises(ValueError):
         correctness_counts([{"verdict": "incorect"}])
+
+
+# ---changed_verdicts---
+
+
+def test_same_verdict_before_and_after() -> None:
+    assert (
+        changed_verdicts(
+            [{"question_id": "q10", "lang": "de", "verdict": "incorrect"}],
+            [{"question_id": "q10", "lang": "de", "verdict": "incorrect"}],
+        )
+        == []
+    )
+
+
+BEFORE = [
+    {"question_id": "q10", "lang": "de", "verdict": "incorrect"},
+    {"question_id": "q01", "lang": "en", "verdict": "partial"},
+]
+AFTER = [
+    {"question_id": "q10", "lang": "de", "verdict": "correct"},
+    {"question_id": "q01", "lang": "en", "verdict": "incorrect"},
+]
+
+
+def test_improved_and_regressed_verdicts_in_result() -> None:
+    assert changed_verdicts(BEFORE, AFTER) == [
+        ("q01", "en", "partial", "incorrect"),
+        ("q10", "de", "incorrect", "correct"),
+    ]
+
+
+def test_keys_in_only_one_file_are_skipped() -> None:
+    assert (
+        changed_verdicts(
+            [{"question_id": "q10", "lang": "de", "verdict": "incorrect"}],
+            [{"question_id": "q11", "lang": "de", "verdict": "incorrect"}],
+        )
+        == []
+    )
