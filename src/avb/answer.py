@@ -56,7 +56,11 @@ of that insurer or product.
 exactly one source, in the original German, as one continuous passage: no \
 omissions, no "...", no rewording, no combining of passages. Give the source number \
 with each quote.
-- If the sources do not answer the question, say so plainly instead of guessing."""
+- If the sources do not answer the question, say so plainly instead of guessing.
+- Some passages belong to an add-on, an optional module or a specific tariff \
+(e.g. "nur sofern ausdrücklich vereinbart", Zusatzbedingungen, Schutzbrief, \
+Exklusiv-Tarif). If so, say that the cover applies only if that add-on or tariff \
+was agreed. Do not present it as basic cover."""
 
 
 @dataclass
