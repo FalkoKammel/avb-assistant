@@ -110,11 +110,12 @@ def test_refusal_question_without_expected_gives_no_warning():
 # --- load_questions ---
 
 
-def test_load_questions_turns_expected_into_objects(tmp_path):
+def test_load_questions_reads_expected_and_answer_key(tmp_path) -> None:
     path = tmp_path / "questions.jsonl"
     path.write_text(
         '{"id": "q01", "de": "Frage?", "en": "Question?", '
-        '"expected": [{"file": "hausrat_vhv.pdf", "page": 52}], "type": "fact"}\n'
+        '"expected": [{"file": "hausrat_vhv.pdf", "page": 52}], "type": "fact", '
+        '"answer_key": "Yes."}\n'
         "\n"
         '{"id": "q26", "de": "Wie alt bist du?", "en": "How old are you?", '
         '"expected": [], "type": "refusal"}\n',
@@ -255,18 +256,18 @@ def test_same_verdict_before_and_after() -> None:
     )
 
 
-BEFORE = [
+JUDGED_BEFORE = [
     {"question_id": "q10", "lang": "de", "verdict": "incorrect"},
     {"question_id": "q01", "lang": "en", "verdict": "partial"},
 ]
-AFTER = [
+JUDGED_AFTER = [
     {"question_id": "q10", "lang": "de", "verdict": "correct"},
     {"question_id": "q01", "lang": "en", "verdict": "incorrect"},
 ]
 
 
 def test_improved_and_regressed_verdicts_in_result() -> None:
-    assert changed_verdicts(BEFORE, AFTER) == [
+    assert changed_verdicts(JUDGED_BEFORE, JUDGED_AFTER) == [
         ("q01", "en", "partial", "incorrect"),
         ("q10", "de", "incorrect", "correct"),
     ]
